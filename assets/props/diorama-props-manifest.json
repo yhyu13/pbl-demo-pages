@@ -1,0 +1,905 @@
+{
+  "schemaVersion": "1.0.0",
+  "decisionRef": "D-42",
+  "generatedBy": "scripts/build-scene01-diorama-props.py",
+  "blenderVersion": "5.2.2 LTS",
+  "blueprintReference": "assets/approved/concepts/scene-01-village-overview-cream.jpg",
+  "coordinateSystem": "Three.js Y-up (+Z front/south, -Z north, +X east)",
+  "summary": {
+    "packCount": 5,
+    "totalMeshPrimitives": 27,
+    "totalPrototypeTriangles": 8404,
+    "totalKb": 272.5,
+    "doubleSided": false,
+    "allDracoCompressed": true,
+    "allTexturesWebp": true,
+    "allBudgetsPassed": true
+  },
+  "seat4IntegrationNotes": {
+    "diorama-island-edge.glb": "Mount root at (0,0,0): island_rim wraps X[-34,34], Z[-31,29], Y[-2.6,0]; waterfall_cliff is positioned at (-9.5, 0, -27.5) facing +Z plunge pool (-9.5, 0, -23.5).",
+    "diorama-bridges.glb": "Extract bridge_arch (span X=5.2m, apex Y=0.92m) and bridge_flat (span X=4.6m, deck Y=0.26m) at origin (0,0,0).",
+    "props-foliage-pack.glb": "Single-material InstancedMesh-ready pack with spherical custom split normals; grass_flower_tuft < 48 tris (set castShadow=false).",
+    "props-fountain-cream.glb": "Mount fountain_cream at pocketParkFountain center (y=0); water shader disc fits cleanly at y=0.52m, radius=1.36m.",
+    "props-village-life.glb": "Single-material pack: heli_rotor is a child of heli_yellow at its hub (spin rotation.y); chest_lid origin sits at rear hinge (default position (0, 0.48, -0.33), open via rotation.x = -anim * 1.35); fence_wood span = 2.20m (>=2.14m anti-z-fighting)."
+  },
+  "packs": {
+    "diorama-island-edge": {
+      "file": "diorama-island-edge.glb",
+      "path": "apps/web/public/assets/props/diorama-island-edge.glb",
+      "runtimeUrl": "/assets/props/diorama-island-edge.glb",
+      "bytes": 49984,
+      "kb": 48.8,
+      "sha256": "9017311dfcb95a44e1e201f01eb81ef5e17fac06ee5a3385b33758c4d43ab4c3",
+      "gltfHeaderValid": true,
+      "totalTriangles": 1726,
+      "budgetTriangles": 2200,
+      "totalVertices": 1761,
+      "materials": 1,
+      "drawCallsEstimate": 1,
+      "doubleSided": false,
+      "dracoCompressed": true,
+      "texturesWebp": true,
+      "meshes": {
+        "island_rim": {
+          "triangles": 992,
+          "vertices": 640,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 69.767,
+            "height": 2.64,
+            "depth": 61.752
+          },
+          "localMinYThreeJs": -2.6,
+          "localMaxYThreeJs": 0.0403,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -34.885,
+              "y": -2.6,
+              "z": -31.838
+            },
+            "max": {
+              "x": 34.882,
+              "y": 0.04,
+              "z": 29.914
+            }
+          }
+        },
+        "waterfall_cliff": {
+          "triangles": 734,
+          "vertices": 1121,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": -9.5,
+            "y": 0.0,
+            "z": -27.5
+          },
+          "localSizeThreeJs": {
+            "width": 11.02,
+            "height": 5.996,
+            "depth": 7.107
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 5.9955,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -15.279,
+              "y": 0.0,
+              "z": -30.3
+            },
+            "max": {
+              "x": -4.259,
+              "y": 5.996,
+              "z": -23.193
+            }
+          }
+        }
+      }
+    },
+    "diorama-bridges": {
+      "file": "diorama-bridges.glb",
+      "path": "apps/web/public/assets/props/diorama-bridges.glb",
+      "runtimeUrl": "/assets/props/diorama-bridges.glb",
+      "bytes": 31380,
+      "kb": 30.6,
+      "sha256": "5709e34414d1b0eee5cfd62953f16893584cb3ca9c22f750193187b533f155f8",
+      "gltfHeaderValid": true,
+      "totalTriangles": 1008,
+      "budgetTriangles": 1100,
+      "totalVertices": 2104,
+      "materials": 1,
+      "drawCallsEstimate": 1,
+      "doubleSided": false,
+      "dracoCompressed": true,
+      "texturesWebp": true,
+      "meshes": {
+        "bridge_arch": {
+          "triangles": 756,
+          "vertices": 1600,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 5.282,
+            "height": 1.954,
+            "depth": 3.08
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 1.9542,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -2.641,
+              "y": 0.0,
+              "z": -1.54
+            },
+            "max": {
+              "x": 2.641,
+              "y": 1.954,
+              "z": 1.54
+            }
+          }
+        },
+        "bridge_flat": {
+          "triangles": 252,
+          "vertices": 504,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 4.576,
+            "height": 0.745,
+            "depth": 2.55
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.745,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -2.288,
+              "y": 0.0,
+              "z": -1.275
+            },
+            "max": {
+              "x": 2.288,
+              "y": 0.745,
+              "z": 1.275
+            }
+          }
+        }
+      }
+    },
+    "props-foliage-pack": {
+      "file": "props-foliage-pack.glb",
+      "path": "apps/web/public/assets/props/props-foliage-pack.glb",
+      "runtimeUrl": "/assets/props/props-foliage-pack.glb",
+      "bytes": 81392,
+      "kb": 79.5,
+      "sha256": "7d97243e40d2c701f459ac9d153d4991815e127739270713898ca05a9967b5ef",
+      "gltfHeaderValid": true,
+      "totalTriangles": 1570,
+      "budgetTriangles": 1600,
+      "totalVertices": 873,
+      "materials": 1,
+      "drawCallsEstimate": 1,
+      "doubleSided": false,
+      "dracoCompressed": true,
+      "texturesWebp": true,
+      "meshes": {
+        "bush_hedge": {
+          "triangles": 136,
+          "vertices": 82,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 1.342,
+            "height": 0.728,
+            "depth": 0.79
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.7283,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.667,
+              "y": 0.0,
+              "z": -0.39
+            },
+            "max": {
+              "x": 0.675,
+              "y": 0.728,
+              "z": 0.399
+            }
+          }
+        },
+        "grass_flower_tuft": {
+          "triangles": 44,
+          "vertices": 34,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 0.412,
+            "height": 0.36,
+            "depth": 0.451
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.36,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.132,
+              "y": 0.0,
+              "z": -0.216
+            },
+            "max": {
+              "x": 0.28,
+              "y": 0.36,
+              "z": 0.235
+            }
+          }
+        },
+        "tree_green": {
+          "triangles": 250,
+          "vertices": 135,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.434,
+            "height": 4.267,
+            "depth": 2.612
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 4.2669,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.694,
+              "y": 0.0,
+              "z": -1.125
+            },
+            "max": {
+              "x": 1.74,
+              "y": 4.267,
+              "z": 1.487
+            }
+          }
+        },
+        "tree_palm": {
+          "triangles": 260,
+          "vertices": 152,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.707,
+            "height": 5.072,
+            "depth": 3.578
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 5.0717,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.377,
+              "y": 0.0,
+              "z": -1.941
+            },
+            "max": {
+              "x": 2.33,
+              "y": 5.072,
+              "z": 1.637
+            }
+          }
+        },
+        "tree_peach": {
+          "triangles": 328,
+          "vertices": 178,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.375,
+            "height": 4.361,
+            "depth": 2.964
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 4.3614,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.675,
+              "y": 0.0,
+              "z": -1.56
+            },
+            "max": {
+              "x": 1.7,
+              "y": 4.361,
+              "z": 1.404
+            }
+          }
+        },
+        "tree_pine": {
+          "triangles": 304,
+          "vertices": 160,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.08,
+            "height": 4.6,
+            "depth": 2.929
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 4.6,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.54,
+              "y": 0.0,
+              "z": -1.465
+            },
+            "max": {
+              "x": 1.54,
+              "y": 4.6,
+              "z": 1.465
+            }
+          }
+        },
+        "tree_willow": {
+          "triangles": 248,
+          "vertices": 132,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.16,
+            "height": 4.671,
+            "depth": 3.081
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 4.6705,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.58,
+              "y": 0.0,
+              "z": -1.54
+            },
+            "max": {
+              "x": 1.58,
+              "y": 4.671,
+              "z": 1.541
+            }
+          }
+        }
+      }
+    },
+    "props-fountain-cream": {
+      "file": "props-fountain-cream.glb",
+      "path": "apps/web/public/assets/props/props-fountain-cream.glb",
+      "runtimeUrl": "/assets/props/props-fountain-cream.glb",
+      "bytes": 25432,
+      "kb": 24.8,
+      "sha256": "8ca1cedf1e6436f9f18846a5c78dc03b770e0a3d451628192f72a86b304f0087",
+      "gltfHeaderValid": true,
+      "totalTriangles": 828,
+      "budgetTriangles": 1200,
+      "totalVertices": 576,
+      "materials": 1,
+      "drawCallsEstimate": 1,
+      "doubleSided": false,
+      "dracoCompressed": true,
+      "texturesWebp": true,
+      "meshes": {
+        "fountain_cream": {
+          "triangles": 828,
+          "vertices": 576,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.3,
+            "height": 1.96,
+            "depth": 3.3
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 1.9601,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.65,
+              "y": 0.0,
+              "z": -1.65
+            },
+            "max": {
+              "x": 1.65,
+              "y": 1.96,
+              "z": 1.65
+            }
+          }
+        }
+      }
+    },
+    "props-village-life": {
+      "file": "props-village-life.glb",
+      "path": "apps/web/public/assets/props/props-village-life.glb",
+      "runtimeUrl": "/assets/props/props-village-life.glb",
+      "bytes": 90960,
+      "kb": 88.8,
+      "sha256": "05e28a1fff46dd44cb2e976a83f01dd1528493af714dec41b8ddc595d8c4680f",
+      "gltfHeaderValid": true,
+      "totalTriangles": 3272,
+      "budgetTriangles": 3400,
+      "totalVertices": 3868,
+      "materials": 1,
+      "drawCallsEstimate": 1,
+      "doubleSided": false,
+      "dracoCompressed": true,
+      "texturesWebp": true,
+      "meshes": {
+        "bench_park": {
+          "triangles": 180,
+          "vertices": 360,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 1.58,
+            "height": 0.908,
+            "depth": 0.596
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.9084,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.79,
+              "y": 0.0,
+              "z": -0.346
+            },
+            "max": {
+              "x": 0.79,
+              "y": 0.908,
+              "z": 0.25
+            }
+          }
+        },
+        "bunting_arch": {
+          "triangles": 176,
+          "vertices": 154,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.748,
+            "height": 3.053,
+            "depth": 0.17
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 3.0534,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.874,
+              "y": 0.0,
+              "z": -0.085
+            },
+            "max": {
+              "x": 1.874,
+              "y": 3.053,
+              "z": 0.085
+            }
+          }
+        },
+        "chest_base": {
+          "triangles": 124,
+          "vertices": 264,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 0.98,
+            "height": 0.49,
+            "depth": 0.72
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.49,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.49,
+              "y": 0.0,
+              "z": -0.35
+            },
+            "max": {
+              "x": 0.49,
+              "y": 0.49,
+              "z": 0.37
+            }
+          }
+        },
+        "chest_lid": {
+          "triangles": 140,
+          "vertices": 362,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.48,
+            "z": -0.33
+          },
+          "localSizeThreeJs": {
+            "width": 0.96,
+            "height": 0.317,
+            "depth": 0.721
+          },
+          "localMinYThreeJs": -0.01,
+          "localMaxYThreeJs": 0.307,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.48,
+              "y": 0.47,
+              "z": -0.36
+            },
+            "max": {
+              "x": 0.48,
+              "y": 0.787,
+              "z": 0.36
+            }
+          }
+        },
+        "fence_wood": {
+          "triangles": 144,
+          "vertices": 120,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 2.188,
+            "height": 0.863,
+            "depth": 0.17
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.863,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.094,
+              "y": 0.0,
+              "z": -0.085
+            },
+            "max": {
+              "x": 1.094,
+              "y": 0.863,
+              "z": 0.085
+            }
+          }
+        },
+        "gazebo_b00": {
+          "triangles": 396,
+          "vertices": 638,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 3.76,
+            "height": 3.79,
+            "depth": 3.24
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 3.79,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.88,
+              "y": 0.0,
+              "z": -1.62
+            },
+            "max": {
+              "x": 1.88,
+              "y": 3.79,
+              "z": 1.62
+            }
+          }
+        },
+        "heli_rotor": {
+          "triangles": 76,
+          "vertices": 112,
+          "parent": "heli_yellow",
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 1.94,
+            "z": -0.05
+          },
+          "localSizeThreeJs": {
+            "width": 3.45,
+            "height": 0.14,
+            "depth": 3.45
+          },
+          "localMinYThreeJs": -0.06,
+          "localMaxYThreeJs": 0.08,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.725,
+              "y": 1.88,
+              "z": -1.775
+            },
+            "max": {
+              "x": 1.725,
+              "y": 2.02,
+              "z": 1.675
+            }
+          }
+        },
+        "heli_yellow": {
+          "triangles": 482,
+          "vertices": 348,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 1.546,
+            "height": 2.0,
+            "depth": 4.23
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 1.9997,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.773,
+              "y": 0.0,
+              "z": -2.98
+            },
+            "max": {
+              "x": 0.773,
+              "y": 2.0,
+              "z": 1.25
+            }
+          }
+        },
+        "hotspring_tub": {
+          "triangles": 420,
+          "vertices": 252,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 2.32,
+            "height": 0.86,
+            "depth": 2.772
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.8601,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.16,
+              "y": 0.0,
+              "z": -1.131
+            },
+            "max": {
+              "x": 1.16,
+              "y": 0.86,
+              "z": 1.641
+            }
+          }
+        },
+        "kite_prop": {
+          "triangles": 96,
+          "vertices": 160,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 1.1,
+            "height": 2.736,
+            "depth": 0.438
+          },
+          "localMinYThreeJs": -1.346,
+          "localMaxYThreeJs": 1.39,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.55,
+              "y": -1.346,
+              "z": -0.398
+            },
+            "max": {
+              "x": 0.55,
+              "y": 1.39,
+              "z": 0.04
+            }
+          }
+        },
+        "lantern_stone": {
+          "triangles": 204,
+          "vertices": 400,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 0.88,
+            "height": 1.82,
+            "depth": 0.762
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 1.82,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.44,
+              "y": 0.0,
+              "z": -0.381
+            },
+            "max": {
+              "x": 0.44,
+              "y": 1.82,
+              "z": 0.381
+            }
+          }
+        },
+        "mushroom_pad": {
+          "triangles": 322,
+          "vertices": 198,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 1.64,
+            "height": 0.888,
+            "depth": 1.64
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.8875,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.82,
+              "y": 0.0,
+              "z": -0.82
+            },
+            "max": {
+              "x": 0.82,
+              "y": 0.888,
+              "z": 0.82
+            }
+          }
+        },
+        "streetlamp": {
+          "triangles": 140,
+          "vertices": 160,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 0.52,
+            "height": 3.34,
+            "depth": 0.48
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 3.34,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.26,
+              "y": 0.0,
+              "z": -0.24
+            },
+            "max": {
+              "x": 0.26,
+              "y": 3.34,
+              "z": 0.24
+            }
+          }
+        },
+        "veggie_plot": {
+          "triangles": 276,
+          "vertices": 250,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 2.2,
+            "height": 0.44,
+            "depth": 1.42
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 0.4395,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -1.1,
+              "y": 0.0,
+              "z": -0.71
+            },
+            "max": {
+              "x": 1.1,
+              "y": 0.44,
+              "z": 0.71
+            }
+          }
+        },
+        "zipline_post": {
+          "triangles": 96,
+          "vertices": 90,
+          "parent": null,
+          "defaultPositionThreeJs": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": -0.0
+          },
+          "localSizeThreeJs": {
+            "width": 0.381,
+            "height": 3.2,
+            "depth": 0.8
+          },
+          "localMinYThreeJs": 0.0,
+          "localMaxYThreeJs": 3.2,
+          "worldBoundsThreeJs": {
+            "min": {
+              "x": -0.191,
+              "y": 0.0,
+              "z": -0.22
+            },
+            "max": {
+              "x": 0.191,
+              "y": 3.2,
+              "z": 0.58
+            }
+          }
+        }
+      }
+    }
+  }
+}

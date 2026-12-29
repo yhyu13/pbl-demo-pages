@@ -1,0 +1,73 @@
+{
+  "assetId": "BLDG-00-GLB",
+  "sourceApprovedFile": "assets/approved/models/bldg-00-elementary-school.glb",
+  "runtimeUrl": "/assets/models/bldg-00-elementary-school.glb",
+  "bytes": 833796,
+  "sha256": "3764cda83c29ab17e91d23ddf2784b0aa8b7d9494fcb97f4908eb87c61fd801c",
+  "measuredBy": "Blender 5.2.2 LTS headless Draco decode + 100 px/m orthographic front elevation ruler",
+  "geometry": {
+    "triangles": 7113,
+    "vertices": 5575,
+    "materials": 1,
+    "drawCallsEstimate": 1,
+    "doubleSided": false,
+    "dracoCompressed": true,
+    "texturesWebp": true
+  },
+  "threeJsYUp": {
+    "frontFacingAxis": "+Z",
+    "min": { "x": -6.0, "y": 0.0, "z": -5.83586 },
+    "max": { "x": 6.0, "y": 7.95532, "z": 5.836 },
+    "size": { "width": 12.0, "height": 7.95532, "depth": 11.67185 },
+    "center": { "x": 0.0, "y": 3.97766, "z": 0.00007 },
+    "minY": 0.0,
+    "frontPlinthMaxZ": 5.8301,
+    "frontDoorWallZ": 4.1125,
+    "frontCanopyMaxZ": 4.1828
+  },
+  "blenderZUp": {
+    "frontFacingAxis": "-Y",
+    "min": { "x": -6.0, "y": -5.836, "z": 0.0 },
+    "max": { "x": 6.0, "y": 5.83586, "z": 7.95532 },
+    "size": { "x": 12.0, "y": 11.67185, "z": 7.95532 },
+    "center": { "x": 0.0, "y": -0.00007, "z": 3.97766 },
+    "minZ": 0.0
+  },
+  "elevationMeasurementsRawScale1": {
+    "plinthTerraceTopY": 0.44,
+    "doorSillTopStepY": 0.85,
+    "doorLeafTopY": 2.72,
+    "doorRecessLintelY": 2.88,
+    "doorCanopyUndersideY": 2.98,
+    "firstFloorCorniceY": 3.25,
+    "doorLeafClearHeightM": 1.87,
+    "doorRecessOpeningHeightM": 2.03,
+    "effectiveDoorClearHeightM": 1.92,
+    "firstFloorWallHeightAbovePlinthM": 2.81
+  },
+  "scaleRecommendation": {
+    "targetDoorClearHeightM": 2.15,
+    "scaleToDoorHeight215m": 1.12,
+    "scaledDimensionsM": {
+      "width": 13.44,
+      "height": 8.91,
+      "depth": 13.072
+    },
+    "scaledLandmarksM": {
+      "plinthTerraceTopY": 0.493,
+      "doorSillTopStepY": 0.952,
+      "doorLeafClearHeightM": 2.094,
+      "effectiveDoorClearHeightM": 2.15,
+      "doorRecessOpeningHeightM": 2.274,
+      "firstFloorWallHeightAbovePlinthM": 3.147,
+      "frontPlinthEdgeZ": 6.53,
+      "frontDoorWallZ": 4.606
+    },
+    "characterProportionalCheck": {
+      "drHaoHeightM": 1.82,
+      "heroHeightM": 1.18,
+      "companionHeightM": 0.52,
+      "notes": "At scale 1.12, effective double-door clear opening is 2.15m (leaves 2.09m, recess 2.27m) and 1st-floor height is 3.15m (~3.20m ADD target). Dr. Hao (1.82m) retains ~0.33m headroom under the door lintel and stands naturally in front of the school gate (recommended courtyard apron stand Z >= +6.9m at Y=0, or on terrace at Z=+5.4m, Y=0.49m)."
+    }
+  }
+}

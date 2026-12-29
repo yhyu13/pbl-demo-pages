@@ -1,0 +1,518 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedBy": "scripts/extract-approved-sprite-cutouts.py",
+  "filtering": "THREE.NearestFilter (generateMipmaps=false, alphaTest=0.45)",
+  "totalCharacters": 13,
+  "totalCutouts": 45,
+  "characters": {
+    "char-01a-hero-girl": {
+      "name": "主角女孩",
+      "heightM": 1.18,
+      "allowMirror": true,
+      "sourceApprovedFile": "assets/approved/sprites/char-01a-hero-girl-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-01a-hero-girl/front.png",
+          "path": "apps/web/public/assets/sprites/char-01a-hero-girl/front.png",
+          "width": 282,
+          "height": 617,
+          "aspectRatio": 0.4571,
+          "bytes": 166734,
+          "sha256": "79c2f17bb19927bac887b0eb042470f141ccbfc359e4e410f8075dbf77db436b"
+        },
+        "side": {
+          "url": "/assets/sprites/char-01a-hero-girl/side.png",
+          "path": "apps/web/public/assets/sprites/char-01a-hero-girl/side.png",
+          "width": 250,
+          "height": 617,
+          "aspectRatio": 0.4052,
+          "bytes": 135521,
+          "sha256": "793582a0a6935aa3176594337b9882cb98fbaac4d0866f076342ba4cd559de0d"
+        },
+        "back": {
+          "url": "/assets/sprites/char-01a-hero-girl/back.png",
+          "path": "apps/web/public/assets/sprites/char-01a-hero-girl/back.png",
+          "width": 281,
+          "height": 617,
+          "aspectRatio": 0.4554,
+          "bytes": 151223,
+          "sha256": "56e856b1ac4ea489d4e18da613395bfb2d62f9e34d3ed14ca3cf9e9480ed5255"
+        },
+        "front_step_l": {
+          "url": "/assets/sprites/char-01a-hero-girl_front_step_l.png",
+          "path": "apps/web/public/assets/sprites/char-01a-hero-girl_front_step_l.png",
+          "width": 282,
+          "height": 617,
+          "aspectRatio": 0.4571,
+          "bytes": 156721,
+          "sha256": "68eb7928b0f858509838318bc9c87550dc7dc5d8e7d0b0d979186979db8a3463"
+        },
+        "front_step_r": {
+          "url": "/assets/sprites/char-01a-hero-girl_front_step_r.png",
+          "path": "apps/web/public/assets/sprites/char-01a-hero-girl_front_step_r.png",
+          "width": 282,
+          "height": 617,
+          "aspectRatio": 0.4571,
+          "bytes": 156620,
+          "sha256": "cc5223474192be6eb11c4d7719d1598db2489fac9d46a49831fe004f03fb5ac8"
+        },
+        "side_stride": {
+          "url": "/assets/sprites/char-01a-hero-girl_side_stride.png",
+          "path": "apps/web/public/assets/sprites/char-01a-hero-girl_side_stride.png",
+          "width": 326,
+          "height": 617,
+          "aspectRatio": 0.5284,
+          "bytes": 153917,
+          "sha256": "d1388060bba26d9c4b967dd298d193439bac2146cf20af61c7b842ddff4fba3c"
+        }
+      }
+    },
+    "char-01b-hero-boy": {
+      "name": "主角男孩",
+      "heightM": 1.18,
+      "allowMirror": true,
+      "sourceApprovedFile": "assets/approved/sprites/char-01b-hero-boy-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-01b-hero-boy/front.png",
+          "path": "apps/web/public/assets/sprites/char-01b-hero-boy/front.png",
+          "width": 283,
+          "height": 631,
+          "aspectRatio": 0.4485,
+          "bytes": 170678,
+          "sha256": "ba922c80783772e574ca972d9517416a64934a9a3ee603457ae7715b82fd05fd"
+        },
+        "side": {
+          "url": "/assets/sprites/char-01b-hero-boy/side.png",
+          "path": "apps/web/public/assets/sprites/char-01b-hero-boy/side.png",
+          "width": 314,
+          "height": 631,
+          "aspectRatio": 0.4976,
+          "bytes": 147334,
+          "sha256": "891e2af267bb0b3cd44d5294c3eab7824394bbb17b6b276e34e9496203197c4c"
+        },
+        "back": {
+          "url": "/assets/sprites/char-01b-hero-boy/back.png",
+          "path": "apps/web/public/assets/sprites/char-01b-hero-boy/back.png",
+          "width": 283,
+          "height": 631,
+          "aspectRatio": 0.4485,
+          "bytes": 161747,
+          "sha256": "d3547fd89798303e5ad64104444221fe32459e2417b0e7fc8b4f0e0ed6c238aa"
+        }
+      }
+    },
+    "char-02-dr-hao": {
+      "name": "郝博士",
+      "heightM": 1.82,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/char-02-dr-hao-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-02-dr-hao/front.png",
+          "path": "apps/web/public/assets/sprites/char-02-dr-hao/front.png",
+          "width": 269,
+          "height": 605,
+          "aspectRatio": 0.4446,
+          "bytes": 149564,
+          "sha256": "cee93678661803408cf6f27bd37a5653aa9e6c96175ec9908ff6b5a1327320e8"
+        },
+        "side": {
+          "url": "/assets/sprites/char-02-dr-hao/side.png",
+          "path": "apps/web/public/assets/sprites/char-02-dr-hao/side.png",
+          "width": 249,
+          "height": 611,
+          "aspectRatio": 0.4075,
+          "bytes": 132255,
+          "sha256": "428335545ea7857c51f80431abe073bc3ad7279993f808a359b9fc2ea40414c0"
+        },
+        "back": {
+          "url": "/assets/sprites/char-02-dr-hao/back.png",
+          "path": "apps/web/public/assets/sprites/char-02-dr-hao/back.png",
+          "width": 243,
+          "height": 605,
+          "aspectRatio": 0.4017,
+          "bytes": 128545,
+          "sha256": "bce08a468d1b8a339cda1d19b2a843199f3c9cfe920d1689de3e7c0b87c2a3c4"
+        }
+      }
+    },
+    "char-03-pulu": {
+      "name": "噗噜",
+      "heightM": 1.18,
+      "allowMirror": true,
+      "sourceApprovedFile": "assets/approved/sprites/char-03-pulu-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-03-pulu/front.png",
+          "path": "apps/web/public/assets/sprites/char-03-pulu/front.png",
+          "width": 301,
+          "height": 643,
+          "aspectRatio": 0.4681,
+          "bytes": 184494,
+          "sha256": "36d353a4fe78fb74903181b933244b8f3993fd6373e26a6f4ce9b0004a61ad9c"
+        },
+        "side": {
+          "url": "/assets/sprites/char-03-pulu/side.png",
+          "path": "apps/web/public/assets/sprites/char-03-pulu/side.png",
+          "width": 250,
+          "height": 644,
+          "aspectRatio": 0.3882,
+          "bytes": 146880,
+          "sha256": "ee35572cf3cf37a9ef5d0e8b837a79f9ec17bb5b7d8fc2fd04a04807b4f40dcf"
+        },
+        "back": {
+          "url": "/assets/sprites/char-03-pulu/back.png",
+          "path": "apps/web/public/assets/sprites/char-03-pulu/back.png",
+          "width": 301,
+          "height": 643,
+          "aspectRatio": 0.4681,
+          "bytes": 158956,
+          "sha256": "a5034b1710bc1fafe24e8e137733141c767633dec74e37ce2b6ec29ad9d30d3a"
+        }
+      }
+    },
+    "char-starbao": {
+      "name": "星宝",
+      "heightM": 0.52,
+      "allowMirror": true,
+      "sourceApprovedFile": "assets/approved/sprites/char-starbao-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-starbao/front.png",
+          "path": "apps/web/public/assets/sprites/char-starbao/front.png",
+          "width": 251,
+          "height": 270,
+          "aspectRatio": 0.9296,
+          "bytes": 67130,
+          "sha256": "e784c995c9836af253ea0cefd7ec3fb720708fe0ced465e7c3f65ad3cffdefcd"
+        },
+        "side": {
+          "url": "/assets/sprites/char-starbao/side.png",
+          "path": "apps/web/public/assets/sprites/char-starbao/side.png",
+          "width": 226,
+          "height": 270,
+          "aspectRatio": 0.837,
+          "bytes": 53715,
+          "sha256": "1e6397b8e07e911776fead0c01340b36a17d4caf50750a3a7711baeae63b0282"
+        },
+        "back": {
+          "url": "/assets/sprites/char-starbao/back.png",
+          "path": "apps/web/public/assets/sprites/char-starbao/back.png",
+          "width": 252,
+          "height": 270,
+          "aspectRatio": 0.9333,
+          "bytes": 62631,
+          "sha256": "a3ad9cd9069afacc0513ad38aeaf1453a4e740fc8eee1e41488c34903200f8c6"
+        },
+        "happy": {
+          "url": "/assets/sprites/char-starbao/happy.png",
+          "path": "apps/web/public/assets/sprites/char-starbao/happy.png",
+          "width": 262,
+          "height": 281,
+          "aspectRatio": 0.9324,
+          "bytes": 71060,
+          "sha256": "c31b64e6cb01c25d059df92034ccc5f2a929e2f6aa919c79415c109bf9c9b888"
+        }
+      }
+    },
+    "char-xiaopi": {
+      "name": "小派",
+      "heightM": 0.52,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/char-xiaopi-clay-robot-5view-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-xiaopi/front.png",
+          "path": "apps/web/public/assets/sprites/char-xiaopi/front.png",
+          "width": 193,
+          "height": 282,
+          "aspectRatio": 0.6844,
+          "bytes": 61848,
+          "sha256": "eb2fd261c0127842ca48b8b43129b424113474c4be6bf80564df42ca3a9cf460"
+        },
+        "side": {
+          "url": "/assets/sprites/char-xiaopi/side.png",
+          "path": "apps/web/public/assets/sprites/char-xiaopi/side.png",
+          "width": 171,
+          "height": 282,
+          "aspectRatio": 0.6064,
+          "bytes": 50461,
+          "sha256": "ae74e03c0a9aa302444cd9df84007209eea0fabdf188a3ca87df0188fa69bcbd"
+        },
+        "back": {
+          "url": "/assets/sprites/char-xiaopi/back.png",
+          "path": "apps/web/public/assets/sprites/char-xiaopi/back.png",
+          "width": 192,
+          "height": 281,
+          "aspectRatio": 0.6833,
+          "bytes": 58637,
+          "sha256": "ab9768b16ee140278d569240892b5ad78b75a92158a28e9ab65ff7a809c6b678"
+        },
+        "happy": {
+          "url": "/assets/sprites/char-xiaopi/happy.png",
+          "path": "apps/web/public/assets/sprites/char-xiaopi/happy.png",
+          "width": 223,
+          "height": 285,
+          "aspectRatio": 0.7825,
+          "bytes": 75001,
+          "sha256": "cbbfc2e8d8a82632193b5b8c39b964e186672bddcd0e83621a86003d5c39f845"
+        },
+        "press": {
+          "url": "/assets/sprites/char-xiaopi/press.png",
+          "path": "apps/web/public/assets/sprites/char-xiaopi/press.png",
+          "width": 213,
+          "height": 265,
+          "aspectRatio": 0.8038,
+          "bytes": 65089,
+          "sha256": "73bded982680cefe6d1aca59b39229a358549109ba5122c8ec394fb1268b82e0"
+        }
+      }
+    },
+    "npc-01-lin-mama": {
+      "name": "林妈妈",
+      "heightM": 1.82,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/npc-01-lin-mama-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/npc-01-lin-mama/front.png",
+          "path": "apps/web/public/assets/sprites/npc-01-lin-mama/front.png",
+          "width": 240,
+          "height": 563,
+          "aspectRatio": 0.4263,
+          "bytes": 156073,
+          "sha256": "5a08652cd4dd047e8b208513e90600dd29d6f76557e0f8f5af81d77a56b04d30"
+        },
+        "side": {
+          "url": "/assets/sprites/npc-01-lin-mama/side.png",
+          "path": "apps/web/public/assets/sprites/npc-01-lin-mama/side.png",
+          "width": 392,
+          "height": 563,
+          "aspectRatio": 0.6963,
+          "bytes": 169222,
+          "sha256": "443499cfa9276841d2fc8956440aa323a77d3b3f14a28089c2547192f500cca8"
+        },
+        "back": {
+          "url": "/assets/sprites/npc-01-lin-mama/back.png",
+          "path": "apps/web/public/assets/sprites/npc-01-lin-mama/back.png",
+          "width": 240,
+          "height": 557,
+          "aspectRatio": 0.4309,
+          "bytes": 130047,
+          "sha256": "6faf695ac3296895e3a8395a14a2f034a4a9b328d9f30aa44e287cb7bb625f00"
+        }
+      }
+    },
+    "npc-02-xiaochuan": {
+      "name": "中学生小川",
+      "heightM": 1.52,
+      "allowMirror": true,
+      "sourceApprovedFile": "assets/approved/sprites/npc-02-xiaochuan-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/npc-02-xiaochuan/front.png",
+          "path": "apps/web/public/assets/sprites/npc-02-xiaochuan/front.png",
+          "width": 250,
+          "height": 605,
+          "aspectRatio": 0.4132,
+          "bytes": 153665,
+          "sha256": "b3c1d32384146842369d14b935b2fb69967b3411b57cf94ae166a2756743178e"
+        },
+        "side": {
+          "url": "/assets/sprites/npc-02-xiaochuan/side.png",
+          "path": "apps/web/public/assets/sprites/npc-02-xiaochuan/side.png",
+          "width": 242,
+          "height": 611,
+          "aspectRatio": 0.3961,
+          "bytes": 139185,
+          "sha256": "a3a62ede07bf03ac8d4377fc078e20222e131969eadffb38e3f5180442cf3605"
+        },
+        "back": {
+          "url": "/assets/sprites/npc-02-xiaochuan/back.png",
+          "path": "apps/web/public/assets/sprites/npc-02-xiaochuan/back.png",
+          "width": 243,
+          "height": 605,
+          "aspectRatio": 0.4017,
+          "bytes": 142786,
+          "sha256": "283fcf0ffe6ff8219909498d6ffa1cdec855bec99a1138bea92183d427f6070a"
+        }
+      }
+    },
+    "npc-03-bamboo-granny": {
+      "name": "竹匾阿婆",
+      "heightM": 1.72,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/npc-03-bamboo-granny-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/npc-03-bamboo-granny/front.png",
+          "path": "apps/web/public/assets/sprites/npc-03-bamboo-granny/front.png",
+          "width": 256,
+          "height": 634,
+          "aspectRatio": 0.4038,
+          "bytes": 186524,
+          "sha256": "bce2e342707ba4f47a92304af59aa14029992bc5116b0a61f9832fea5717cf52"
+        },
+        "side": {
+          "url": "/assets/sprites/npc-03-bamboo-granny/side.png",
+          "path": "apps/web/public/assets/sprites/npc-03-bamboo-granny/side.png",
+          "width": 323,
+          "height": 629,
+          "aspectRatio": 0.5135,
+          "bytes": 166997,
+          "sha256": "6bd9b03aee425a45ac76d5543b679d89bb3a3b25e58ad4193da3531810d68abe"
+        },
+        "back": {
+          "url": "/assets/sprites/npc-03-bamboo-granny/back.png",
+          "path": "apps/web/public/assets/sprites/npc-03-bamboo-granny/back.png",
+          "width": 256,
+          "height": 631,
+          "aspectRatio": 0.4057,
+          "bytes": 136895,
+          "sha256": "30d30e2a06e8fc087d649afdb0ad756c7ea9daf5480a28afd4b7ad75431e86b7"
+        }
+      }
+    },
+    "npc-04-anar-xinjiang": {
+      "name": "阿娜尔姐姐",
+      "heightM": 1.82,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/npc-04-anar-xinjiang-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/npc-04-anar-xinjiang/front.png",
+          "path": "apps/web/public/assets/sprites/npc-04-anar-xinjiang/front.png",
+          "width": 303,
+          "height": 610,
+          "aspectRatio": 0.4967,
+          "bytes": 200556,
+          "sha256": "2b348d310dce1a7bd3e5e64274e9f938f954334b5800a0a63f49ce0ac025bdb6"
+        },
+        "side": {
+          "url": "/assets/sprites/npc-04-anar-xinjiang/side.png",
+          "path": "apps/web/public/assets/sprites/npc-04-anar-xinjiang/side.png",
+          "width": 224,
+          "height": 600,
+          "aspectRatio": 0.3733,
+          "bytes": 152696,
+          "sha256": "d30a1fbe0c6023bd0e1baf724411aaaf2d57df271683e75ada0e2d8ea5a766a4"
+        },
+        "back": {
+          "url": "/assets/sprites/npc-04-anar-xinjiang/back.png",
+          "path": "apps/web/public/assets/sprites/npc-04-anar-xinjiang/back.png",
+          "width": 302,
+          "height": 605,
+          "aspectRatio": 0.4992,
+          "bytes": 193680,
+          "sha256": "37ab6e4f3b6ce085c30486f528697c948cafd26fb1f6a0cf01a37275a473bdc7"
+        }
+      }
+    },
+    "char-04-hanfu-chibi": {
+      "name": "青蔓哥哥",
+      "heightM": 1.82,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/char-04-hanfu-chibi-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-04-hanfu-chibi/front.png",
+          "path": "apps/web/public/assets/sprites/char-04-hanfu-chibi/front.png",
+          "width": 314,
+          "height": 668,
+          "aspectRatio": 0.4701,
+          "bytes": 246147,
+          "sha256": "186bffd474f8c532ea303efd62e56bef24a3b187b94bc6fb717138185e90e387"
+        },
+        "side": {
+          "url": "/assets/sprites/char-04-hanfu-chibi/side.png",
+          "path": "apps/web/public/assets/sprites/char-04-hanfu-chibi/side.png",
+          "width": 219,
+          "height": 656,
+          "aspectRatio": 0.3338,
+          "bytes": 191556,
+          "sha256": "2727dafc651d6632e0cd0d7de45216b58815c272ef53a0f765992dbbf10fc784"
+        },
+        "back": {
+          "url": "/assets/sprites/char-04-hanfu-chibi/back.png",
+          "path": "apps/web/public/assets/sprites/char-04-hanfu-chibi/back.png",
+          "width": 314,
+          "height": 661,
+          "aspectRatio": 0.475,
+          "bytes": 213033,
+          "sha256": "f718dff042032ab33fecc19d5a7b785a4f1968b828414ac42c45947b6c0a1039"
+        }
+      }
+    },
+    "char-05-yunxian-chibi": {
+      "name": "云弦姐姐",
+      "heightM": 1.82,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/char-05-yunxian-chibi-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-05-yunxian-chibi/front.png",
+          "path": "apps/web/public/assets/sprites/char-05-yunxian-chibi/front.png",
+          "width": 282,
+          "height": 663,
+          "aspectRatio": 0.4253,
+          "bytes": 280406,
+          "sha256": "dd1adb5b1bf1ccc2d963224790f41f89e56493e21969c253535df34bf9f6522d"
+        },
+        "side": {
+          "url": "/assets/sprites/char-05-yunxian-chibi/side.png",
+          "path": "apps/web/public/assets/sprites/char-05-yunxian-chibi/side.png",
+          "width": 224,
+          "height": 663,
+          "aspectRatio": 0.3379,
+          "bytes": 231799,
+          "sha256": "8413d188a11a611c584a73a8c430ba07233862e716c65ed19afb44ac3e229db2"
+        },
+        "back": {
+          "url": "/assets/sprites/char-05-yunxian-chibi/back.png",
+          "path": "apps/web/public/assets/sprites/char-05-yunxian-chibi/back.png",
+          "width": 282,
+          "height": 658,
+          "aspectRatio": 0.4286,
+          "bytes": 255469,
+          "sha256": "cdea93a31d807a83ed81235722f1dde2f5b05ba3e46d911e6761b260e8b4e3e5"
+        }
+      }
+    },
+    "char-pilot": {
+      "name": "休闲驾驶员",
+      "heightM": 1.82,
+      "allowMirror": false,
+      "sourceApprovedFile": "assets/approved/sprites/char-pilot-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-pilot/front.png",
+          "path": "apps/web/public/assets/sprites/char-pilot/front.png",
+          "width": 277,
+          "height": 573,
+          "aspectRatio": 0.4834,
+          "bytes": 165489,
+          "sha256": "f5e5b2fe547ed6ee7d7688569687bc071d968a035bd96c89ec4be011fbb4523c"
+        },
+        "side": {
+          "url": "/assets/sprites/char-pilot/side.png",
+          "path": "apps/web/public/assets/sprites/char-pilot/side.png",
+          "width": 266,
+          "height": 573,
+          "aspectRatio": 0.4642,
+          "bytes": 150049,
+          "sha256": "add8a4c7b2f153afceb5ccfcab2bb4b75e570a4d345f5fd69069b2717dee2ce7"
+        },
+        "back": {
+          "url": "/assets/sprites/char-pilot/back.png",
+          "path": "apps/web/public/assets/sprites/char-pilot/back.png",
+          "width": 277,
+          "height": 573,
+          "aspectRatio": 0.4834,
+          "bytes": 144941,
+          "sha256": "d463143f4ed694ad247ea5ce658f420ea22d2c63cd716567ae53c052c9e3505d"
+        }
+      }
+    }
+  }
+}

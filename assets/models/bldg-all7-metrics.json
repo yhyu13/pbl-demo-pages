@@ -1,0 +1,504 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedBy": "scripts/build-lod1-and-metrics-blender.py",
+  "blenderVersion": "5.2.2 LTS",
+  "targetDoorClearHeightM": 2.15,
+  "lod1SwitchDistanceDefaultM": 32.0,
+  "summary": {
+    "totalBuildings": 7,
+    "approvedBuildings": 7,
+    "candidateBuildings": 0,
+    "totalLod0Triangles": 44079,
+    "totalLod1Triangles": 14449,
+    "totalLod0DrawCalls": 7,
+    "totalLod1DrawCalls": 7,
+    "totalLod0Kb": 5594.5,
+    "totalLod1Kb": 1636.0,
+    "aerialFlyoverLod1BudgetOk": true
+  },
+  "buildings": {
+    "B-00": {
+      "buildingId": "B-00",
+      "assetId": "BLDG-00-GLB",
+      "slug": "bldg-00-elementary-school",
+      "name": "萌萌宠村小学校",
+      "approvalStatus": "approved",
+      "sourceGlb": "assets/approved/models/bldg-00-elementary-school.glb",
+      "runtimeLod0Url": "/assets/models/bldg-00-elementary-school.glb",
+      "lod0": {
+        "triangles": 7113,
+        "vertices": 5575,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "bytes": 833796,
+        "kb": 814.3,
+        "sha256": "3764cda83c29ab17e91d23ddf2784b0aa8b7d9494fcb97f4908eb87c61fd801c"
+      },
+      "lod1": {
+        "path": "apps/web/public/assets/models/lod1/bldg-00-elementary-school-lod1.glb",
+        "runtimeUrl": "/assets/models/lod1/bldg-00-elementary-school-lod1.glb",
+        "switchDistanceM": 32.0,
+        "triangles": 2199,
+        "vertices": 2241,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "minY": 0.0,
+        "bytes": 246784,
+        "kb": 241.0,
+        "sha256": "c659e915c13282a6be4dc34ecdaee8229b58e904bff5d6283d33331564f497a9"
+      },
+      "threeJsYUp": {
+        "frontFacingAxis": "+Z",
+        "min": {
+          "x": -6.0,
+          "y": 0.0,
+          "z": -5.83586
+        },
+        "max": {
+          "x": 6.0,
+          "y": 7.95532,
+          "z": 5.836
+        },
+        "size": {
+          "width": 12.0,
+          "height": 7.95532,
+          "depth": 11.67185
+        },
+        "center": {
+          "x": 0.0,
+          "y": 3.97766,
+          "z": 7e-05
+        },
+        "minY": 0.0,
+        "frontPlinthEdgeZ": 5.836
+      },
+      "scaleRecommendation": {
+        "targetDoorClearHeightM": 2.15,
+        "rawDoorClearHeightM": 1.92,
+        "scaleToDoorHeight215m": 1.12,
+        "scaledDimensionsM": {
+          "width": 13.44,
+          "height": 8.91,
+          "depth": 13.072
+        },
+        "scaledFrontPlinthEdgeZ": 6.536
+      }
+    },
+    "B-01": {
+      "buildingId": "B-01",
+      "assetId": "BLDG-01-GLB",
+      "slug": "bldg-01-suhang",
+      "name": "苏杭院落",
+      "approvalStatus": "approved",
+      "sourceGlb": "assets/approved/models/bldg-01-suhang.glb",
+      "runtimeLod0Url": "/assets/models/bldg-01-suhang.glb",
+      "lod0": {
+        "triangles": 5911,
+        "vertices": 5013,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "bytes": 706324,
+        "kb": 689.8,
+        "sha256": "ae308ed68e246d82e4202ab92d0064a9e143e388805ab106f839dba3571fedc9"
+      },
+      "lod1": {
+        "path": "apps/web/public/assets/models/lod1/bldg-01-suhang-lod1.glb",
+        "runtimeUrl": "/assets/models/lod1/bldg-01-suhang-lod1.glb",
+        "switchDistanceM": 32.0,
+        "triangles": 1950,
+        "vertices": 2215,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "minY": 0.0,
+        "bytes": 198568,
+        "kb": 193.9,
+        "sha256": "de56b7a8aed8a380456647743cdae8b639baceb7878674824f2e0df1fad835f3"
+      },
+      "threeJsYUp": {
+        "frontFacingAxis": "+Z",
+        "min": {
+          "x": -5.25,
+          "y": 0.0,
+          "z": -4.65498
+        },
+        "max": {
+          "x": 5.25,
+          "y": 6.39626,
+          "z": 4.65485
+        },
+        "size": {
+          "width": 10.5,
+          "height": 6.39626,
+          "depth": 9.30983
+        },
+        "center": {
+          "x": 0.0,
+          "y": 3.19813,
+          "z": -7e-05
+        },
+        "minY": 0.0,
+        "frontPlinthEdgeZ": 4.65485
+      },
+      "scaleRecommendation": {
+        "targetDoorClearHeightM": 2.15,
+        "rawDoorClearHeightM": 2.68,
+        "scaleToDoorHeight215m": 0.8,
+        "scaledDimensionsM": {
+          "width": 8.4,
+          "height": 5.117,
+          "depth": 7.448
+        },
+        "scaledFrontPlinthEdgeZ": 3.724
+      }
+    },
+    "B-02": {
+      "buildingId": "B-02",
+      "assetId": "BLDG-02-GLB",
+      "slug": "bldg-02-xinjiang",
+      "name": "新疆阿以旺小院",
+      "approvalStatus": "approved",
+      "sourceGlb": "assets/approved/models/bldg-02-xinjiang.glb",
+      "runtimeLod0Url": "/assets/models/bldg-02-xinjiang.glb",
+      "lod0": {
+        "triangles": 6753,
+        "vertices": 7314,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "bytes": 842852,
+        "kb": 823.1,
+        "sha256": "4baf84be69ab022cb5b016211c64d19bf864e252c522af3e0b1ad24559e50de5"
+      },
+      "lod1": {
+        "path": "apps/web/public/assets/models/lod1/bldg-02-xinjiang-lod1.glb",
+        "runtimeUrl": "/assets/models/lod1/bldg-02-xinjiang-lod1.glb",
+        "switchDistanceM": 32.0,
+        "triangles": 2150,
+        "vertices": 2996,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "minY": 0.0,
+        "bytes": 283208,
+        "kb": 276.6,
+        "sha256": "cb9e0e3b318570c6b38e1cad2abf725965519f65320e3307f23052a6f7a45270"
+      },
+      "threeJsYUp": {
+        "frontFacingAxis": "+Z",
+        "min": {
+          "x": -5.6,
+          "y": 0.0,
+          "z": -5.26077
+        },
+        "max": {
+          "x": 5.6,
+          "y": 8.92418,
+          "z": 5.26106
+        },
+        "size": {
+          "width": 11.2,
+          "height": 8.92418,
+          "depth": 10.52183
+        },
+        "center": {
+          "x": 0.0,
+          "y": 4.46209,
+          "z": 0.00014
+        },
+        "minY": 0.0,
+        "frontPlinthEdgeZ": 5.26106
+      },
+      "scaleRecommendation": {
+        "targetDoorClearHeightM": 2.15,
+        "rawDoorClearHeightM": 2.33,
+        "scaleToDoorHeight215m": 0.92,
+        "scaledDimensionsM": {
+          "width": 10.304,
+          "height": 8.21,
+          "depth": 9.68
+        },
+        "scaledFrontPlinthEdgeZ": 4.84
+      }
+    },
+    "B-03": {
+      "buildingId": "B-03",
+      "assetId": "BLDG-03-GLB",
+      "slug": "bldg-03-yurt",
+      "name": "现代蒙古包营地",
+      "approvalStatus": "approved",
+      "sourceGlb": "assets/approved/models/bldg-03-yurt.glb",
+      "runtimeLod0Url": "/assets/models/bldg-03-yurt.glb",
+      "lod0": {
+        "triangles": 5460,
+        "vertices": 4234,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "bytes": 726672,
+        "kb": 709.6,
+        "sha256": "2637dc5eb00cb021f8346ac243cdb09456c9093424d907e9f6000bc65b678b79"
+      },
+      "lod1": {
+        "path": "apps/web/public/assets/models/lod1/bldg-03-yurt-lod1.glb",
+        "runtimeUrl": "/assets/models/lod1/bldg-03-yurt-lod1.glb",
+        "switchDistanceM": 32.0,
+        "triangles": 1900,
+        "vertices": 1953,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "minY": 0.0,
+        "bytes": 201132,
+        "kb": 196.4,
+        "sha256": "bacb147a4df3990bee88cef05a582e16f65e43754272e918694a4f735950825f"
+      },
+      "threeJsYUp": {
+        "frontFacingAxis": "+Z",
+        "min": {
+          "x": -4.8,
+          "y": 0.0,
+          "z": -4.8
+        },
+        "max": {
+          "x": 4.8,
+          "y": 5.61362,
+          "z": 4.8
+        },
+        "size": {
+          "width": 9.6,
+          "height": 5.61362,
+          "depth": 9.6
+        },
+        "center": {
+          "x": 0.0,
+          "y": 2.80681,
+          "z": -0.0
+        },
+        "minY": 0.0,
+        "frontPlinthEdgeZ": 4.8
+      },
+      "scaleRecommendation": {
+        "targetDoorClearHeightM": 2.15,
+        "rawDoorClearHeightM": 2.43,
+        "scaleToDoorHeight215m": 0.88,
+        "scaledDimensionsM": {
+          "width": 8.448,
+          "height": 4.94,
+          "depth": 8.448
+        },
+        "scaledFrontPlinthEdgeZ": 4.224
+      }
+    },
+    "B-04": {
+      "buildingId": "B-04",
+      "assetId": "BLDG-04-GLB",
+      "slug": "bldg-04-qilou",
+      "name": "海南骑楼小铺",
+      "approvalStatus": "approved",
+      "sourceGlb": "assets/approved/models/bldg-04-qilou.glb",
+      "runtimeLod0Url": "/assets/models/bldg-04-qilou.glb",
+      "lod0": {
+        "triangles": 4462,
+        "vertices": 4439,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "bytes": 646792,
+        "kb": 631.6,
+        "sha256": "00d213784b83f11e7e48fda900c1a3bf6b1c007cad4942dc6a1213d72b096ad5"
+      },
+      "lod1": {
+        "path": "apps/web/public/assets/models/lod1/bldg-04-qilou-lod1.glb",
+        "runtimeUrl": "/assets/models/lod1/bldg-04-qilou-lod1.glb",
+        "switchDistanceM": 32.0,
+        "triangles": 1850,
+        "vertices": 2330,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "minY": 0.0,
+        "bytes": 179208,
+        "kb": 175.0,
+        "sha256": "15e2a0c9ea1ff27fdd45ce0aceffe437613d19722d271a6a5fe14c6b1e720d57"
+      },
+      "threeJsYUp": {
+        "frontFacingAxis": "+Z",
+        "min": {
+          "x": -4.4,
+          "y": 0.0,
+          "z": -5.28258
+        },
+        "max": {
+          "x": 4.40011,
+          "y": 9.50174,
+          "z": 5.28258
+        },
+        "size": {
+          "width": 8.80011,
+          "height": 9.50174,
+          "depth": 10.56516
+        },
+        "center": {
+          "x": 5e-05,
+          "y": 4.75087,
+          "z": -0.0
+        },
+        "minY": 0.0,
+        "frontPlinthEdgeZ": 5.28258
+      },
+      "scaleRecommendation": {
+        "targetDoorClearHeightM": 2.15,
+        "rawDoorClearHeightM": 2.44,
+        "scaleToDoorHeight215m": 0.88,
+        "scaledDimensionsM": {
+          "width": 7.744,
+          "height": 8.362,
+          "depth": 9.297
+        },
+        "scaledFrontPlinthEdgeZ": 4.649
+      }
+    },
+    "B-05": {
+      "buildingId": "B-05",
+      "assetId": "BLDG-05-GLB",
+      "slug": "bldg-05-bathhouse",
+      "name": "东北温泉汤馆",
+      "approvalStatus": "approved",
+      "sourceGlb": "assets/approved/models/bldg-05-bathhouse.glb",
+      "runtimeLod0Url": "/assets/models/bldg-05-bathhouse.glb",
+      "lod0": {
+        "triangles": 7224,
+        "vertices": 5867,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "bytes": 980244,
+        "kb": 957.3,
+        "sha256": "ed237aff5996d6c9af056c4982bdeb8249c6e3c0e4a87ca908f52adca4460eab"
+      },
+      "lod1": {
+        "path": "apps/web/public/assets/models/lod1/bldg-05-bathhouse-lod1.glb",
+        "runtimeUrl": "/assets/models/lod1/bldg-05-bathhouse-lod1.glb",
+        "switchDistanceM": 32.0,
+        "triangles": 2200,
+        "vertices": 2441,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "minY": 0.0,
+        "bytes": 293340,
+        "kb": 286.5,
+        "sha256": "da19f8d642e0750f9b6458591178372468e119b2f0d4df10eed4e8993171fd04"
+      },
+      "threeJsYUp": {
+        "frontFacingAxis": "+Z",
+        "min": {
+          "x": -5.0,
+          "y": 0.0,
+          "z": -5.03443
+        },
+        "max": {
+          "x": 5.00003,
+          "y": 9.79353,
+          "z": 5.03443
+        },
+        "size": {
+          "width": 10.00003,
+          "height": 9.79353,
+          "depth": 10.06886
+        },
+        "center": {
+          "x": 1e-05,
+          "y": 4.89676,
+          "z": -0.0
+        },
+        "minY": 0.0,
+        "frontPlinthEdgeZ": 5.03443
+      },
+      "scaleRecommendation": {
+        "targetDoorClearHeightM": 2.15,
+        "rawDoorClearHeightM": 2.53,
+        "scaleToDoorHeight215m": 0.85,
+        "scaledDimensionsM": {
+          "width": 8.5,
+          "height": 8.325,
+          "depth": 8.559
+        },
+        "scaledFrontPlinthEdgeZ": 4.279
+      }
+    },
+    "B-06": {
+      "buildingId": "B-06",
+      "assetId": "BLDG-06-GLB",
+      "slug": "bldg-06-party-center",
+      "name": "现代党群服务中心",
+      "approvalStatus": "approved",
+      "sourceGlb": "assets/approved/models/bldg-06-party-center.glb",
+      "runtimeLod0Url": "/assets/models/bldg-06-party-center.glb",
+      "lod0": {
+        "triangles": 7156,
+        "vertices": 5856,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "bytes": 992008,
+        "kb": 968.8,
+        "sha256": "e702e41b0916585fa0342154e1795944331e0780b34d0d6dee9d97d212862b57"
+      },
+      "lod1": {
+        "path": "apps/web/public/assets/models/lod1/bldg-06-party-center-lod1.glb",
+        "runtimeUrl": "/assets/models/lod1/bldg-06-party-center-lod1.glb",
+        "switchDistanceM": 32.0,
+        "triangles": 2200,
+        "vertices": 2433,
+        "materials": 1,
+        "drawCallsEstimate": 1,
+        "doubleSided": false,
+        "minY": 0.0,
+        "bytes": 273024,
+        "kb": 266.6,
+        "sha256": "788a93af8d034a06595b1eaf2715081a21fc773d1ecf888bc7976f7194fd9ee6"
+      },
+      "threeJsYUp": {
+        "frontFacingAxis": "+Z",
+        "min": {
+          "x": -5.9,
+          "y": 0.0,
+          "z": -5.90578
+        },
+        "max": {
+          "x": 5.90002,
+          "y": 8.2882,
+          "z": 5.90578
+        },
+        "size": {
+          "width": 11.80002,
+          "height": 8.2882,
+          "depth": 11.81155
+        },
+        "center": {
+          "x": 1e-05,
+          "y": 4.1441,
+          "z": -0.0
+        },
+        "minY": 0.0,
+        "frontPlinthEdgeZ": 5.90578
+      },
+      "scaleRecommendation": {
+        "targetDoorClearHeightM": 2.15,
+        "rawDoorClearHeightM": 1.99,
+        "scaleToDoorHeight215m": 1.08,
+        "scaledDimensionsM": {
+          "width": 12.744,
+          "height": 8.951,
+          "depth": 12.756
+        },
+        "scaledFrontPlinthEdgeZ": 6.378
+      }
+    }
+  }
+}

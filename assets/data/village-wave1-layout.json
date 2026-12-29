@@ -1,0 +1,1819 @@
+{
+  "schemaVersion": "village-wave1.v1",
+  "projectTitle": "萌萌宠村 · 迎新日（Stage C Wave 1 整村 7 栋与 S2/S3 实景策划表）",
+  "decisionRefs": [
+    "D-23",
+    "D-36",
+    "D-37",
+    "D-38",
+    "D-41",
+    "D-42"
+  ],
+  "lockedTerms": [
+    "萌友",
+    "AI 平板",
+    "心愿卡",
+    "成就墙"
+  ],
+  "world": {
+    "widthM": 68,
+    "depthM": 60,
+    "bounds": {
+      "minX": -34,
+      "maxX": 34,
+      "minZ": -31,
+      "maxZ": 29
+    },
+    "groundY": 0,
+    "walkLoopTargetMinutes": "2–3",
+    "zeroAirWalls": true,
+    "interactRadiusM": 2.4,
+    "heightCalibrationNote": "全村 13 位角色身高与 allowMirror 锁（8 false / 5 true）100% 对齐全仓 GDD/ADD/TDD 唯一真源标尺（1.82 / 1.72 / 1.52 / 1.18 / 0.52 m）。",
+    "liveActsInWave1": [
+      "SB-01",
+      "SB-02",
+      "SB-03"
+    ],
+    "storyboardActsPendingWave2": [
+      "SB-04",
+      "SB-05",
+      "SB-06"
+    ]
+  },
+  "buildings": [
+    {
+      "id": "B-00",
+      "name": "萌萌宠村小学校",
+      "zone": "中央核心",
+      "modelFile": "bldg-00-elementary-school.glb",
+      "pos": {
+        "x": 0,
+        "y": 0,
+        "z": -4
+      },
+      "rotationYRad": 0,
+      "facing": "+Z",
+      "footprintM": {
+        "w": 11.5,
+        "d": 6.4
+      },
+      "landmarks": {
+        "schoolGateSteps": {
+          "x": 0,
+          "y": 0,
+          "z": 0.4
+        },
+        "craftPavilionSE": {
+          "x": 5.8,
+          "y": 0,
+          "z": -0.4
+        }
+      },
+      "gameplayRole": "S1 迎新出发点与郝博士迎新位；庭院东南木凉亭在 S1 埋下粘土备料伏笔，Wave 2 承接 S5 手作与收桌。"
+    },
+    {
+      "id": "B-06",
+      "name": "现代党群服务中心",
+      "zone": "西侧中段（介于 B-02 与 B-05 之间，严守 D-23）",
+      "modelFile": "bldg-06-party-center.glb",
+      "pos": {
+        "x": -20,
+        "y": 0,
+        "z": -0.5
+      },
+      "rotationYRad": 1.5708,
+      "facing": "+X",
+      "footprintM": {
+        "w": 6.4,
+        "d": 9.6
+      },
+      "landmarks": {
+        "woodenRampEntry": {
+          "x": -15.2,
+          "y": 0,
+          "z": 0.7
+        },
+        "frontCourtyardLawn": {
+          "x": -13.0,
+          "y": 0,
+          "z": -0.5
+        }
+      },
+      "gameplayRole": "顺时针环村首站（林妈妈心愿卡 #1 与屋后首箱教学）；Wave 2 承接 S8 全村双排合影真结局。"
+    },
+    {
+      "id": "B-02",
+      "name": "现代新疆阿以旺小院",
+      "zone": "西北",
+      "modelFile": "bldg-02-xinjiang.glb",
+      "pos": {
+        "x": -18,
+        "y": 0,
+        "z": -16
+      },
+      "rotationYRad": 0.45,
+      "facing": "+X/+Z",
+      "footprintM": {
+        "w": 9.4,
+        "d": 6.0
+      },
+      "landmarks": {
+        "grapeTrellisFront": {
+          "x": -14.6,
+          "y": 0,
+          "z": -11.4
+        }
+      },
+      "gameplayRole": "顺时针第 2 站（阿娜尔姐姐在花格窗葡萄架下聊心愿卡 #2）。"
+    },
+    {
+      "id": "B-03",
+      "name": "现代蒙古包营地",
+      "zone": "正北偏西（避开 B-00 屋脊中轴，屋后留 3.3 m 绕行草坡）",
+      "modelFile": "bldg-03-yurt.glb",
+      "pos": {
+        "x": -3.0,
+        "y": 0,
+        "z": -23.5
+      },
+      "rotationYRad": 0,
+      "facing": "+Z",
+      "footprintM": {
+        "w": 8.4,
+        "d": 8.4
+      },
+      "landmarks": {
+        "yurtFrontMeadow": {
+          "x": -3.0,
+          "y": 0,
+          "z": -17.5
+        }
+      },
+      "gameplayRole": "顺时针第 3 站（云弦姐姐在蒙古包前放风筝聊心愿卡 #3）。"
+    },
+    {
+      "id": "B-01",
+      "name": "苏杭一层新中式院落",
+      "zone": "东北（西晒秋院 + B-01 自带真圆月亮门东侧桃树下）",
+      "modelFile": "bldg-01-suhang.glb",
+      "pos": {
+        "x": 18,
+        "y": 0,
+        "z": -15
+      },
+      "rotationYRad": -0.25,
+      "facing": "+Z",
+      "footprintM": {
+        "w": 10.2,
+        "d": 6.2
+      },
+      "landmarks": {
+        "frontDryingRack": {
+          "x": 13.8,
+          "y": 0,
+          "z": -10.8
+        },
+        "moonGateWalkway": {
+          "x": 19.6,
+          "y": 0,
+          "z": -11.8
+        },
+        "eastPeachGallery": {
+          "x": 23.2,
+          "y": 0,
+          "z": -13.2
+        }
+      },
+      "gameplayRole": "顺时针第 4–5 站：前院见竹匾阿婆（心愿卡 #4），顺接 B-01 自带真圆月亮门走 9.87 m 即可在东侧桃树下遇见青蔓哥哥（心愿卡 #5，零假月亮门、零扎堆）。"
+    },
+    {
+      "id": "B-04",
+      "name": "现代海南骑楼小铺",
+      "zone": "东南",
+      "modelFile": "bldg-04-qilou.glb",
+      "pos": {
+        "x": 19,
+        "y": 0,
+        "z": 8
+      },
+      "rotationYRad": -1.15,
+      "facing": "-X/+Z",
+      "footprintM": {
+        "w": 9.8,
+        "d": 6.4
+      },
+      "landmarks": {
+        "promenadeSpot": {
+          "x": 15.2,
+          "y": 0,
+          "z": 12.6
+        },
+        "extendedCounterStage": {
+          "x": 14.4,
+          "y": 0,
+          "z": 8.4
+        }
+      },
+      "gameplayRole": "顺时针第 6 站（中学生小川在骑楼步道聊心愿卡 #6）；一楼橙白遮阳棚外探露天吧台在 Wave 2 承接 S7 摆摊。"
+    },
+    {
+      "id": "B-05",
+      "name": "东北温泉汤馆与冰雕角",
+      "zone": "西南（与 B-06 拉开宽敞草坪走廊，紧邻西南大 H 停机坪）",
+      "modelFile": "bldg-05-bathhouse.glb",
+      "pos": {
+        "x": -19.5,
+        "y": 0,
+        "z": 16.5
+      },
+      "rotationYRad": 0.78,
+      "facing": "+X/-Z",
+      "footprintM": {
+        "w": 9.2,
+        "d": 6.2
+      },
+      "landmarks": {
+        "iceSculptureCorner": {
+          "x": -14.6,
+          "y": 0,
+          "z": 14.2
+        },
+        "swHelipad": {
+          "x": -9.5,
+          "y": 0,
+          "z": 21.0
+        }
+      },
+      "gameplayRole": "自由探索彩蛋区：噗噜在 B-05 自带真冰雕小熊旁暖手并提示屋后宝箱，旁侧西南大 H 停机坪停放亮黄小直升机与驾驶员叔叔。"
+    }
+  ],
+  "specialZones": {
+    "pocketParkFountain": {
+      "id": "PARK-01",
+      "name": "东南口袋公园音乐喷泉",
+      "zone": "B-00 小学东南侧与 B-04 骑楼之间",
+      "center": {
+        "x": 9.0,
+        "y": 0,
+        "z": 7.0
+      },
+      "fountainRadiusM": 1.6,
+      "tiles": [
+        {
+          "id": "tile_do",
+          "note": "Do",
+          "assignedRole": "player",
+          "pos": {
+            "x": 6.2,
+            "y": 0,
+            "z": 5.8
+          },
+          "radiusM": 1.15,
+          "glowColor": "#FF9E57"
+        },
+        {
+          "id": "tile_re",
+          "note": "Re",
+          "assignedRole": "starbao",
+          "pos": {
+            "x": 9.0,
+            "y": 0,
+            "z": 10.2
+          },
+          "radiusM": 1.15,
+          "glowColor": "#56C2F0"
+        },
+        {
+          "id": "tile_mi",
+          "note": "Mi",
+          "assignedRole": "empty_in_s2_xiaopi_in_s6",
+          "pos": {
+            "x": 11.8,
+            "y": 0,
+            "z": 5.8
+          },
+          "radiusM": 1.15,
+          "glowColor": "#8AD66A"
+        }
+      ],
+      "s2Cutscene": {
+        "triggerCondition": "playerStepsOn(tile_do) && !fountainCutsceneDone",
+        "starbaoAutoLandsOn": "tile_re",
+        "miTileLit": false,
+        "waterHeightM": 0,
+        "zeroBacktrackAiPadCall": true,
+        "unlocksWishCards": true,
+        "beats": [
+          {
+            "speaker": "星宝",
+            "speakerId": "starbao",
+            "line": "咱俩才亮两块砖，还差第三块！",
+            "audioKey": "starbaoTwoOfThree"
+          },
+          {
+            "speaker": "星宝",
+            "speakerId": "starbao",
+            "line": "找郝博士，用粘土再捏只小派吧！",
+            "audioKey": "fountainNeedPi"
+          },
+          {
+            "speaker": "郝博士（AI 平板连线）",
+            "speakerId": "dr_hao",
+            "line": "粘土摆在凉亭啦！先收六张心愿卡！",
+            "audioKey": "drHaoPadCall"
+          },
+          {
+            "speaker": "星宝",
+            "speakerId": "starbao",
+            "line": "先去西边党群找林妈妈，顺路逛一圈！",
+            "audioKey": "wayfind_1"
+          }
+        ]
+      }
+    },
+    "swHelipad": {
+      "id": "HELI-01",
+      "name": "西南大 H 停机坪",
+      "center": {
+        "x": -9.5,
+        "y": 0,
+        "z": 21.0
+      },
+      "radiusM": 3.4,
+      "outerPadMaxZ": 25.5,
+      "prop": "暖黄小直升机",
+      "distanceFromB05EdgeM": 5.4
+    },
+    "b01MoonGateWalkway": {
+      "id": "B01-MOONGATE",
+      "name": "B-01 自带真圆月亮门走道",
+      "usesBuiltInB01MoonGate": true,
+      "entryPos": {
+        "x": 16.4,
+        "y": 0,
+        "z": -11.0
+      },
+      "gateCenterPos": {
+        "x": 19.6,
+        "y": 0,
+        "z": -11.8
+      },
+      "exitPos": {
+        "x": 22.4,
+        "y": 0,
+        "z": -12.6
+      },
+      "walkableWidthM": 2.4,
+      "note": "直接使用 B-01 模型自带真圆月亮门（不叠加额外假月亮门），连接前院竹匾阿婆与东侧桃树下青蔓哥哥。"
+    }
+  },
+  "characters": {
+    "coreCast": [
+      {
+        "id": "CHAR-01A",
+        "role": "player_girl",
+        "name": "女孩主角（默认张小科）",
+        "heightM": 1.18,
+        "allowMirror": true,
+        "spriteFile": "char-01a-hero-girl-px.jpg",
+        "spawnPos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 3.2
+        }
+      },
+      {
+        "id": "CHAR-01B",
+        "role": "player_boy",
+        "name": "男孩主角（默认张小科）",
+        "heightM": 1.18,
+        "allowMirror": true,
+        "spriteFile": "char-01b-hero-boy-px.jpg",
+        "spawnPos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 3.2
+        }
+      },
+      {
+        "id": "CHAR-02",
+        "role": "mentor",
+        "name": "郝博士",
+        "buildingId": "B-00",
+        "heightM": 1.82,
+        "allowMirror": false,
+        "spriteFile": "char-02-dr-hao-px.jpg",
+        "pos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0
+        },
+        "dialogues": {
+          "s1Welcome": [
+            {
+              "line": "欢迎来萌宠迎新日！我刚把粘土摆齐啦！",
+              "audioKey": "drHaoGreeting"
+            },
+            {
+              "line": "拿上 AI 平板，去村里找萌宠灵感吧！",
+              "audioKey": "drHaoGreeting_2"
+            }
+          ],
+          "afterFountainReminder": [
+            {
+              "line": "六张心愿卡亮齐，就回凉亭捏小派！",
+              "audioKey": "drHaoAfterFountain"
+            }
+          ]
+        }
+      },
+      {
+        "id": "CHAR-STARBAO",
+        "role": "companion_starbao",
+        "name": "萌友 · 星宝",
+        "heightM": 0.52,
+        "allowMirror": true,
+        "syncFlipXWithPlayer": true,
+        "spriteFile": "char-starbao-px.jpg",
+        "followOffset": {
+          "x": -0.75,
+          "y": 0.72,
+          "z": 0.2
+        },
+        "dialogues": {
+          "greeting": {
+            "line": "萌宠迎新日到啦！咱萌友俩去转转！",
+            "audioKey": "opening"
+          },
+          "wayfindDrHao": {
+            "line": "郝博士在萌宠校门口，正等你呢！",
+            "audioKey": "wayfind_0"
+          },
+          "wayfindFountain": {
+            "line": "东边萌宠公园彩砖会响，去看看吧！",
+            "audioKey": "wayfind_2"
+          },
+          "wayfindNeighbor": {
+            "line": "顺着暖金丝带，去听邻居聊心愿吧！",
+            "audioKey": "wayfind_1"
+          }
+        }
+      },
+      {
+        "id": "CHAR-XIAOPI",
+        "role": "companion_xiaopi_scale_check_only",
+        "name": "萌友 · 小派（Wave 1 默认隐藏）",
+        "heightM": 0.52,
+        "allowMirror": false,
+        "spriteFile": "char-xiaopi-clay-robot-5view-px.jpg",
+        "hiddenByDefaultInWave1": true,
+        "unlockTrigger": "founder_scale_hardware_drawer",
+        "pos": {
+          "x": 1.4,
+          "y": 0.0,
+          "z": 2.2
+        },
+        "note": "严锁 allowMirror=false 保护腹部 π 与卷尾；Wave 1 仅限核验抽屉手动显示，S5 手作完成后于 Wave 2 正式进村跟随。"
+      }
+    ],
+    "wishCardNeighbors": [
+      {
+        "wishId": "wish_01",
+        "clockwiseOrder": 1,
+        "id": "npc_01_lin_mama",
+        "assetId": "NPC-01",
+        "name": "林妈妈",
+        "buildingId": "B-06",
+        "spotLabel": "党群木坡道前",
+        "heightM": 1.82,
+        "allowMirror": false,
+        "spriteFile": "npc-01-lin-mama-px.jpg",
+        "pos": {
+          "x": -12.2,
+          "y": 0.0,
+          "z": 3.0
+        },
+        "wishCard": {
+          "title": "暖心软萌陪伴",
+          "colorName": "草绿心愿卡",
+          "colorHex": "#4CAF7D",
+          "featureTag": "暖心安抚 · 轻巧小挂环"
+        },
+        "beforeFountain": [
+          {
+            "line": "刚叠好晒暖的小被子，推车上坡真省劲！",
+            "audioKey": "npc_lin_mama_before_1"
+          },
+          {
+            "line": "萌宠迎新日真热闹，宝宝正盼着新萌友！",
+            "audioKey": "npc_lin_mama_before_2"
+          }
+        ],
+        "wishInterview": [
+          {
+            "line": "刚叠好小被子推车上来，院里暖烘烘的！",
+            "audioKey": "npc_lin_mama_wish_1"
+          },
+          {
+            "line": "扶手挂个软萌小挂环，暖心安抚不闷啦！",
+            "audioKey": "npc_lin_mama_wish_2"
+          }
+        ]
+      },
+      {
+        "wishId": "wish_02",
+        "clockwiseOrder": 2,
+        "id": "npc_04_anar",
+        "assetId": "NPC-04",
+        "name": "阿娜尔姐姐",
+        "buildingId": "B-02",
+        "spotLabel": "新疆葡萄架前",
+        "heightM": 1.82,
+        "allowMirror": false,
+        "spriteFile": "npc-04-anar-xinjiang-px.jpg",
+        "pos": {
+          "x": -14.6,
+          "y": 0.0,
+          "z": -10.8
+        },
+        "wishCard": {
+          "title": "甜香葡萄挂饰",
+          "colorName": "珊瑚红心愿卡",
+          "colorHex": "#E06C54",
+          "featureTag": "鲜亮色彩 · 甜香葡萄挂饰"
+        },
+        "beforeFountain": [
+          {
+            "line": "刚把葡萄洗净摆满篮，花格窗边真凉快！",
+            "audioKey": "npc_anar_before_1"
+          },
+          {
+            "line": "快带萌友星宝进来乘凉，尝尝甜葡萄呀！",
+            "audioKey": "npc_anar_before_2"
+          }
+        ],
+        "wishInterview": [
+          {
+            "line": "葡萄刚洗净装满篮，甜香飘满花格院！",
+            "audioKey": "npc_anar_wish_1"
+          },
+          {
+            "line": "加颗甜香葡萄挂饰，鲜亮小派晃着好看！",
+            "audioKey": "npc_anar_wish_2"
+          }
+        ]
+      },
+      {
+        "wishId": "wish_03",
+        "clockwiseOrder": 3,
+        "id": "char_05_yunxian",
+        "assetId": "CHAR-05",
+        "name": "云弦姐姐",
+        "buildingId": "B-03",
+        "spotLabel": "蒙古包营地前",
+        "heightM": 1.82,
+        "allowMirror": false,
+        "spriteFile": "char-05-yunxian-chibi-px.jpg",
+        "pos": {
+          "x": -3.0,
+          "y": 0.0,
+          "z": -17.5
+        },
+        "wishCard": {
+          "title": "风筝轻盈活泼",
+          "colorName": "晚霞紫心愿卡",
+          "colorHex": "#8E7CC3",
+          "featureTag": "爱放风筝 · 活泼轻盈稳当"
+        },
+        "beforeFountain": [
+          {
+            "line": "毡房边绳和风筝线刚系紧，风大也不怕！",
+            "audioKey": "npc_yunxian_before_1"
+          },
+          {
+            "line": "萌宠迎新日风真好，咱们一起放风筝吧！",
+            "audioKey": "npc_yunxian_before_2"
+          }
+        ],
+        "wishInterview": [
+          {
+            "line": "刚系紧风筝线和边绳，迎风站得稳稳的！",
+            "audioKey": "npc_yunxian_wish_1"
+          },
+          {
+            "line": "想要爱放风筝的小派，活泼轻盈又稳当！",
+            "audioKey": "npc_yunxian_wish_2"
+          }
+        ]
+      },
+      {
+        "wishId": "wish_04",
+        "clockwiseOrder": 4,
+        "id": "npc_03_granny",
+        "assetId": "NPC-03",
+        "name": "竹匾阿婆",
+        "buildingId": "B-01",
+        "spotLabel": "苏杭院前晒秋架旁",
+        "heightM": 1.72,
+        "allowMirror": false,
+        "spriteFile": "npc-03-bamboo-granny-px.jpg",
+        "pos": {
+          "x": 13.8,
+          "y": 0.0,
+          "z": -10.2
+        },
+        "wishCard": {
+          "title": "暖阳红柿手巧",
+          "colorName": "暖黄心愿卡",
+          "colorHex": "#E8B931",
+          "featureTag": "暖阳红柿 · 圆润手巧勤快"
+        },
+        "beforeFountain": [
+          {
+            "line": "红柿子刚翻好面装匾，院里亮堂堂的！",
+            "audioKey": "npc_granny_before_1"
+          },
+          {
+            "line": "萌宠迎新日真喜庆，往月亮门里逛逛呀！",
+            "audioKey": "npc_granny_before_2"
+          }
+        ],
+        "wishInterview": [
+          {
+            "line": "红柿子刚翻晒进竹匾，亲手忙活心里暖！",
+            "audioKey": "npc_granny_wish_1"
+          },
+          {
+            "line": "手巧圆润的暖阳小派，看着喜庆又勤快！",
+            "audioKey": "npc_granny_wish_2"
+          }
+        ]
+      },
+      {
+        "wishId": "wish_05",
+        "clockwiseOrder": 5,
+        "id": "char_04_qingman",
+        "assetId": "CHAR-04",
+        "name": "青蔓哥哥",
+        "buildingId": "B-01",
+        "spotLabel": "圆月亮门后桃树下",
+        "heightM": 1.82,
+        "allowMirror": false,
+        "spriteFile": "char-04-hanfu-chibi-px.jpg",
+        "pos": {
+          "x": 23.2,
+          "y": 0.0,
+          "z": -13.2
+        },
+        "wishCard": {
+          "title": "风铃清音国风",
+          "colorName": "竹青心愿卡",
+          "colorHex": "#3BA59A",
+          "featureTag": "风铃清音 · 国风雅致飘带"
+        },
+        "beforeFountain": [
+          {
+            "line": "刚把小风铃挂上曲廊，桃柳风吹真舒服！",
+            "audioKey": "npc_qingman_before_1"
+          },
+          {
+            "line": "穿过圆月亮门来赏桃，带萌友听风铃吧！",
+            "audioKey": "npc_qingman_before_2"
+          }
+        ],
+        "wishInterview": [
+          {
+            "line": "曲廊风铃刚挂齐，微风一吹叮当真清脆！",
+            "audioKey": "npc_qingman_wish_1"
+          },
+          {
+            "line": "给小派缀上风铃飘带，走起路来雅致清音！",
+            "audioKey": "npc_qingman_wish_2"
+          }
+        ]
+      },
+      {
+        "wishId": "wish_06",
+        "clockwiseOrder": 6,
+        "id": "npc_02_xiaochuan",
+        "assetId": "NPC-02",
+        "name": "中学生小川",
+        "buildingId": "B-04",
+        "spotLabel": "海南骑楼步道旁",
+        "heightM": 1.52,
+        "allowMirror": true,
+        "spriteFile": "npc-02-xiaochuan-px.jpg",
+        "pos": {
+          "x": 15.2,
+          "y": 0.0,
+          "z": 12.6
+        },
+        "wishCard": {
+          "title": "炫酷实用爱探险",
+          "colorName": "晴蓝心愿卡",
+          "colorHex": "#5B9BD5",
+          "featureTag": "炫酷实用 · 爱探险笑脸"
+        },
+        "beforeFountain": [
+          {
+            "line": "刚理顺社区图书角，买杯冰椰子歇歇！",
+            "audioKey": "npc_xiaochuan_before_1"
+          },
+          {
+            "line": "萌宠迎新日逛累了，来骑楼阴凉处歇歇！",
+            "audioKey": "npc_xiaochuan_before_2"
+          }
+        ],
+        "wishInterview": [
+          {
+            "line": "刚整理完社区图书角，喝口冰椰子真爽！",
+            "audioKey": "npc_xiaochuan_wish_1"
+          },
+          {
+            "line": "做只炫酷实用的小派，陪着探险写作业！",
+            "audioKey": "npc_xiaochuan_wish_2"
+          }
+        ]
+      }
+    ],
+    "easterEggCast": [
+      {
+        "id": "char_03_pulu",
+        "assetId": "CHAR-03",
+        "name": "噗噜",
+        "heightM": 1.18,
+        "allowMirror": true,
+        "spriteFile": "char-03-pulu-px.jpg",
+        "s1SchoolGatePos": {
+          "x": -4.8,
+          "y": 0.0,
+          "z": 2.8
+        },
+        "b05IceCornerPos": {
+          "x": -14.6,
+          "y": 0.0,
+          "z": 14.2
+        },
+        "beforeFountain": [
+          {
+            "line": "我去汤馆看冰雕萌宠熊，做萌友叫我！",
+            "audioKey": "npc_pulu_before_1"
+          },
+          {
+            "line": "冰雕小熊摸着冰冰的，屋后还有宝箱哟！",
+            "audioKey": "npc_pulu_before_2"
+          }
+        ],
+        "afterFountain": [
+          {
+            "line": "哇，你要亲手捏新萌宠啦！做好叫我！",
+            "audioKey": "npc_pulu_after_1"
+          },
+          {
+            "line": "冰雕角屋后藏着亮晶晶宝箱，快去瞧瞧！",
+            "audioKey": "npc_pulu_after_2"
+          }
+        ]
+      },
+      {
+        "id": "char_pilot",
+        "assetId": "CHAR-PILOT",
+        "name": "驾驶员叔叔",
+        "buildingId": "B-05",
+        "spotLabel": "西南大 H 停机坪",
+        "heightM": 1.82,
+        "allowMirror": false,
+        "spriteFile": "char-pilot-px.jpg",
+        "pos": {
+          "x": -5.5,
+          "y": 0.0,
+          "z": 21.0
+        },
+        "beforeFountain": [
+          {
+            "line": "刚擦亮直升机玻璃，喝口冰椰子歇歇！",
+            "audioKey": "npc_pilot_before_1"
+          },
+          {
+            "line": "高年级有新萌宠航线，以后带你飞上天！",
+            "audioKey": "npc_pilot_before_2"
+          }
+        ],
+        "afterFountain": [
+          {
+            "line": "刚擦亮直升机！收齐心愿卡再来聊航线！",
+            "audioKey": "npc_pilot_after_1"
+          }
+        ]
+      }
+    ]
+  },
+  "collectibles": {
+    "wave1Coins": [
+      {
+        "id": "coin_01",
+        "pos": {
+          "x": -16.2,
+          "y": 0.75,
+          "z": -5.8
+        },
+        "zone": "B-06 北侧低弧引导 #1"
+      },
+      {
+        "id": "coin_02",
+        "pos": {
+          "x": -18.6,
+          "y": 1.15,
+          "z": -6.6
+        },
+        "zone": "B-06 北侧低弧引导 #2"
+      },
+      {
+        "id": "coin_03",
+        "pos": {
+          "x": -21.4,
+          "y": 1.45,
+          "z": -7.2
+        },
+        "zone": "B-06 北侧低弧引导 #3"
+      },
+      {
+        "id": "coin_04",
+        "pos": {
+          "x": -10.5,
+          "y": 0.6,
+          "z": -18.5
+        },
+        "zone": "B-02 至 B-03 北草坡引导"
+      },
+      {
+        "id": "coin_05",
+        "pos": {
+          "x": 6.5,
+          "y": 0.6,
+          "z": -18.5
+        },
+        "zone": "B-03 至 B-01 北草坡引导"
+      },
+      {
+        "id": "coin_06",
+        "pos": {
+          "x": 19.6,
+          "y": 0.6,
+          "z": -11.8
+        },
+        "zone": "B-01 圆月亮门入口引导"
+      },
+      {
+        "id": "coin_07",
+        "pos": {
+          "x": 13.5,
+          "y": 0.6,
+          "z": 1.5
+        },
+        "zone": "B-01 至 B-04 东侧石板路"
+      },
+      {
+        "id": "coin_08",
+        "pos": {
+          "x": -9.0,
+          "y": 0.6,
+          "z": 12.2
+        },
+        "zone": "中央往西南 B-05 冰雕角引导"
+      },
+      {
+        "id": "coin_09",
+        "pos": {
+          "x": -12.2,
+          "y": 0.6,
+          "z": 17.5
+        },
+        "zone": "B-05 冰雕角通往停机坪引导"
+      },
+      {
+        "id": "coin_10",
+        "pos": {
+          "x": 8.8,
+          "y": 1.35,
+          "z": -13.8
+        },
+        "zone": "跨溪弯木拱桥顶趣味金币"
+      },
+      {
+        "id": "coin_11",
+        "pos": {
+          "x": 17.2,
+          "y": 0.85,
+          "z": -3.4
+        },
+        "zone": "东侧平木步桥中段趣味金币"
+      },
+      {
+        "id": "coin_12",
+        "pos": {
+          "x": -8.6,
+          "y": 0.85,
+          "z": -17.5
+        },
+        "zone": "西北木步桥中段趣味金币"
+      },
+      {
+        "id": "coin_13",
+        "pos": {
+          "x": -14.2,
+          "y": 1.45,
+          "z": 0.7
+        },
+        "zone": "B-06 党群无障碍观景坡中段金币"
+      },
+      {
+        "id": "coin_14",
+        "pos": {
+          "x": -1.6,
+          "y": 5.2,
+          "z": -23.0
+        },
+        "zone": "B-03 蒙古包屋顶趣味金币"
+      },
+      {
+        "id": "coin_15",
+        "pos": {
+          "x": 17.6,
+          "y": 4.7,
+          "z": -14.8
+        },
+        "zone": "B-01 苏杭院落屋顶趣味金币"
+      }
+    ],
+    "wave1EasterChests": [
+      {
+        "id": "chest_01",
+        "name": "向日葵小花宝箱",
+        "rewardId": "pi_prop_01_sunflower",
+        "rewardLabel": "向日葵小花（可戴在新萌友身上）",
+        "pos": {
+          "x": -24.8,
+          "y": 0.0,
+          "z": -7.8
+        },
+        "zone": "B-06 党群北侧外草坪（首箱探索彩蛋，零嵌入）",
+        "spoilerProtectedFromWayfind": true
+      },
+      {
+        "id": "chest_02",
+        "name": "彩珠串宝箱",
+        "rewardId": "pi_prop_02_beads",
+        "rewardLabel": "彩珠串（可戴在新萌友身上）",
+        "pos": {
+          "x": 24.2,
+          "y": 0.0,
+          "z": -19.2
+        },
+        "zone": "B-01 苏杭圆月亮门后桃树屋后",
+        "spoilerProtectedFromWayfind": true
+      },
+      {
+        "id": "chest_03",
+        "name": "冰雪星尘相框宝箱",
+        "rewardId": "keepsake_frame_02",
+        "rewardLabel": "冰雪星尘相框贴纸（装点成就墙）",
+        "pos": {
+          "x": -26.2,
+          "y": 0.0,
+          "z": 20.8
+        },
+        "zone": "B-05 东北汤馆冰雕角屋后外草坪（噗噜小彩蛋）",
+        "spoilerProtectedFromWayfind": true
+      }
+    ],
+    "wave15RoofChests": [
+      {
+        "id": "chest_roof_b06",
+        "name": "党群露台暖心围巾宝箱",
+        "rewardId": "pi_roof_scarf_b06",
+        "rewardLabel": "暖心毛线围巾（屋顶限定饰品）",
+        "buildingId": "B-06",
+        "gimmickId": "gimmick_b06_ramp",
+        "pos": {
+          "x": -16.4,
+          "y": 2.65,
+          "z": 0.7
+        },
+        "zone": "B-06 党群无障碍观景坡顶端露台",
+        "spoilerProtectedFromWayfind": true
+      },
+      {
+        "id": "chest_roof_b03",
+        "name": "蒙古包顶草原风铃宝箱",
+        "rewardId": "pi_roof_windbell_b03",
+        "rewardLabel": "草原小风铃（屋顶限定饰品）",
+        "buildingId": "B-03",
+        "gimmickId": "gimmick_b03_yurt_bounce",
+        "pos": {
+          "x": -3.0,
+          "y": 4.95,
+          "z": -23.5
+        },
+        "zone": "B-03 蒙古包软弹穹顶屋顶（实高 4.94 m 对齐）",
+        "spoilerProtectedFromWayfind": true
+      },
+      {
+        "id": "chest_roof_b01",
+        "name": "苏杭瓦檐桃花发卡宝箱",
+        "rewardId": "pi_roof_hairpin_b01",
+        "rewardLabel": "桃花小发卡（屋顶限定饰品）",
+        "buildingId": "B-01",
+        "gimmickId": "gimmick_b01_mushroom",
+        "pos": {
+          "x": 19.2,
+          "y": 4.45,
+          "z": -14.8
+        },
+        "zone": "B-01 苏杭院落瓦檐屋顶",
+        "spoilerProtectedFromWayfind": true
+      },
+      {
+        "id": "chest_roof_b04",
+        "name": "骑楼屋顶向日葵徽章宝箱",
+        "rewardId": "pi_roof_sunflower_badge_b04",
+        "rewardLabel": "椰林向日葵徽章（屋顶限定饰品）",
+        "buildingId": "B-04",
+        "gimmickId": "gimmick_b04_zipline",
+        "pos": {
+          "x": 19.0,
+          "y": 8.38,
+          "z": 8.0
+        },
+        "zone": "B-04 海南骑楼屋顶（实高 8.36 m 对齐）",
+        "spoilerProtectedFromWayfind": true
+      }
+    ]
+  },
+  "dioramaSpec": {
+    "waterfallCliff": {
+      "pos": {
+        "x": -9.5,
+        "y": 0,
+        "z": -27.5
+      },
+      "poolPos": {
+        "x": -9.5,
+        "y": -0.18,
+        "z": -23.5
+      }
+    },
+    "streamWaypoints": [
+      [
+        -10.2,
+        -28.0
+      ],
+      [
+        -9.5,
+        -23.5
+      ],
+      [
+        -8.6,
+        -17.5
+      ],
+      [
+        -1.5,
+        -14.8
+      ],
+      [
+        8.8,
+        -13.8
+      ],
+      [
+        12.5,
+        -8.5
+      ],
+      [
+        17.2,
+        -3.4
+      ],
+      [
+        25.0,
+        -2.6
+      ],
+      [
+        34.5,
+        -2.2
+      ]
+    ],
+    "streamWidthM": 3.0,
+    "bridges": [
+      {
+        "id": "bridge_west",
+        "name": "西北木步桥",
+        "center": {
+          "x": -8.6,
+          "z": -17.5
+        },
+        "rotY": -0.32,
+        "spanM": 4.6,
+        "widthM": 2.5,
+        "peakY": 0.24
+      },
+      {
+        "id": "bridge_arch",
+        "name": "跨溪弯木拱桥",
+        "center": {
+          "x": 8.8,
+          "z": -13.8
+        },
+        "rotY": 1.48,
+        "spanM": 5.2,
+        "widthM": 2.5,
+        "peakY": 0.92
+      },
+      {
+        "id": "bridge_flat",
+        "name": "东侧平木步桥",
+        "center": {
+          "x": 17.2,
+          "z": -3.4
+        },
+        "rotY": 1.46,
+        "spanM": 4.6,
+        "widthM": 2.5,
+        "peakY": 0.26
+      }
+    ]
+  },
+  "roofGimmicks": [
+    {
+      "id": "gimmick_b06_ramp",
+      "buildingId": "B-06",
+      "type": "ramp",
+      "entry": {
+        "x": -12.6,
+        "y": 0,
+        "z": 0.7
+      },
+      "top": {
+        "x": -16.0,
+        "y": 2.65,
+        "z": 0.7
+      },
+      "label": "党群无障碍观景坡"
+    },
+    {
+      "id": "gimmick_b03_yurt_bounce",
+      "buildingId": "B-03",
+      "type": "bounce_dome",
+      "padPos": {
+        "x": -3.0,
+        "y": 0,
+        "z": -18.6
+      },
+      "landPos": {
+        "x": -3.0,
+        "y": 4.95,
+        "z": -22.2
+      },
+      "label": "蒙古包软弹穹顶"
+    },
+    {
+      "id": "gimmick_b01_mushroom",
+      "buildingId": "B-01",
+      "type": "mushroom_pad",
+      "padPos": {
+        "x": 24.6,
+        "y": 0,
+        "z": -11.6
+      },
+      "landPos": {
+        "x": 20.2,
+        "y": 4.45,
+        "z": -14.8
+      },
+      "label": "桃林红蘑菇跳垫"
+    },
+    {
+      "id": "gimmick_b04_zipline",
+      "buildingId": "B-04",
+      "type": "kite_zipline",
+      "startPos": {
+        "x": 11.2,
+        "y": 0,
+        "z": 2.2
+      },
+      "endPos": {
+        "x": 18.0,
+        "y": 8.38,
+        "z": 7.8
+      },
+      "label": "彩色风筝滑索"
+    }
+  ],
+  "npcCourtyardLoops": [
+    {
+      "npcId": "npc_01_lin_mama",
+      "name": "林妈妈",
+      "buildingId": "B-06",
+      "laborLabel": "轻推婴儿车散步",
+      "allowMirror": false,
+      "radiusM": 2.0,
+      "walkSpeedMps": 0.9,
+      "pauseSec": 2.4,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": -12.2,
+          "y": 0,
+          "z": 3.0
+        },
+        {
+          "x": -10.8,
+          "y": 0,
+          "z": 3.5
+        },
+        {
+          "x": -12.0,
+          "y": 0,
+          "z": 4.4
+        }
+      ]
+    },
+    {
+      "npcId": "npc_04_anar",
+      "name": "阿娜尔姐姐",
+      "buildingId": "B-02",
+      "laborLabel": "洗葡萄摆竹篮",
+      "allowMirror": false,
+      "radiusM": 1.9,
+      "walkSpeedMps": 1.0,
+      "pauseSec": 2.2,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": -14.6,
+          "y": 0,
+          "z": -10.8
+        },
+        {
+          "x": -13.2,
+          "y": 0,
+          "z": -10.0
+        },
+        {
+          "x": -15.2,
+          "y": 0,
+          "z": -9.2
+        }
+      ]
+    },
+    {
+      "npcId": "char_05_yunxian",
+      "name": "云弦姐姐",
+      "buildingId": "B-03",
+      "laborLabel": "系紧风筝边绳",
+      "allowMirror": false,
+      "radiusM": 2.0,
+      "walkSpeedMps": 1.05,
+      "pauseSec": 2.0,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": -3.0,
+          "y": 0,
+          "z": -17.5
+        },
+        {
+          "x": -1.2,
+          "y": 0,
+          "z": -16.8
+        },
+        {
+          "x": -4.8,
+          "y": 0,
+          "z": -16.8
+        }
+      ]
+    },
+    {
+      "npcId": "npc_03_granny",
+      "name": "竹匾阿婆",
+      "buildingId": "B-01",
+      "laborLabel": "翻晒红柿子竹匾",
+      "allowMirror": false,
+      "radiusM": 1.9,
+      "walkSpeedMps": 0.85,
+      "pauseSec": 2.6,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": 13.8,
+          "y": 0,
+          "z": -10.2
+        },
+        {
+          "x": 12.6,
+          "y": 0,
+          "z": -9.0
+        },
+        {
+          "x": 15.0,
+          "y": 0,
+          "z": -9.6
+        }
+      ]
+    },
+    {
+      "npcId": "char_04_qingman",
+      "name": "青蔓哥哥",
+      "buildingId": "B-01",
+      "laborLabel": "桃树下挂小风铃",
+      "allowMirror": false,
+      "radiusM": 1.9,
+      "walkSpeedMps": 0.95,
+      "pauseSec": 2.3,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": 23.2,
+          "y": 0,
+          "z": -13.2
+        },
+        {
+          "x": 24.4,
+          "y": 0,
+          "z": -12.6
+        },
+        {
+          "x": 23.0,
+          "y": 0,
+          "z": -11.4
+        }
+      ]
+    },
+    {
+      "npcId": "npc_02_xiaochuan",
+      "name": "中学生小川",
+      "buildingId": "B-04",
+      "laborLabel": "整理图书角歇脚",
+      "allowMirror": true,
+      "radiusM": 2.0,
+      "walkSpeedMps": 1.15,
+      "pauseSec": 2.0,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": 15.2,
+          "y": 0,
+          "z": 12.6
+        },
+        {
+          "x": 13.8,
+          "y": 0,
+          "z": 13.6
+        },
+        {
+          "x": 16.4,
+          "y": 0,
+          "z": 14.0
+        }
+      ]
+    },
+    {
+      "npcId": "char_03_pulu",
+      "name": "噗噜",
+      "buildingId": "B-05",
+      "laborLabel": "冰雕小熊旁搓手暖手",
+      "allowMirror": true,
+      "radiusM": 2.0,
+      "walkSpeedMps": 1.25,
+      "pauseSec": 1.8,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": -14.6,
+          "y": 0,
+          "z": 14.2
+        },
+        {
+          "x": -13.2,
+          "y": 0,
+          "z": 13.0
+        },
+        {
+          "x": -13.8,
+          "y": 0,
+          "z": 15.8
+        }
+      ]
+    },
+    {
+      "npcId": "char_pilot",
+      "name": "驾驶员叔叔",
+      "buildingId": "B-05",
+      "laborLabel": "停机坪擦直升机玻璃",
+      "allowMirror": false,
+      "radiusM": 2.1,
+      "walkSpeedMps": 0.95,
+      "pauseSec": 2.4,
+      "stopAndWaveRadiusM": 3.5,
+      "waypoints": [
+        {
+          "x": -5.5,
+          "y": 0,
+          "z": 21.0
+        },
+        {
+          "x": -5.2,
+          "y": 0,
+          "z": 19.0
+        },
+        {
+          "x": -4.2,
+          "y": 0,
+          "z": 22.4
+        }
+      ]
+    }
+  ],
+  "mathMiniAppQuestions": [
+    {
+      "id": "math_01",
+      "tier": "within_10",
+      "sceneTag": "粘土手工桌",
+      "iconId": "clay_ball",
+      "prompt": "桌上有 3 团桃粉粘土，又拿来 4 团，一共几团？",
+      "equation": "3 + 4 = ?",
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7,
+      "praise": "算得真准！七团粘土够捏圆滚滚小萌宠啦！",
+      "gentleRetry": "差一点点，掰着手指再数一数吧！"
+    },
+    {
+      "id": "math_02",
+      "tier": "within_10",
+      "sceneTag": "新疆葡萄架",
+      "iconId": "grape",
+      "prompt": "阿娜尔洗了 5 颗红葡萄，又摘来 4 颗，一共几颗？",
+      "equation": "5 + 4 = ?",
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9,
+      "praise": "太棒啦！九颗甜葡萄装满小竹篮！",
+      "gentleRetry": "慢慢来，先数五颗再接着往下数四颗！"
+    },
+    {
+      "id": "math_03",
+      "tier": "within_10",
+      "sceneTag": "苏杭晒秋院",
+      "iconId": "persimmon",
+      "prompt": "竹匾里有 8 个红柿子，分给邻居 3 个，还剩几个？",
+      "equation": "8 - 3 = ?",
+      "options": [
+        4,
+        5,
+        6
+      ],
+      "answer": 5,
+      "praise": "好厉害！五个暖黄红柿子晒得亮堂堂！",
+      "gentleRetry": "没关系，把八个去掉三个再数数！"
+    },
+    {
+      "id": "math_04",
+      "tier": "within_10",
+      "sceneTag": "桃柳曲廊",
+      "iconId": "bell",
+      "prompt": "曲廊挂着 9 只小风铃，取下 2 只擦亮，还剩几只？",
+      "equation": "9 - 2 = ?",
+      "options": [
+        6,
+        7,
+        8
+      ],
+      "answer": 7,
+      "praise": "叮当叮当！七只风铃随风轻轻唱！",
+      "gentleRetry": "差一点点，从九往回数两下试试！"
+    },
+    {
+      "id": "math_05",
+      "tier": "within_10",
+      "sceneTag": "蒙古包营地",
+      "iconId": "kite",
+      "prompt": "草原飞起 6 只彩风筝，又放起 4 只，一共几只？",
+      "equation": "6 + 4 = ?",
+      "options": [
+        9,
+        10,
+        11
+      ],
+      "answer": 10,
+      "praise": "满分好眼力！十只彩风筝凑成整十啦！",
+      "gentleRetry": "再想想，六和几凑在一起刚好是十呢？"
+    },
+    {
+      "id": "math_06",
+      "tier": "within_10",
+      "sceneTag": "手工收纳盒",
+      "iconId": "pipe_cleaner",
+      "prompt": "盒里有 10 根彩毛根，用掉 4 根做耳朵，还剩几根？",
+      "equation": "10 - 4 = ?",
+      "options": [
+        5,
+        6,
+        7
+      ],
+      "answer": 6,
+      "praise": "真细心！六根彩毛根乖乖躺回盒里！",
+      "gentleRetry": "别着急，十根拿走四根，数数还剩几根！"
+    },
+    {
+      "id": "math_07",
+      "tier": "within_20",
+      "sceneTag": "社区图书角",
+      "iconId": "book",
+      "prompt": "小川整理好 7 本绘本，又摆上 5 本，一共几本？",
+      "equation": "7 + 5 = ?",
+      "options": [
+        11,
+        12,
+        13
+      ],
+      "answer": 12,
+      "praise": "算得真快！十二本绘本排得整整齐齐！",
+      "gentleRetry": "先凑成十：七加三得十，再加二试试！"
+    },
+    {
+      "id": "math_08",
+      "tier": "within_20",
+      "sceneTag": "寻宝彩珠箱",
+      "iconId": "beads",
+      "prompt": "宝箱里有 8 颗亮彩珠，又捡到 6 颗，一共几颗？",
+      "equation": "8 + 6 = ?",
+      "options": [
+        13,
+        14,
+        15
+      ],
+      "answer": 14,
+      "praise": "闪闪发光！十四颗彩珠串起来真漂亮！",
+      "gentleRetry": "用凑十法：八加二得十，再加四吧！"
+    },
+    {
+      "id": "math_09",
+      "tier": "within_20",
+      "sceneTag": "村口石板路",
+      "iconId": "coin",
+      "prompt": "石板路上有 13 枚金币，捡走 5 枚，还剩几枚？",
+      "equation": "13 - 5 = ?",
+      "options": [
+        7,
+        8,
+        9
+      ],
+      "answer": 8,
+      "praise": "叮咚答对！八枚金币继续在路上亮闪闪！",
+      "gentleRetry": "先减三变十，再减二看看剩多少！"
+    },
+    {
+      "id": "math_10",
+      "tier": "within_20",
+      "sceneTag": "小学校花坛",
+      "iconId": "sunflower",
+      "prompt": "花坛开了 9 朵向日葵，又新开 7 朵，一共几朵？",
+      "equation": "9 + 7 = ?",
+      "options": [
+        15,
+        16,
+        17
+      ],
+      "answer": 16,
+      "praise": "暖阳满满！十六朵向日葵笑眯眯！",
+      "gentleRetry": "九加一刚好是十，再加剩下的六朵吧！"
+    },
+    {
+      "id": "math_11",
+      "tier": "within_20",
+      "sceneTag": "东北冰雕角",
+      "iconId": "ice_bear",
+      "prompt": "冰雕角堆了 15 个雪球，用掉 6 个堆小熊，还剩几个？",
+      "equation": "15 - 6 = ?",
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9,
+      "praise": "噗噜为你比赞！还剩九个圆滚滚雪球！",
+      "gentleRetry": "先减五个变十，再减一个就好算啦！"
+    },
+    {
+      "id": "math_12",
+      "tier": "within_20",
+      "sceneTag": "成就贴纸盘",
+      "iconId": "star",
+      "prompt": "盘里有 18 颗星星贴纸，送出 9 颗给邻居，还剩几颗？",
+      "equation": "18 - 9 = ?",
+      "options": [
+        8,
+        9,
+        10
+      ],
+      "answer": 9,
+      "praise": "太聪明啦！九加九就是十八，还剩九颗！",
+      "gentleRetry": "想想九加几等于十八，再试一次吧！"
+    }
+  ],
+  "wayfindAnchors": {
+    "ribbonDurationSec": 5.0,
+    "ribbonColorHex": "#F5C451",
+    "ribbonElevationM": 0.08,
+    "neverSpoilChestsOrEasterEggs": true,
+    "allowAnyVisitOrder": true,
+    "clockwiseRingRoadNodes": [
+      {
+        "id": "road_school_front",
+        "pos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 3.5
+        }
+      },
+      {
+        "id": "road_park_entry",
+        "pos": {
+          "x": 5.5,
+          "y": 0.0,
+          "z": 5.5
+        }
+      },
+      {
+        "id": "road_west_b06",
+        "pos": {
+          "x": -10.5,
+          "y": 0.0,
+          "z": 0.8
+        }
+      },
+      {
+        "id": "road_nw_b02",
+        "pos": {
+          "x": -12.5,
+          "y": 0.0,
+          "z": -9.5
+        }
+      },
+      {
+        "id": "road_north_b03",
+        "pos": {
+          "x": -3.0,
+          "y": 0.0,
+          "z": -14.5
+        }
+      },
+      {
+        "id": "road_ne_b01_front",
+        "pos": {
+          "x": 13.0,
+          "y": 0.0,
+          "z": -9.5
+        }
+      },
+      {
+        "id": "road_ne_b01_moongate",
+        "pos": {
+          "x": 19.6,
+          "y": 0.0,
+          "z": -11.8
+        }
+      },
+      {
+        "id": "road_se_b04",
+        "pos": {
+          "x": 13.2,
+          "y": 0.0,
+          "z": 9.8
+        }
+      }
+    ],
+    "orderedTargets": [
+      {
+        "step": 1,
+        "targetId": "dr_hao",
+        "label": "校门迎新 · 找郝博士领 AI 平板",
+        "pos": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 1.0
+        },
+        "audioKey": "wayfind_0",
+        "condition": "!drHaoIntroDone"
+      },
+      {
+        "step": 2,
+        "targetId": "pocket_park_fountain",
+        "label": "东南口袋公园 · 踩亮音乐喷泉彩砖",
+        "pos": {
+          "x": 6.2,
+          "y": 0.0,
+          "z": 5.8
+        },
+        "audioKey": "wayfind_2",
+        "condition": "drHaoIntroDone && !fountainCutsceneDone"
+      },
+      {
+        "step": 3,
+        "targetId": "npc_01_lin_mama",
+        "wishId": "wish_01",
+        "label": "心愿卡 #1 · 党群木坡道找林妈妈",
+        "pos": {
+          "x": -12.2,
+          "y": 0.0,
+          "z": 3.0
+        },
+        "audioKey": "wayfind_1",
+        "condition": "fountainCutsceneDone && !wishLit('wish_01')"
+      },
+      {
+        "step": 4,
+        "targetId": "npc_04_anar",
+        "wishId": "wish_02",
+        "label": "心愿卡 #2 · 新疆葡萄架找阿娜尔姐姐",
+        "pos": {
+          "x": -14.6,
+          "y": 0.0,
+          "z": -10.8
+        },
+        "audioKey": "wayfind_1",
+        "condition": "fountainCutsceneDone && !wishLit('wish_02')"
+      },
+      {
+        "step": 5,
+        "targetId": "char_05_yunxian",
+        "wishId": "wish_03",
+        "label": "心愿卡 #3 · 蒙古包前找云弦姐姐",
+        "pos": {
+          "x": -3.0,
+          "y": 0.0,
+          "z": -17.5
+        },
+        "audioKey": "wayfind_1",
+        "condition": "fountainCutsceneDone && !wishLit('wish_03')"
+      },
+      {
+        "step": 6,
+        "targetId": "npc_03_granny",
+        "wishId": "wish_04",
+        "label": "心愿卡 #4 · 苏杭晒秋院找竹匾阿婆",
+        "pos": {
+          "x": 13.8,
+          "y": 0.0,
+          "z": -10.2
+        },
+        "audioKey": "wayfind_1",
+        "condition": "fountainCutsceneDone && !wishLit('wish_04')"
+      },
+      {
+        "step": 7,
+        "targetId": "char_04_qingman",
+        "wishId": "wish_05",
+        "label": "心愿卡 #5 · 穿圆月亮门找青蔓哥哥",
+        "pos": {
+          "x": 23.2,
+          "y": 0.0,
+          "z": -13.2
+        },
+        "audioKey": "wayfind_1",
+        "condition": "fountainCutsceneDone && !wishLit('wish_05')"
+      },
+      {
+        "step": 8,
+        "targetId": "npc_02_xiaochuan",
+        "wishId": "wish_06",
+        "label": "心愿卡 #6 · 海南骑楼步道找小川",
+        "pos": {
+          "x": 15.2,
+          "y": 0.0,
+          "z": 12.6
+        },
+        "audioKey": "wayfind_1",
+        "condition": "fountainCutsceneDone && !wishLit('wish_06')"
+      },
+      {
+        "step": 9,
+        "targetId": "next_act_sb04",
+        "label": "六张心愿卡全亮 · 进下一幕混搭构思",
+        "pos": {
+          "x": 5.8,
+          "y": 0.0,
+          "z": -0.4
+        },
+        "audioKey": null,
+        "condition": "fountainCutsceneDone && wishCardsLitCount === 6"
+      }
+    ]
+  }
+}
