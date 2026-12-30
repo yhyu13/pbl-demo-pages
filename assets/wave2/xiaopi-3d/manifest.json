@@ -1,0 +1,214 @@
+{
+  "schemaVersion": "xiaopi-3d.v1",
+  "decisionRef": "D-46",
+  "style": "vivini-lowpoly-pixel-3d",
+  "generatedBy": "scripts/build-xiaopi-lowpoly-3d.py",
+  "alignedSpec": "content/storyreel/wave2-units-spec.json",
+  "glbUrl": "./assets/models/char-xiaopi-lowpoly.glb",
+  "flipY": false,
+  "baseSkins": {
+    "base_01_sky_blue": {
+      "url": "./assets/wave2/xiaopi-3d/base_01_sky_blue_tex.png",
+      "file": "base_01_sky_blue_tex.png",
+      "name": "晴空蓝",
+      "sha256": "0ec025371b13d9e9194260e5b3ea981670f54be212554a35516c8c17196b2d0f"
+    },
+    "base_02_sunny_peach": {
+      "url": "./assets/wave2/xiaopi-3d/base_02_sunny_peach_tex.png",
+      "file": "base_02_sunny_peach_tex.png",
+      "name": "暖阳蜜桃黄",
+      "sha256": "39ff5bc996f1246cb2b5961bb7248658fbb5833785df0be079d2e3ba7bbc9349"
+    },
+    "base_03_mint_lavender": {
+      "url": "./assets/wave2/xiaopi-3d/base_03_mint_lavender_tex.png",
+      "file": "base_03_mint_lavender_tex.png",
+      "name": "薄荷香芋双拼",
+      "sha256": "17db87cc546d5ea87fa04919d3259b906efdae7f1e1594dd511b5c2843afd508"
+    }
+  },
+  "accessoryNodes": {
+    "acc_wish_01_knit_scarf": "Acc_wish_01_knit_scarf",
+    "acc_wish_02_grape_wreath": "Acc_wish_02_grape_wreath",
+    "acc_wish_03_cloud_cape": "Acc_wish_03_cloud_cape",
+    "acc_wish_04_persimmon_charm": "Acc_wish_04_persimmon_charm",
+    "acc_wish_05_jade_knot": "Acc_wish_05_jade_knot",
+    "acc_wish_06_explorer_pack": "Acc_wish_06_explorer_pack",
+    "acc_chest_01_sunflower_clip": "Acc_chest_01_sunflower_clip",
+    "acc_chest_02_note_crown": "Acc_chest_02_note_crown",
+    "acc_chest_03_swallow_kite": "Acc_chest_03_swallow_kite",
+    "acc_chest_04_gold_star_badge": "Acc_chest_04_gold_star_badge"
+  },
+  "model": {
+    "assetPath": "assets/models/char-xiaopi-lowpoly.glb",
+    "url": "./assets/models/char-xiaopi-lowpoly.glb",
+    "bytes": 88876,
+    "sha256": "8f84074d7965cb6878ff5b7d834a9c72a2e5a3ce728d2ec0353e3b860f79e9db",
+    "heightM": 0.56,
+    "feetY": 0.0,
+    "forwardAxis": "+Z",
+    "allowMirror": false,
+    "baseTriangles": 480,
+    "accessoriesTriangles": 1144,
+    "totalTriangles": 1624,
+    "materials": 2,
+    "baseMaterialName": "Mat_XiaoPi_Base",
+    "accessoriesMaterialName": "Mat_XiaoPi_Accessories"
+  },
+  "textureSettings": {
+    "flipY": false,
+    "magFilter": "NearestFilter",
+    "minFilter": "NearestFilter",
+    "colorSpace": "SRGBColorSpace",
+    "generateMipmaps": false
+  },
+  "rigNodes": {
+    "root": "XiaoPi_Root",
+    "bodyGroup": "Body_Group",
+    "torso": "Torso",
+    "headGroup": "Head_Group",
+    "head": "Head",
+    "antennaL": "Antenna_L",
+    "antennaR": "Antenna_R",
+    "armL": "Arm_L",
+    "armR": "Arm_R",
+    "legL": "Leg_L",
+    "legR": "Leg_R",
+    "tailPi": "Tail_Pi"
+  },
+  "accessoriesAtlas": {
+    "file": "accessories_atlas.png",
+    "assetPath": "assets/wave2/xiaopi-3d/accessories_atlas.png",
+    "url": "./assets/wave2/xiaopi-3d/accessories_atlas.png",
+    "width": 256,
+    "height": 256,
+    "bytes": 6961,
+    "sha256": "86db16867f7669540a3bc906a625bad24b2d78a74be920ac3caeb01f285381bc"
+  },
+  "bases": [
+    {
+      "id": "base_01_sky_blue",
+      "name": "晴空蓝",
+      "file": "base_01_sky_blue_tex.png",
+      "assetPath": "assets/wave2/xiaopi-3d/base_01_sky_blue_tex.png",
+      "url": "./assets/wave2/xiaopi-3d/base_01_sky_blue_tex.png",
+      "width": 128,
+      "height": 128,
+      "bytes": 2791,
+      "sha256": "0ec025371b13d9e9194260e5b3ea981670f54be212554a35516c8c17196b2d0f"
+    },
+    {
+      "id": "base_02_sunny_peach",
+      "name": "暖阳蜜桃黄",
+      "file": "base_02_sunny_peach_tex.png",
+      "assetPath": "assets/wave2/xiaopi-3d/base_02_sunny_peach_tex.png",
+      "url": "./assets/wave2/xiaopi-3d/base_02_sunny_peach_tex.png",
+      "width": 128,
+      "height": 128,
+      "bytes": 2786,
+      "sha256": "39ff5bc996f1246cb2b5961bb7248658fbb5833785df0be079d2e3ba7bbc9349"
+    },
+    {
+      "id": "base_03_mint_lavender",
+      "name": "薄荷香芋双拼",
+      "file": "base_03_mint_lavender_tex.png",
+      "assetPath": "assets/wave2/xiaopi-3d/base_03_mint_lavender_tex.png",
+      "url": "./assets/wave2/xiaopi-3d/base_03_mint_lavender_tex.png",
+      "width": 128,
+      "height": 128,
+      "bytes": 3237,
+      "sha256": "17db87cc546d5ea87fa04919d3259b906efdae7f1e1594dd511b5c2843afd508"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "acc_wish_01_knit_scarf",
+      "nodeName": "Acc_wish_01_knit_scarf",
+      "name": "暖心红白条纹围巾",
+      "unlockSource": "wish_01",
+      "slot": "neck",
+      "parentNode": "Body_Group",
+      "triangles": 112
+    },
+    {
+      "id": "acc_wish_02_grape_wreath",
+      "nodeName": "Acc_wish_02_grape_wreath",
+      "name": "吐鲁番葡萄藤花环",
+      "unlockSource": "wish_02",
+      "slot": "head_crown",
+      "parentNode": "Head_Group",
+      "triangles": 192
+    },
+    {
+      "id": "acc_wish_03_cloud_cape",
+      "nodeName": "Acc_wish_03_cloud_cape",
+      "name": "草原祥云小斗篷",
+      "unlockSource": "wish_03",
+      "slot": "shoulders_back",
+      "parentNode": "Body_Group",
+      "triangles": 118
+    },
+    {
+      "id": "acc_wish_04_persimmon_charm",
+      "nodeName": "Acc_wish_04_persimmon_charm",
+      "name": "暖阳红柿子小挂坠",
+      "unlockSource": "wish_04",
+      "slot": "side_charm",
+      "parentNode": "Body_Group",
+      "triangles": 108
+    },
+    {
+      "id": "acc_wish_05_jade_knot",
+      "nodeName": "Acc_wish_05_jade_knot",
+      "name": "国风青翠盘长结",
+      "unlockSource": "wish_05",
+      "slot": "waist_tassel",
+      "parentNode": "Body_Group",
+      "triangles": 92
+    },
+    {
+      "id": "acc_wish_06_explorer_pack",
+      "nodeName": "Acc_wish_06_explorer_pack",
+      "name": "阳光探险双肩包",
+      "unlockSource": "wish_06",
+      "slot": "back",
+      "parentNode": "Body_Group",
+      "triangles": 172
+    },
+    {
+      "id": "acc_chest_01_sunflower_clip",
+      "nodeName": "Acc_chest_01_sunflower_clip",
+      "name": "向日葵发夹",
+      "unlockSource": "chest_01",
+      "slot": "forehead_left",
+      "parentNode": "Head_Group",
+      "triangles": 90
+    },
+    {
+      "id": "acc_chest_02_note_crown",
+      "nodeName": "Acc_chest_02_note_crown",
+      "name": "音符小王冠",
+      "unlockSource": "fountain_s6_crown",
+      "slot": "head_center",
+      "parentNode": "Head_Group",
+      "triangles": 120
+    },
+    {
+      "id": "acc_chest_03_swallow_kite",
+      "nodeName": "Acc_chest_03_swallow_kite",
+      "name": "沙燕小风筝",
+      "unlockSource": "chest_roof_b03",
+      "slot": "back_top",
+      "parentNode": "Body_Group",
+      "triangles": 120
+    },
+    {
+      "id": "acc_chest_04_gold_star_badge",
+      "nodeName": "Acc_chest_04_gold_star_badge",
+      "name": "星光暖金大徽章",
+      "unlockSource": "chest_roof_b06",
+      "slot": "chest_side",
+      "parentNode": "Body_Group",
+      "triangles": 20
+    }
+  ]
+}

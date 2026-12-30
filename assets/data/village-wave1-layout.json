@@ -1,13 +1,15 @@
 {
   "schemaVersion": "village-wave1.v1",
-  "projectTitle": "萌萌宠村 · 迎新日（Stage C Wave 1 整村 7 栋与 S2/S3 实景策划表）",
+  "projectTitle": "萌萌宠村",
   "decisionRefs": [
     "D-23",
     "D-36",
     "D-37",
     "D-38",
     "D-41",
-    "D-42"
+    "D-42",
+    "D-43",
+    "D-44"
   ],
   "lockedTerms": [
     "萌友",
@@ -43,8 +45,8 @@
   "buildings": [
     {
       "id": "B-00",
-      "name": "萌萌宠村小学校",
-      "zone": "中央核心",
+      "name": "萌萌小学",
+      "zone": "中央",
       "modelFile": "bldg-00-elementary-school.glb",
       "pos": {
         "x": 0,
@@ -69,12 +71,12 @@
           "z": -0.4
         }
       },
-      "gameplayRole": "S1 迎新出发点与郝博士迎新位；庭院东南木凉亭在 S1 埋下粘土备料伏笔，Wave 2 承接 S5 手作与收桌。"
+      "gameplayRole": "校门迎新与木凉亭"
     },
     {
       "id": "B-06",
-      "name": "现代党群服务中心",
-      "zone": "西侧中段（介于 B-02 与 B-05 之间，严守 D-23）",
+      "name": "党群中心",
+      "zone": "西侧",
       "modelFile": "bldg-06-party-center.glb",
       "pos": {
         "x": -20,
@@ -89,9 +91,9 @@
       },
       "landmarks": {
         "woodenRampEntry": {
-          "x": -15.2,
+          "x": -12.5,
           "y": 0,
-          "z": 0.7
+          "z": 8.4
         },
         "frontCourtyardLawn": {
           "x": -13.0,
@@ -99,11 +101,11 @@
           "z": -0.5
         }
       },
-      "gameplayRole": "顺时针环村首站（林妈妈心愿卡 #1 与屋后首箱教学）；Wave 2 承接 S8 全村双排合影真结局。"
+      "gameplayRole": "林妈妈心愿与合影"
     },
     {
       "id": "B-02",
-      "name": "现代新疆阿以旺小院",
+      "name": "新疆小院",
       "zone": "西北",
       "modelFile": "bldg-02-xinjiang.glb",
       "pos": {
@@ -124,12 +126,12 @@
           "z": -11.4
         }
       },
-      "gameplayRole": "顺时针第 2 站（阿娜尔姐姐在花格窗葡萄架下聊心愿卡 #2）。"
+      "gameplayRole": "葡萄架心愿"
     },
     {
       "id": "B-03",
-      "name": "现代蒙古包营地",
-      "zone": "正北偏西（避开 B-00 屋脊中轴，屋后留 3.3 m 绕行草坡）",
+      "name": "蒙古包",
+      "zone": "正北",
       "modelFile": "bldg-03-yurt.glb",
       "pos": {
         "x": -3.0,
@@ -149,12 +151,12 @@
           "z": -17.5
         }
       },
-      "gameplayRole": "顺时针第 3 站（云弦姐姐在蒙古包前放风筝聊心愿卡 #3）。"
+      "gameplayRole": "草原风筝心愿"
     },
     {
       "id": "B-01",
-      "name": "苏杭一层新中式院落",
-      "zone": "东北（西晒秋院 + B-01 自带真圆月亮门东侧桃树下）",
+      "name": "苏杭小院",
+      "zone": "东北",
       "modelFile": "bldg-01-suhang.glb",
       "pos": {
         "x": 18,
@@ -184,11 +186,11 @@
           "z": -13.2
         }
       },
-      "gameplayRole": "顺时针第 4–5 站：前院见竹匾阿婆（心愿卡 #4），顺接 B-01 自带真圆月亮门走 9.87 m 即可在东侧桃树下遇见青蔓哥哥（心愿卡 #5，零假月亮门、零扎堆）。"
+      "gameplayRole": "晒秋与月亮门"
     },
     {
       "id": "B-04",
-      "name": "现代海南骑楼小铺",
+      "name": "海南骑楼",
       "zone": "东南",
       "modelFile": "bldg-04-qilou.glb",
       "pos": {
@@ -214,12 +216,12 @@
           "z": 8.4
         }
       },
-      "gameplayRole": "顺时针第 6 站（中学生小川在骑楼步道聊心愿卡 #6）；一楼橙白遮阳棚外探露天吧台在 Wave 2 承接 S7 摆摊。"
+      "gameplayRole": "骑楼步道与小摊"
     },
     {
       "id": "B-05",
-      "name": "东北温泉汤馆与冰雕角",
-      "zone": "西南（与 B-06 拉开宽敞草坪走廊，紧邻西南大 H 停机坪）",
+      "name": "温泉汤馆",
+      "zone": "西南",
       "modelFile": "bldg-05-bathhouse.glb",
       "pos": {
         "x": -19.5,
@@ -244,14 +246,14 @@
           "z": 21.0
         }
       },
-      "gameplayRole": "自由探索彩蛋区：噗噜在 B-05 自带真冰雕小熊旁暖手并提示屋后宝箱，旁侧西南大 H 停机坪停放亮黄小直升机与驾驶员叔叔。"
+      "gameplayRole": "冰雕角与停机坪"
     }
   ],
   "specialZones": {
     "pocketParkFountain": {
       "id": "PARK-01",
-      "name": "东南口袋公园音乐喷泉",
-      "zone": "B-00 小学东南侧与 B-04 骑楼之间",
+      "name": "音乐喷泉",
+      "zone": "东南公园",
       "center": {
         "x": 9.0,
         "y": 0,
@@ -317,7 +319,7 @@
             "audioKey": "fountainNeedPi"
           },
           {
-            "speaker": "郝博士（AI 平板连线）",
+            "speaker": "郝博士",
             "speakerId": "dr_hao",
             "line": "粘土摆在凉亭啦！先收六张心愿卡！",
             "audioKey": "drHaoPadCall"
@@ -333,7 +335,7 @@
     },
     "swHelipad": {
       "id": "HELI-01",
-      "name": "西南大 H 停机坪",
+      "name": "停机坪",
       "center": {
         "x": -9.5,
         "y": 0,
@@ -341,12 +343,12 @@
       },
       "radiusM": 3.4,
       "outerPadMaxZ": 25.5,
-      "prop": "暖黄小直升机",
+      "prop": "小直升机",
       "distanceFromB05EdgeM": 5.4
     },
     "b01MoonGateWalkway": {
       "id": "B01-MOONGATE",
-      "name": "B-01 自带真圆月亮门走道",
+      "name": "圆月亮门",
       "usesBuiltInB01MoonGate": true,
       "entryPos": {
         "x": 16.4,
@@ -364,7 +366,7 @@
         "z": -12.6
       },
       "walkableWidthM": 2.4,
-      "note": "直接使用 B-01 模型自带真圆月亮门（不叠加额外假月亮门），连接前院竹匾阿婆与东侧桃树下青蔓哥哥。"
+      "note": "穿门赏桃"
     }
   },
   "characters": {
@@ -372,7 +374,7 @@
       {
         "id": "CHAR-01A",
         "role": "player_girl",
-        "name": "女孩主角（默认张小科）",
+        "name": "女孩主角",
         "heightM": 1.18,
         "allowMirror": true,
         "spriteFile": "char-01a-hero-girl-px.jpg",
@@ -385,7 +387,7 @@
       {
         "id": "CHAR-01B",
         "role": "player_boy",
-        "name": "男孩主角（默认张小科）",
+        "name": "男孩主角",
         "heightM": 1.18,
         "allowMirror": true,
         "spriteFile": "char-01b-hero-boy-px.jpg",
@@ -430,7 +432,7 @@
       {
         "id": "CHAR-STARBAO",
         "role": "companion_starbao",
-        "name": "萌友 · 星宝",
+        "name": "星宝",
         "heightM": 0.52,
         "allowMirror": true,
         "syncFlipXWithPlayer": true,
@@ -462,7 +464,7 @@
       {
         "id": "CHAR-XIAOPI",
         "role": "companion_xiaopi_scale_check_only",
-        "name": "萌友 · 小派（Wave 1 默认隐藏）",
+        "name": "小派",
         "heightM": 0.52,
         "allowMirror": false,
         "spriteFile": "char-xiaopi-clay-robot-5view-px.jpg",
@@ -473,7 +475,7 @@
           "y": 0.0,
           "z": 2.2
         },
-        "note": "严锁 allowMirror=false 保护腹部 π 与卷尾；Wave 1 仅限核验抽屉手动显示，S5 手作完成后于 Wave 2 正式进村跟随。"
+        "note": "默认隐藏防剧透"
       }
     ],
     "wishCardNeighbors": [
@@ -484,20 +486,20 @@
         "assetId": "NPC-01",
         "name": "林妈妈",
         "buildingId": "B-06",
-        "spotLabel": "党群木坡道前",
+        "spotLabel": "党群前院",
         "heightM": 1.82,
         "allowMirror": false,
         "spriteFile": "npc-01-lin-mama-px.jpg",
         "pos": {
-          "x": -12.2,
+          "x": -11.8,
           "y": 0.0,
-          "z": 3.0
+          "z": 3.2
         },
         "wishCard": {
-          "title": "暖心软萌陪伴",
-          "colorName": "草绿心愿卡",
+          "title": "暖心挂环",
+          "colorName": "草绿",
           "colorHex": "#4CAF7D",
-          "featureTag": "暖心安抚 · 轻巧小挂环"
+          "featureTag": "轻巧挂环"
         },
         "beforeFountain": [
           {
@@ -527,7 +529,7 @@
         "assetId": "NPC-04",
         "name": "阿娜尔姐姐",
         "buildingId": "B-02",
-        "spotLabel": "新疆葡萄架前",
+        "spotLabel": "葡萄架前",
         "heightM": 1.82,
         "allowMirror": false,
         "spriteFile": "npc-04-anar-xinjiang-px.jpg",
@@ -537,10 +539,10 @@
           "z": -10.8
         },
         "wishCard": {
-          "title": "甜香葡萄挂饰",
-          "colorName": "珊瑚红心愿卡",
+          "title": "甜香葡萄",
+          "colorName": "珊瑚红",
           "colorHex": "#E06C54",
-          "featureTag": "鲜亮色彩 · 甜香葡萄挂饰"
+          "featureTag": "葡萄挂饰"
         },
         "beforeFountain": [
           {
@@ -570,7 +572,7 @@
         "assetId": "CHAR-05",
         "name": "云弦姐姐",
         "buildingId": "B-03",
-        "spotLabel": "蒙古包营地前",
+        "spotLabel": "蒙古包前",
         "heightM": 1.82,
         "allowMirror": false,
         "spriteFile": "char-05-yunxian-chibi-px.jpg",
@@ -580,10 +582,10 @@
           "z": -17.5
         },
         "wishCard": {
-          "title": "风筝轻盈活泼",
-          "colorName": "晚霞紫心愿卡",
+          "title": "草原风筝",
+          "colorName": "晚霞紫",
           "colorHex": "#8E7CC3",
-          "featureTag": "爱放风筝 · 活泼轻盈稳当"
+          "featureTag": "活泼轻盈"
         },
         "beforeFountain": [
           {
@@ -613,7 +615,7 @@
         "assetId": "NPC-03",
         "name": "竹匾阿婆",
         "buildingId": "B-01",
-        "spotLabel": "苏杭院前晒秋架旁",
+        "spotLabel": "晒秋院前",
         "heightM": 1.72,
         "allowMirror": false,
         "spriteFile": "npc-03-bamboo-granny-px.jpg",
@@ -623,10 +625,10 @@
           "z": -10.2
         },
         "wishCard": {
-          "title": "暖阳红柿手巧",
-          "colorName": "暖黄心愿卡",
+          "title": "暖阳红柿",
+          "colorName": "暖黄",
           "colorHex": "#E8B931",
-          "featureTag": "暖阳红柿 · 圆润手巧勤快"
+          "featureTag": "圆润手巧"
         },
         "beforeFountain": [
           {
@@ -656,7 +658,7 @@
         "assetId": "CHAR-04",
         "name": "青蔓哥哥",
         "buildingId": "B-01",
-        "spotLabel": "圆月亮门后桃树下",
+        "spotLabel": "月亮门后",
         "heightM": 1.82,
         "allowMirror": false,
         "spriteFile": "char-04-hanfu-chibi-px.jpg",
@@ -666,10 +668,10 @@
           "z": -13.2
         },
         "wishCard": {
-          "title": "风铃清音国风",
-          "colorName": "竹青心愿卡",
+          "title": "风铃清音",
+          "colorName": "竹青",
           "colorHex": "#3BA59A",
-          "featureTag": "风铃清音 · 国风雅致飘带"
+          "featureTag": "国风飘带"
         },
         "beforeFountain": [
           {
@@ -699,7 +701,7 @@
         "assetId": "NPC-02",
         "name": "中学生小川",
         "buildingId": "B-04",
-        "spotLabel": "海南骑楼步道旁",
+        "spotLabel": "骑楼步道",
         "heightM": 1.52,
         "allowMirror": true,
         "spriteFile": "npc-02-xiaochuan-px.jpg",
@@ -709,10 +711,10 @@
           "z": 12.6
         },
         "wishCard": {
-          "title": "炫酷实用爱探险",
-          "colorName": "晴蓝心愿卡",
+          "title": "探险伙伴",
+          "colorName": "晴蓝",
           "colorHex": "#5B9BD5",
-          "featureTag": "炫酷实用 · 爱探险笑脸"
+          "featureTag": "炫酷实用"
         },
         "beforeFountain": [
           {
@@ -780,7 +782,7 @@
         "assetId": "CHAR-PILOT",
         "name": "驾驶员叔叔",
         "buildingId": "B-05",
-        "spotLabel": "西南大 H 停机坪",
+        "spotLabel": "停机坪",
         "heightM": 1.82,
         "allowMirror": false,
         "spriteFile": "char-pilot-px.jpg",
@@ -817,7 +819,7 @@
           "y": 0.75,
           "z": -5.8
         },
-        "zone": "B-06 北侧低弧引导 #1"
+        "zone": "党群北坡"
       },
       {
         "id": "coin_02",
@@ -826,7 +828,7 @@
           "y": 1.15,
           "z": -6.6
         },
-        "zone": "B-06 北侧低弧引导 #2"
+        "zone": "党群北坡"
       },
       {
         "id": "coin_03",
@@ -835,7 +837,7 @@
           "y": 1.45,
           "z": -7.2
         },
-        "zone": "B-06 北侧低弧引导 #3"
+        "zone": "党群北坡"
       },
       {
         "id": "coin_04",
@@ -844,7 +846,7 @@
           "y": 0.6,
           "z": -18.5
         },
-        "zone": "B-02 至 B-03 北草坡引导"
+        "zone": "北草坡"
       },
       {
         "id": "coin_05",
@@ -853,16 +855,16 @@
           "y": 0.6,
           "z": -18.5
         },
-        "zone": "B-03 至 B-01 北草坡引导"
+        "zone": "北草坡"
       },
       {
         "id": "coin_06",
         "pos": {
-          "x": 19.6,
-          "y": 0.6,
-          "z": -11.8
+          "x": 20.4,
+          "y": 0.68,
+          "z": -10.9
         },
-        "zone": "B-01 圆月亮门入口引导"
+        "zone": "月亮门"
       },
       {
         "id": "coin_07",
@@ -871,7 +873,7 @@
           "y": 0.6,
           "z": 1.5
         },
-        "zone": "B-01 至 B-04 东侧石板路"
+        "zone": "东石板路"
       },
       {
         "id": "coin_08",
@@ -880,7 +882,7 @@
           "y": 0.6,
           "z": 12.2
         },
-        "zone": "中央往西南 B-05 冰雕角引导"
+        "zone": "汤馆小路"
       },
       {
         "id": "coin_09",
@@ -889,7 +891,7 @@
           "y": 0.6,
           "z": 17.5
         },
-        "zone": "B-05 冰雕角通往停机坪引导"
+        "zone": "停机坪路"
       },
       {
         "id": "coin_10",
@@ -898,7 +900,7 @@
           "y": 1.35,
           "z": -13.8
         },
-        "zone": "跨溪弯木拱桥顶趣味金币"
+        "zone": "弯木拱桥"
       },
       {
         "id": "coin_11",
@@ -907,7 +909,7 @@
           "y": 0.85,
           "z": -3.4
         },
-        "zone": "东侧平木步桥中段趣味金币"
+        "zone": "东平木桥"
       },
       {
         "id": "coin_12",
@@ -916,16 +918,16 @@
           "y": 0.85,
           "z": -17.5
         },
-        "zone": "西北木步桥中段趣味金币"
+        "zone": "西木步桥"
       },
       {
         "id": "coin_13",
         "pos": {
-          "x": -14.2,
+          "x": -13.7,
           "y": 1.45,
-          "z": 0.7
+          "z": 8.4
         },
-        "zone": "B-06 党群无障碍观景坡中段金币"
+        "zone": "观景木坡"
       },
       {
         "id": "coin_14",
@@ -934,7 +936,7 @@
           "y": 5.2,
           "z": -23.0
         },
-        "zone": "B-03 蒙古包屋顶趣味金币"
+        "zone": "蒙古包顶"
       },
       {
         "id": "coin_15",
@@ -943,71 +945,71 @@
           "y": 4.7,
           "z": -14.8
         },
-        "zone": "B-01 苏杭院落屋顶趣味金币"
+        "zone": "苏杭屋顶"
       }
     ],
     "wave1EasterChests": [
       {
         "id": "chest_01",
-        "name": "向日葵小花宝箱",
+        "name": "向日葵宝箱",
         "rewardId": "pi_prop_01_sunflower",
-        "rewardLabel": "向日葵小花（可戴在新萌友身上）",
+        "rewardLabel": "向日葵小花",
         "pos": {
           "x": -24.8,
           "y": 0.0,
           "z": -7.8
         },
-        "zone": "B-06 党群北侧外草坪（首箱探索彩蛋，零嵌入）",
+        "zone": "党群北坪",
         "spoilerProtectedFromWayfind": true
       },
       {
         "id": "chest_02",
-        "name": "彩珠串宝箱",
+        "name": "彩珠宝箱",
         "rewardId": "pi_prop_02_beads",
-        "rewardLabel": "彩珠串（可戴在新萌友身上）",
+        "rewardLabel": "彩珠串",
         "pos": {
           "x": 24.2,
           "y": 0.0,
           "z": -19.2
         },
-        "zone": "B-01 苏杭圆月亮门后桃树屋后",
+        "zone": "桃树屋后",
         "spoilerProtectedFromWayfind": true
       },
       {
         "id": "chest_03",
-        "name": "冰雪星尘相框宝箱",
+        "name": "冰雪宝箱",
         "rewardId": "keepsake_frame_02",
-        "rewardLabel": "冰雪星尘相框贴纸（装点成就墙）",
+        "rewardLabel": "冰雪相框",
         "pos": {
           "x": -26.2,
           "y": 0.0,
           "z": 20.8
         },
-        "zone": "B-05 东北汤馆冰雕角屋后外草坪（噗噜小彩蛋）",
+        "zone": "冰雕屋后",
         "spoilerProtectedFromWayfind": true
       }
     ],
     "wave15RoofChests": [
       {
         "id": "chest_roof_b06",
-        "name": "党群露台暖心围巾宝箱",
+        "name": "围巾宝箱",
         "rewardId": "pi_roof_scarf_b06",
-        "rewardLabel": "暖心毛线围巾（屋顶限定饰品）",
+        "rewardLabel": "毛线围巾",
         "buildingId": "B-06",
         "gimmickId": "gimmick_b06_ramp",
         "pos": {
-          "x": -16.4,
-          "y": 2.65,
-          "z": 0.7
+          "x": -16.1,
+          "y": 1.65,
+          "z": 8.4
         },
-        "zone": "B-06 党群无障碍观景坡顶端露台",
+        "zone": "党群观景台",
         "spoilerProtectedFromWayfind": true
       },
       {
         "id": "chest_roof_b03",
-        "name": "蒙古包顶草原风铃宝箱",
-        "rewardId": "pi_roof_windbell_b03",
-        "rewardLabel": "草原小风铃（屋顶限定饰品）",
+        "name": "风筝宝箱",
+        "rewardId": "pi_roof_kite_backpack_b03",
+        "rewardLabel": "迷你风筝背包",
         "buildingId": "B-03",
         "gimmickId": "gimmick_b03_yurt_bounce",
         "pos": {
@@ -1015,14 +1017,14 @@
           "y": 4.95,
           "z": -23.5
         },
-        "zone": "B-03 蒙古包软弹穹顶屋顶（实高 4.94 m 对齐）",
+        "zone": "蒙古包顶",
         "spoilerProtectedFromWayfind": true
       },
       {
         "id": "chest_roof_b01",
-        "name": "苏杭瓦檐桃花发卡宝箱",
+        "name": "发卡宝箱",
         "rewardId": "pi_roof_hairpin_b01",
-        "rewardLabel": "桃花小发卡（屋顶限定饰品）",
+        "rewardLabel": "桃花发卡",
         "buildingId": "B-01",
         "gimmickId": "gimmick_b01_mushroom",
         "pos": {
@@ -1030,14 +1032,14 @@
           "y": 4.45,
           "z": -14.8
         },
-        "zone": "B-01 苏杭院落瓦檐屋顶",
+        "zone": "苏杭瓦檐",
         "spoilerProtectedFromWayfind": true
       },
       {
         "id": "chest_roof_b04",
-        "name": "骑楼屋顶向日葵徽章宝箱",
+        "name": "徽章宝箱",
         "rewardId": "pi_roof_sunflower_badge_b04",
-        "rewardLabel": "椰林向日葵徽章（屋顶限定饰品）",
+        "rewardLabel": "向日葵徽章",
         "buildingId": "B-04",
         "gimmickId": "gimmick_b04_zipline",
         "pos": {
@@ -1045,7 +1047,7 @@
           "y": 8.38,
           "z": 8.0
         },
-        "zone": "B-04 海南骑楼屋顶（实高 8.36 m 对齐）",
+        "zone": "骑楼屋顶",
         "spoilerProtectedFromWayfind": true
       }
     ]
@@ -1105,7 +1107,7 @@
     "bridges": [
       {
         "id": "bridge_west",
-        "name": "西北木步桥",
+        "name": "西木步桥",
         "center": {
           "x": -8.6,
           "z": -17.5
@@ -1117,7 +1119,7 @@
       },
       {
         "id": "bridge_arch",
-        "name": "跨溪弯木拱桥",
+        "name": "弯木拱桥",
         "center": {
           "x": 8.8,
           "z": -13.8
@@ -1129,7 +1131,7 @@
       },
       {
         "id": "bridge_flat",
-        "name": "东侧平木步桥",
+        "name": "东平木桥",
         "center": {
           "x": 17.2,
           "z": -3.4
@@ -1141,22 +1143,295 @@
       }
     ]
   },
+  "nintendoFlyoverBeats": [
+    {
+      "id": "beat_01_school",
+      "badge": "萌萌小学",
+      "durationSec": 2.8,
+      "landmarkId": "B-00",
+      "landmarkPos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": -4.0
+      },
+      "focusNpcId": "dr_hao",
+      "lodPolicy": "LOD0_ONLY",
+      "cameraFrom": {
+        "x": 4.2,
+        "y": 5.8,
+        "z": 9.8
+      },
+      "cameraTo": {
+        "x": 0.0,
+        "y": 4.6,
+        "z": 7.8
+      },
+      "lookAt": {
+        "x": 0.0,
+        "y": 2.2,
+        "z": -3.4
+      },
+      "lookAtToLandmarkDistanceXZ_M": 0.6
+    },
+    {
+      "id": "beat_02_xinjiang_waterfall",
+      "badge": "新疆小院",
+      "durationSec": 2.8,
+      "landmarkId": "B-02",
+      "landmarkPos": {
+        "x": -18.0,
+        "y": 0.0,
+        "z": -16.0
+      },
+      "focusNpcId": "npc_04_anar",
+      "lodPolicy": "LOD0_ONLY",
+      "cameraFrom": {
+        "x": -10.6,
+        "y": 6.4,
+        "z": -2.4
+      },
+      "cameraTo": {
+        "x": -11.2,
+        "y": 5.4,
+        "z": -4.8
+      },
+      "lookAt": {
+        "x": -17.4,
+        "y": 2.3,
+        "z": -15.4
+      },
+      "lookAtToLandmarkDistanceXZ_M": 0.85
+    },
+    {
+      "id": "beat_03_suhang_bridge",
+      "badge": "苏杭小院",
+      "durationSec": 2.8,
+      "landmarkId": "B-01",
+      "landmarkPos": {
+        "x": 18.0,
+        "y": 0.0,
+        "z": -15.0
+      },
+      "focusNpcId": "npc_03_granny",
+      "lodPolicy": "LOD0_ONLY",
+      "cameraFrom": {
+        "x": 6.4,
+        "y": 6.2,
+        "z": -6.2
+      },
+      "cameraTo": {
+        "x": 11.4,
+        "y": 4.8,
+        "z": -7.2
+      },
+      "lookAt": {
+        "x": 17.6,
+        "y": 1.9,
+        "z": -14.4
+      },
+      "lookAtToLandmarkDistanceXZ_M": 0.72
+    },
+    {
+      "id": "beat_04_fountain",
+      "badge": "音乐喷泉",
+      "durationSec": 2.8,
+      "landmarkId": "PARK-01",
+      "landmarkPos": {
+        "x": 9.0,
+        "y": 0.0,
+        "z": 7.0
+      },
+      "focusNpcId": "starbao",
+      "lodPolicy": "LOD0_ONLY",
+      "cameraFrom": {
+        "x": 14.8,
+        "y": 5.8,
+        "z": 14.2
+      },
+      "cameraTo": {
+        "x": 11.4,
+        "y": 4.6,
+        "z": 12.6
+      },
+      "lookAt": {
+        "x": 9.0,
+        "y": 1.2,
+        "z": 7.0
+      },
+      "lookAtToLandmarkDistanceXZ_M": 0.0
+    }
+  ],
+  "nintendoFlyoverReturnGlide": {
+    "durationSec": 1.2,
+    "lodPolicy": "LOD0_ONLY",
+    "cameraFrom": {
+      "x": 11.4,
+      "y": 4.6,
+      "z": 12.6
+    },
+    "cameraTo": {
+      "x": 0.0,
+      "y": 5.6,
+      "z": 11.8
+    },
+    "lookAt": {
+      "x": 0.0,
+      "y": 1.4,
+      "z": 1.2
+    }
+  },
+  "cleanRoadNetwork": {
+    "roadWidthM": 2.2,
+    "bridgeCrossingsOnly": true,
+    "segments": [
+      {
+        "id": "road_plaza_to_west",
+        "label": "西岸主路",
+        "bank": "south_west",
+        "bridgeCrossing": false,
+        "bridgeId": null,
+        "points": [
+          [0.0, 3.6],
+          [-8.8, 3.6],
+          [-10.2, 1.2],
+          [-11.0, -7.8],
+          [-12.8, -11.5],
+          [-12.0, -15.6],
+          [-10.8, -17.2]
+        ]
+      },
+      {
+        "id": "road_plaza_to_sw",
+        "label": "西南小路",
+        "bank": "south_west",
+        "bridgeCrossing": false,
+        "bridgeId": null,
+        "points": [
+          [0.0, 3.6],
+          [-5.5, 9.2],
+          [-11.2, 13.5],
+          [-8.8, 18.2]
+        ]
+      },
+      {
+        "id": "road_plaza_to_se",
+        "label": "东南主路",
+        "bank": "south_west",
+        "bridgeCrossing": false,
+        "bridgeId": null,
+        "points": [
+          [0.0, 3.6],
+          [5.5, 5.2],
+          [12.8, 9.2],
+          [14.6, 11.4]
+        ]
+      },
+      {
+        "id": "road_se_to_flat_bridge",
+        "label": "东桥南路",
+        "bank": "south_west",
+        "bridgeCrossing": false,
+        "bridgeId": null,
+        "points": [
+          [12.8, 9.2],
+          [15.4, 4.2],
+          [17.2, -1.0]
+        ]
+      },
+      {
+        "id": "road_plaza_to_arch_bridge",
+        "label": "拱桥南路",
+        "bank": "south_west",
+        "bridgeCrossing": false,
+        "bridgeId": null,
+        "points": [
+          [5.5, 5.2],
+          [7.4, -2.5],
+          [7.2, -9.8],
+          [8.2, -11.6]
+        ]
+      },
+      {
+        "id": "crossing_bridge_west",
+        "label": "西木步桥",
+        "bank": "bridge",
+        "bridgeCrossing": true,
+        "bridgeId": "bridge_west",
+        "points": [
+          [-10.8, -17.2],
+          [-8.6, -17.5],
+          [-6.4, -17.8]
+        ]
+      },
+      {
+        "id": "crossing_bridge_arch",
+        "label": "弯木拱桥",
+        "bank": "bridge",
+        "bridgeCrossing": true,
+        "bridgeId": "bridge_arch",
+        "points": [
+          [8.2, -11.6],
+          [8.8, -13.8],
+          [9.4, -16.0]
+        ]
+      },
+      {
+        "id": "crossing_bridge_flat",
+        "label": "东平木桥",
+        "bank": "bridge",
+        "bridgeCrossing": true,
+        "bridgeId": "bridge_flat",
+        "points": [
+          [17.2, -1.0],
+          [17.2, -3.4],
+          [17.2, -5.8]
+        ]
+      },
+      {
+        "id": "road_north_meadow",
+        "label": "北岸环路",
+        "bank": "north_east",
+        "bridgeCrossing": false,
+        "bridgeId": null,
+        "points": [
+          [-6.4, -17.8],
+          [-3.0, -17.6],
+          [4.2, -17.2],
+          [9.4, -16.0],
+          [13.6, -11.6],
+          [17.2, -5.8]
+        ]
+      },
+      {
+        "id": "road_suhang_moongate",
+        "label": "月亮门道",
+        "bank": "north_east",
+        "bridgeCrossing": false,
+        "bridgeId": null,
+        "points": [
+          [13.6, -11.6],
+          [19.6, -11.8],
+          [22.4, -12.6]
+        ]
+      }
+    ]
+  },
   "roofGimmicks": [
     {
       "id": "gimmick_b06_ramp",
       "buildingId": "B-06",
       "type": "ramp",
       "entry": {
-        "x": -12.6,
+        "x": -12.5,
         "y": 0,
-        "z": 0.7
+        "z": 8.4
       },
       "top": {
-        "x": -16.0,
-        "y": 2.65,
-        "z": 0.7
+        "x": -15.0,
+        "y": 1.65,
+        "z": 8.4
       },
-      "label": "党群无障碍观景坡"
+      "label": "观景木坡"
     },
     {
       "id": "gimmick_b03_yurt_bounce",
@@ -1172,7 +1447,7 @@
         "y": 4.95,
         "z": -22.2
       },
-      "label": "蒙古包软弹穹顶"
+      "label": "软弹穹顶"
     },
     {
       "id": "gimmick_b01_mushroom",
@@ -1188,7 +1463,7 @@
         "y": 4.45,
         "z": -14.8
       },
-      "label": "桃林红蘑菇跳垫"
+      "label": "红蘑菇垫"
     },
     {
       "id": "gimmick_b04_zipline",
@@ -1204,7 +1479,7 @@
         "y": 8.38,
         "z": 7.8
       },
-      "label": "彩色风筝滑索"
+      "label": "风筝滑索"
     }
   ],
   "npcCourtyardLoops": [
@@ -1212,7 +1487,7 @@
       "npcId": "npc_01_lin_mama",
       "name": "林妈妈",
       "buildingId": "B-06",
-      "laborLabel": "轻推婴儿车散步",
+      "laborLabel": "推车散步",
       "allowMirror": false,
       "radiusM": 2.0,
       "walkSpeedMps": 0.9,
@@ -1220,19 +1495,19 @@
       "stopAndWaveRadiusM": 3.5,
       "waypoints": [
         {
-          "x": -12.2,
+          "x": -11.8,
           "y": 0,
-          "z": 3.0
+          "z": 3.2
         },
         {
-          "x": -10.8,
+          "x": -10.4,
           "y": 0,
-          "z": 3.5
+          "z": 3.8
         },
         {
-          "x": -12.0,
+          "x": -11.6,
           "y": 0,
-          "z": 4.4
+          "z": 4.8
         }
       ]
     },
@@ -1240,7 +1515,7 @@
       "npcId": "npc_04_anar",
       "name": "阿娜尔姐姐",
       "buildingId": "B-02",
-      "laborLabel": "洗葡萄摆竹篮",
+      "laborLabel": "洗葡萄",
       "allowMirror": false,
       "radiusM": 1.9,
       "walkSpeedMps": 1.0,
@@ -1268,7 +1543,7 @@
       "npcId": "char_05_yunxian",
       "name": "云弦姐姐",
       "buildingId": "B-03",
-      "laborLabel": "系紧风筝边绳",
+      "laborLabel": "系风筝线",
       "allowMirror": false,
       "radiusM": 2.0,
       "walkSpeedMps": 1.05,
@@ -1296,7 +1571,7 @@
       "npcId": "npc_03_granny",
       "name": "竹匾阿婆",
       "buildingId": "B-01",
-      "laborLabel": "翻晒红柿子竹匾",
+      "laborLabel": "晒红柿",
       "allowMirror": false,
       "radiusM": 1.9,
       "walkSpeedMps": 0.85,
@@ -1324,7 +1599,7 @@
       "npcId": "char_04_qingman",
       "name": "青蔓哥哥",
       "buildingId": "B-01",
-      "laborLabel": "桃树下挂小风铃",
+      "laborLabel": "挂小风铃",
       "allowMirror": false,
       "radiusM": 1.9,
       "walkSpeedMps": 0.95,
@@ -1352,7 +1627,7 @@
       "npcId": "npc_02_xiaochuan",
       "name": "中学生小川",
       "buildingId": "B-04",
-      "laborLabel": "整理图书角歇脚",
+      "laborLabel": "理图书",
       "allowMirror": true,
       "radiusM": 2.0,
       "walkSpeedMps": 1.15,
@@ -1380,7 +1655,7 @@
       "npcId": "char_03_pulu",
       "name": "噗噜",
       "buildingId": "B-05",
-      "laborLabel": "冰雕小熊旁搓手暖手",
+      "laborLabel": "看冰雕熊",
       "allowMirror": true,
       "radiusM": 2.0,
       "walkSpeedMps": 1.25,
@@ -1408,7 +1683,7 @@
       "npcId": "char_pilot",
       "name": "驾驶员叔叔",
       "buildingId": "B-05",
-      "laborLabel": "停机坪擦直升机玻璃",
+      "laborLabel": "擦直升机",
       "allowMirror": false,
       "radiusM": 2.1,
       "walkSpeedMps": 0.95,
@@ -1639,7 +1914,7 @@
         "pos": {
           "x": 0.0,
           "y": 0.0,
-          "z": 3.5
+          "z": 3.6
         }
       },
       {
@@ -1647,23 +1922,31 @@
         "pos": {
           "x": 5.5,
           "y": 0.0,
-          "z": 5.5
+          "z": 5.2
         }
       },
       {
         "id": "road_west_b06",
         "pos": {
-          "x": -10.5,
+          "x": -10.2,
           "y": 0.0,
-          "z": 0.8
+          "z": 1.2
         }
       },
       {
         "id": "road_nw_b02",
         "pos": {
-          "x": -12.5,
+          "x": -12.8,
           "y": 0.0,
-          "z": -9.5
+          "z": -11.5
+        }
+      },
+      {
+        "id": "road_bridge_west",
+        "pos": {
+          "x": -8.6,
+          "y": 0.0,
+          "z": -17.5
         }
       },
       {
@@ -1671,15 +1954,23 @@
         "pos": {
           "x": -3.0,
           "y": 0.0,
-          "z": -14.5
+          "z": -17.6
+        }
+      },
+      {
+        "id": "road_bridge_arch_north",
+        "pos": {
+          "x": 9.4,
+          "y": 0.0,
+          "z": -16.0
         }
       },
       {
         "id": "road_ne_b01_front",
         "pos": {
-          "x": 13.0,
+          "x": 13.6,
           "y": 0.0,
-          "z": -9.5
+          "z": -11.6
         }
       },
       {
@@ -1691,11 +1982,19 @@
         }
       },
       {
+        "id": "road_bridge_flat",
+        "pos": {
+          "x": 17.2,
+          "y": 0.0,
+          "z": -3.4
+        }
+      },
+      {
         "id": "road_se_b04",
         "pos": {
-          "x": 13.2,
+          "x": 12.8,
           "y": 0.0,
-          "z": 9.8
+          "z": 9.2
         }
       }
     ],
@@ -1703,7 +2002,7 @@
       {
         "step": 1,
         "targetId": "dr_hao",
-        "label": "校门迎新 · 找郝博士领 AI 平板",
+        "label": "找郝博士",
         "pos": {
           "x": 0.0,
           "y": 0.0,
@@ -1715,7 +2014,7 @@
       {
         "step": 2,
         "targetId": "pocket_park_fountain",
-        "label": "东南口袋公园 · 踩亮音乐喷泉彩砖",
+        "label": "踩音乐喷泉",
         "pos": {
           "x": 6.2,
           "y": 0.0,
@@ -1728,11 +2027,11 @@
         "step": 3,
         "targetId": "npc_01_lin_mama",
         "wishId": "wish_01",
-        "label": "心愿卡 #1 · 党群木坡道找林妈妈",
+        "label": "找林妈妈",
         "pos": {
-          "x": -12.2,
+          "x": -11.8,
           "y": 0.0,
-          "z": 3.0
+          "z": 3.2
         },
         "audioKey": "wayfind_1",
         "condition": "fountainCutsceneDone && !wishLit('wish_01')"
@@ -1741,7 +2040,7 @@
         "step": 4,
         "targetId": "npc_04_anar",
         "wishId": "wish_02",
-        "label": "心愿卡 #2 · 新疆葡萄架找阿娜尔姐姐",
+        "label": "找阿娜尔",
         "pos": {
           "x": -14.6,
           "y": 0.0,
@@ -1754,7 +2053,7 @@
         "step": 5,
         "targetId": "char_05_yunxian",
         "wishId": "wish_03",
-        "label": "心愿卡 #3 · 蒙古包前找云弦姐姐",
+        "label": "找云弦姐姐",
         "pos": {
           "x": -3.0,
           "y": 0.0,
@@ -1767,7 +2066,7 @@
         "step": 6,
         "targetId": "npc_03_granny",
         "wishId": "wish_04",
-        "label": "心愿卡 #4 · 苏杭晒秋院找竹匾阿婆",
+        "label": "找竹匾阿婆",
         "pos": {
           "x": 13.8,
           "y": 0.0,
@@ -1780,7 +2079,7 @@
         "step": 7,
         "targetId": "char_04_qingman",
         "wishId": "wish_05",
-        "label": "心愿卡 #5 · 穿圆月亮门找青蔓哥哥",
+        "label": "找青蔓哥哥",
         "pos": {
           "x": 23.2,
           "y": 0.0,
@@ -1793,7 +2092,7 @@
         "step": 8,
         "targetId": "npc_02_xiaochuan",
         "wishId": "wish_06",
-        "label": "心愿卡 #6 · 海南骑楼步道找小川",
+        "label": "找小川",
         "pos": {
           "x": 15.2,
           "y": 0.0,
@@ -1805,7 +2104,7 @@
       {
         "step": 9,
         "targetId": "next_act_sb04",
-        "label": "六张心愿卡全亮 · 进下一幕混搭构思",
+        "label": "去木凉亭",
         "pos": {
           "x": 5.8,
           "y": 0.0,

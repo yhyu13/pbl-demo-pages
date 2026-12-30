@@ -1,0 +1,1415 @@
+{
+  "schemaVersion": "wave2-units.v1",
+  "projectTitle": "萌萌宠村 · Wave 2 独立 3D 关卡单元测试合同",
+  "decisionRef": "D-45",
+  "authorSeat": "Seat 2 主策划与关卡/UX 设计师",
+  "sandboxQueryParam": "sandbox",
+  "validModes": [
+    "hub",
+    "s4",
+    "s5",
+    "s6",
+    "s7",
+    "s8s9"
+  ],
+  "lockedTerms": [
+    "萌友（星宝 + 小派）",
+    "AI 平板",
+    "心愿卡",
+    "成就墙"
+  ],
+  "audioManifestPath": "assets/audio/edge_tts_manifest_v38.json",
+  "wave2AudioClips": [
+    {
+      "audioKey": "w2_s4_starbao_mix",
+      "file": "assets/audio/wave2_s4_starbao_mix.mp3",
+      "speakerId": "starbao",
+      "speakerName": "星宝",
+      "unitId": "U1",
+      "line": "挑喜欢的粘土和心愿配件，拼出专属小派吧！"
+    },
+    {
+      "audioKey": "w2_s4_starbao_stamped",
+      "file": "assets/audio/wave2_s4_starbao_stamped.mp3",
+      "speakerId": "starbao",
+      "speakerName": "星宝",
+      "unitId": "U1",
+      "line": "草图定好啦，快去校门旁的小木凉亭动手捏！"
+    },
+    {
+      "audioKey": "w2_s5_pulu_spill",
+      "file": "assets/audio/wave2_s5_pulu_spill.mp3",
+      "speakerId": "char_03_pulu",
+      "speakerName": "噗噜",
+      "unitId": "U2",
+      "line": "哎呀碰倒毛根筒啦，咱俩十秒一起收整齐！"
+    },
+    {
+      "audioKey": "w2_s5_pulu_cheers",
+      "file": "assets/audio/wave2_s5_pulu_cheers.mp3",
+      "speakerId": "char_03_pulu",
+      "speakerName": "噗噜",
+      "unitId": "U2",
+      "line": "桌面亮晶晶！哇，小派真的跳进村子里啦！"
+    },
+    {
+      "audioKey": "w2_s6_starbao_rainbow",
+      "file": "assets/audio/wave2_s6_starbao_rainbow.mp3",
+      "speakerId": "starbao",
+      "speakerName": "星宝",
+      "unitId": "U3",
+      "line": "三块砖全亮啦！快进彩虹水泡拿音符王冠！"
+    },
+    {
+      "audioKey": "w2_s7_xiaochuan_buy",
+      "file": "assets/audio/wave2_s7_xiaochuan_buy.mp3",
+      "speakerId": "npc_02_xiaochuan",
+      "speakerName": "中学生小川",
+      "unitId": "U4",
+      "line": "这只小派真神气，放书桌角陪我写作业正合适！"
+    },
+    {
+      "audioKey": "w2_s7_linmama_buy",
+      "file": "assets/audio/wave2_s7_linmama_buy.mp3",
+      "speakerId": "npc_01_lin_mama",
+      "speakerName": "林妈妈",
+      "unitId": "U4",
+      "line": "圆滚滚又不扎手，宝宝看到肯定开心，换张贴纸给你！"
+    },
+    {
+      "audioKey": "w2_s8_drhao_photo",
+      "file": "assets/audio/wave2_s8_drhao_photo.mp3",
+      "speakerId": "dr_hao",
+      "speakerName": "郝博士",
+      "unitId": "U5",
+      "line": "大家都来党群小院啦，带上小派一起拍大合影！"
+    },
+    {
+      "audioKey": "w2_s9_drhao_closing",
+      "file": "assets/audio/wave2_s9_drhao_closing.mp3",
+      "speakerId": "dr_hao",
+      "speakerName": "郝博士",
+      "unitId": "U5",
+      "line": "你用双手造出了大家喜欢的萌友，这份纪念卡送给你！"
+    }
+  ],
+  "xiaopiCustomizationSpec": {
+    "referenceSheetFile": "xiaopi_customization_sheet_1798609194025.jpg",
+    "baseSpriteAnchor": "assets/sprites/char-xiaopi/front.png",
+    "heightM": 0.52,
+    "allowMirror": false,
+    "mirrorLockReason": "保护胸口正中 π 标志与卷曲 π 尾永不左右反写",
+    "banLowEffortSvg": true,
+    "compositorSpec": {
+      "previewSizePx": 512,
+      "worldSpriteSizePx": 80,
+      "filterMode": "NearestFilter",
+      "maxComposeBudgetMs": 15,
+      "layerOrder": [
+        "Z0_back_cape_kite_pack",
+        "Z1_clay_base_body_pi_antennae",
+        "Z2_neck_waist_scarf_knot",
+        "Z3_head_front_wreath_clip_crown_charm_star"
+      ]
+    },
+    "clayBases": [
+      {
+        "id": "base_01_sky_blue",
+        "sheetCell": "topRight[0]",
+        "name": "晴空蓝",
+        "tag": "经典款",
+        "accentHex": "#68B5E8",
+        "piColorHex": "#3AA69A",
+        "visualDescription": "天蓝圆方手捏超轻粘土机身，奶油小脸，左珊瑚橙右薄荷绿双毛根天线，胸口青绿 π 与卷曲薄荷绿 π 尾。",
+        "assetPath": "assets/wave2/xiaopi-parts/base_01_sky_blue.png"
+      },
+      {
+        "id": "base_02_sunny_peach",
+        "sheetCell": "topRight[1]",
+        "name": "暖阳蜜桃黄",
+        "tag": "暖萌款",
+        "accentHex": "#F9C66B",
+        "piColorHex": "#E87A3E",
+        "visualDescription": "暖阳蜜桃黄手捏粘土机身，奶白小脸，珊瑚橙与明黄双毛根天线，胸口暖橙 π 与蜜桃卷曲小尾。",
+        "assetPath": "assets/wave2/xiaopi-parts/base_02_sunny_peach.png"
+      },
+      {
+        "id": "base_03_mint_lavender",
+        "sheetCell": "topRight[2]",
+        "name": "薄荷香芋双拼",
+        "tag": "撞色款",
+        "accentHex": "#9ADBC4",
+        "piColorHex": "#A67EC8",
+        "visualDescription": "左薄荷绿、右香芋紫创意双拼手捏粘土机身，薄荷与淡紫双毛根天线，胸口丁香紫 π 与双色小脚。",
+        "assetPath": "assets/wave2/xiaopi-parts/base_03_mint_lavender.png"
+      }
+    ],
+    "wishCardAccessories": [
+      {
+        "id": "acc_wish_01_knit_scarf",
+        "sheetCell": "middleRow[0]",
+        "wishId": "wish_01",
+        "neighborId": "npc_01_lin_mama",
+        "neighborName": "林妈妈",
+        "wishColorHex": "#4CAF7D",
+        "name": "暖心红白条纹围巾",
+        "slot": "neck",
+        "zLayer": 2,
+        "visualDescription": "暖红配奶白横条毛线流苏小围巾，轻绕颈间且稳稳留出胸口 π 标志，呼应林妈妈哄娃出门的暖和贴心。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_wish_01_knit_scarf.png"
+      },
+      {
+        "id": "acc_wish_02_grape_wreath",
+        "sheetCell": "middleRow[1]",
+        "wishId": "wish_02",
+        "neighborId": "npc_04_anar",
+        "neighborName": "阿娜尔姐姐",
+        "wishColorHex": "#E06C54",
+        "name": "吐鲁番葡萄藤花环",
+        "slot": "head_crown",
+        "zLayer": 3,
+        "visualDescription": "嫩绿葡萄藤编织小花环，左右垂坠两串亮晶晶紫葡萄与新鲜绿叶，绕过双天线清爽戴在头顶。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_wish_02_grape_wreath.png"
+      },
+      {
+        "id": "acc_wish_03_cloud_cape",
+        "sheetCell": "middleRow[2]",
+        "wishId": "wish_03",
+        "neighborId": "char_05_yunxian",
+        "neighborName": "云弦姐姐",
+        "wishColorHex": "#8E7CC3",
+        "name": "草原祥云小斗篷",
+        "slot": "shoulders_back",
+        "zLayer": 0,
+        "visualDescription": "湖青底配金色卷云纹镶边与金扣的小斗篷，迎风披在肩后既神气又不挡胸口 π。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_wish_03_cloud_cape.png"
+      },
+      {
+        "id": "acc_wish_04_persimmon_charm",
+        "sheetCell": "middleRow[3]",
+        "wishId": "wish_04",
+        "neighborId": "npc_03_granny",
+        "neighborName": "竹匾阿婆",
+        "wishColorHex": "#E8B931",
+        "name": "暖阳红柿子小挂坠",
+        "slot": "side_charm",
+        "zLayer": 3,
+        "visualDescription": "圆滚滚橘红晒秋小柿子配四叶绿蒂与手工麻绳挂环，轻缀在机身外侧，喜庆又温暖。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_wish_04_persimmon_charm.png"
+      },
+      {
+        "id": "acc_wish_05_jade_knot",
+        "sheetCell": "middleRow[4]",
+        "wishId": "wish_05",
+        "neighborId": "char_04_qingman",
+        "neighborName": "青蔓哥哥",
+        "wishColorHex": "#3BA59A",
+        "name": "国风青翠盘长结",
+        "slot": "waist_tassel",
+        "zLayer": 2,
+        "visualDescription": "翠绿手工编织盘长中国结配双青绿小流苏，挂在腰侧清雅灵动。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_wish_05_jade_knot.png"
+      },
+      {
+        "id": "acc_wish_06_explorer_pack",
+        "sheetCell": "middleRow[5]",
+        "wishId": "wish_06",
+        "neighborId": "npc_02_xiaochuan",
+        "neighborName": "中学生小川",
+        "wishColorHex": "#5B9BD5",
+        "name": "阳光探险双肩包",
+        "slot": "back",
+        "zLayer": 0,
+        "visualDescription": "暖黄帆布多口袋迷你双肩小书包，背在小派身后，陪孩子探险和写作业。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_wish_06_explorer_pack.png"
+      }
+    ],
+    "chestExclusiveDecorations": [
+      {
+        "id": "acc_chest_01_sunflower_clip",
+        "sheetCell": "bottomRow[0]",
+        "sourceChestIds": [
+          "chest_01",
+          "chest_roof_b04"
+        ],
+        "mappedRewardIds": [
+          "pi_prop_01_sunflower",
+          "pi_roof_sunflower_badge_b04"
+        ],
+        "name": "向日葵发夹",
+        "slot": "forehead_left",
+        "zLayer": 3,
+        "visualDescription": "银色发夹托起盛开的暖金向日葵，斜别在左额角，明媚闪亮。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_chest_01_sunflower_clip.png"
+      },
+      {
+        "id": "acc_chest_02_note_crown",
+        "sheetCell": "bottomRow[1]",
+        "sourceChestIds": [
+          "fountain_s6_crown"
+        ],
+        "mappedRewardIds": [
+          "pi_crown_s6_fountain"
+        ],
+        "name": "音符小王冠",
+        "slot": "head_center",
+        "zLayer": 3,
+        "visualDescription": "暖金五尖圆珠小王冠，冠身浮雕八分音符，戴在双天线正中，由 U3 彩虹音乐喷泉自动戴冠解锁。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_chest_02_note_crown.png"
+      },
+      {
+        "id": "acc_chest_03_swallow_kite",
+        "sheetCell": "bottomRow[2]",
+        "sourceChestIds": [
+          "chest_roof_b03"
+        ],
+        "mappedRewardIds": [
+          "pi_roof_kite_backpack_b03"
+        ],
+        "name": "沙燕小风筝",
+        "slot": "back_top",
+        "zLayer": 0,
+        "visualDescription": "传统彩绘蓝红沙燕风筝背饰，拖着红青两条轻柔飘尾，呼应蒙古包与草原放风筝。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_chest_03_swallow_kite.png"
+      },
+      {
+        "id": "acc_chest_04_gold_star_badge",
+        "sheetCell": "bottomRow[3]",
+        "sourceChestIds": [
+          "chest_roof_b06",
+          "chest_02"
+        ],
+        "mappedRewardIds": [
+          "pi_roof_scarf_b06",
+          "pi_prop_02_beads"
+        ],
+        "name": "星光暖金大徽章",
+        "slot": "chest_side",
+        "zLayer": 3,
+        "visualDescription": "切面闪光暖金五角星小徽章，斜别在右上肩前，绝不遮挡胸腹正中 π 标志。",
+        "assetPath": "assets/wave2/xiaopi-parts/acc_chest_04_gold_star_badge.png"
+      }
+    ]
+  },
+  "units": [
+    {
+      "unitId": "U1",
+      "sandboxKey": "s4",
+      "title": "U1 · 小派真分层拼搭工坊 + 3D 旋转展示台（S4）",
+      "pblStage": "创意构思",
+      "sceneFocus": "AI 平板「萌友工坊」与萌萌小学阳光广场 3D 转台",
+      "camera": {
+        "pos": {
+          "x": 0.0,
+          "y": 1.85,
+          "z": 5.2
+        },
+        "lookAt": {
+          "x": 0.0,
+          "y": 1.05,
+          "z": 2.2
+        },
+        "fovDeg": 38,
+        "allowOrbitDragOnPedestal": true
+      },
+      "actors": [
+        {
+          "id": "xiaopi_showcase",
+          "assetId": "CHAR-XIAOPI",
+          "name": "定制小派（转台实时预览）",
+          "spriteDir": "assets/sprites/char-xiaopi",
+          "pos": {
+            "x": 0.0,
+            "y": 0.76,
+            "z": 2.2
+          },
+          "heightM": 0.52,
+          "allowMirror": false,
+          "turntableYawRadPerSec": 0.45
+        },
+        {
+          "id": "starbao",
+          "assetId": "CHAR-STARBAO",
+          "name": "星宝",
+          "spriteDir": "assets/sprites/char-starbao",
+          "pos": {
+            "x": -1.25,
+            "y": 0.72,
+            "z": 2.35
+          },
+          "heightM": 0.52,
+          "allowMirror": true
+        }
+      ],
+      "props": [
+        {
+          "id": "turntable_pedestal",
+          "label": "暖木手工作品转台",
+          "pos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 2.2
+          },
+          "radiusM": 0.78,
+          "heightM": 0.74
+        },
+        {
+          "id": "clay_tools_tray",
+          "label": "超轻粘土色盒小托盘",
+          "pos": {
+            "x": 1.15,
+            "y": 0.0,
+            "z": 2.45
+          },
+          "radiusM": 0.36,
+          "heightM": 0.22
+        }
+      ],
+      "audioKeys": [
+        "w2_s4_starbao_mix",
+        "w2_s4_starbao_stamped"
+      ],
+      "interactionSteps": [
+        {
+          "step": 1,
+          "id": "enter_workshop",
+          "label": "打开萌友工坊",
+          "trigger": "unitLoad",
+          "audioKey": "w2_s4_starbao_mix",
+          "expectedFeedback": "3D 暖木转台缓慢旋转展示默认晴空蓝小派，星宝轻飘点头并播离线语音。"
+        },
+        {
+          "step": 2,
+          "id": "pick_base_and_mix_accessories",
+          "label": "换粘土底色并混搭 1–10 件心愿与宝箱饰品",
+          "trigger": "tapPartTile",
+          "audioKey": null,
+          "expectedFeedback": "15 ms 内按 Z0→Z3 叠合真像素 PNG，小派做 1.08× 轻弹缩放 + 清脆木琴音，3D 转台贴图同步实时更新，胸口 π 永不反写。"
+        },
+        {
+          "step": 3,
+          "id": "stamp_blueprint",
+          "label": "可选起名并点击唯一主按钮「定好草图！」",
+          "trigger": "tapPrimaryCta",
+          "audioKey": "w2_s4_starbao_stamped",
+          "expectedFeedback": "盖下暖金定稿印章并撒出小星星，生成可传递到 U2–U5 的定制小派蓝图 JSON 与合成贴图，触发星宝指引去木凉亭语音。"
+        }
+      ],
+      "ninetyPointChecklist": [
+        "100% 绑定 xiaopi_customization_sheet_1798609194025.jpg 同源 13 张高清 PNG（3 底色 + 6 心愿 + 4 宝箱），0 处代码手画圆圈 SVG。",
+        "胸口 π 标志与卷曲 π 尾在任意配件组合及 3D 转台视角下清晰锐利、allowMirror 严格锁 false。",
+        "平板拼搭 UI 仅保留 1 个暖金主按钮「定好草图！」，可点热区均 >= 64 px，无小字说明书。",
+        "两条离线 edge-tts 语音（w2_s4_starbao_mix / w2_s4_starbao_stamped）点击可稳定发声，100% 离线预烘神经 MP3。"
+      ]
+    },
+    {
+      "unitId": "U2",
+      "sandboxKey": "s5",
+      "title": "U2 · B-00 东侧木凉亭 4 步粘土手作 + 10 秒收桌面 + 小派跳进村子（S5）",
+      "pblStage": "设计制作 × 劳动习惯",
+      "sceneFocus": "B-00 萌萌小学东侧木凉亭（GAZEBO_B00）与阳光广场落点",
+      "buildingAnchor": {
+        "buildingId": "B-00",
+        "gazeboCenter": {
+          "x": 8.3,
+          "y": 0.0,
+          "z": -1.2
+        },
+        "tableTopY": 0.72
+      },
+      "camera": {
+        "pos": {
+          "x": 5.8,
+          "y": 3.2,
+          "z": 4.6
+        },
+        "lookAt": {
+          "x": 8.3,
+          "y": 0.95,
+          "z": -0.8
+        },
+        "fovDeg": 42
+      },
+      "actors": [
+        {
+          "id": "player",
+          "assetId": "CHAR-01A",
+          "name": "主角（支持男女切换）",
+          "spriteDir": "assets/sprites/char-01a-hero-girl",
+          "pos": {
+            "x": 8.1,
+            "y": 0.0,
+            "z": 0.65
+          },
+          "heightM": 1.18,
+          "allowMirror": true
+        },
+        {
+          "id": "starbao",
+          "assetId": "CHAR-STARBAO",
+          "name": "星宝",
+          "spriteDir": "assets/sprites/char-starbao",
+          "pos": {
+            "x": 7.35,
+            "y": 0.85,
+            "z": 0.45
+          },
+          "heightM": 0.52,
+          "allowMirror": true
+        },
+        {
+          "id": "dr_hao",
+          "assetId": "CHAR-02",
+          "name": "郝博士（无眼镜 C-02）",
+          "spriteDir": "assets/sprites/char-02-dr-hao",
+          "pos": {
+            "x": 6.65,
+            "y": 0.0,
+            "z": -0.35
+          },
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "id": "char_03_pulu",
+          "assetId": "CHAR-03",
+          "name": "噗噜",
+          "spriteDir": "assets/sprites/char-03-pulu",
+          "pos": {
+            "x": 4.6,
+            "y": 0.0,
+            "z": 1.8
+          },
+          "entryPath": [
+            {
+              "x": 4.6,
+              "y": 0.0,
+              "z": 1.8
+            },
+            {
+              "x": 7.6,
+              "y": 0.0,
+              "z": 1.1
+            },
+            {
+              "x": 9.55,
+              "y": 0.0,
+              "z": -0.55
+            }
+          ],
+          "heightM": 1.18,
+          "allowMirror": true
+        },
+        {
+          "id": "xiaopi_born",
+          "assetId": "CHAR-XIAOPI",
+          "name": "刚捏好的定制小派",
+          "spriteDir": "assets/sprites/char-xiaopi",
+          "spawnOnTablePos": {
+            "x": 8.3,
+            "y": 0.92,
+            "z": -1.2
+          },
+          "hopPeakY": 2.15,
+          "hopDurationSec": 0.95,
+          "plazaLandingPos": {
+            "x": 8.3,
+            "y": 0.0,
+            "z": 1.85
+          },
+          "heightM": 0.52,
+          "allowMirror": false
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_clay_box",
+          "label": "超轻粘土盒盖",
+          "tidyOrder": 1,
+          "pos": {
+            "x": 7.95,
+            "y": 0.74,
+            "z": -1.25
+          },
+          "actionLabel": "盖紧粘土盒"
+        },
+        {
+          "id": "prop_pipecleaner_cup",
+          "label": "歪倒的毛根收纳筒",
+          "tidyOrder": 2,
+          "pos": {
+            "x": 8.35,
+            "y": 0.74,
+            "z": -1.15
+          },
+          "actionLabel": "扶正毛根筒"
+        },
+        {
+          "id": "prop_craft_sticks",
+          "label": "散开的小木棒",
+          "tidyOrder": 3,
+          "pos": {
+            "x": 8.72,
+            "y": 0.74,
+            "z": -1.22
+          },
+          "actionLabel": "排齐小木棒"
+        }
+      ],
+      "craftSteps": [
+        {
+          "step": 1,
+          "id": "craft_01_knead",
+          "label": "揉圆粘土团",
+          "illustrationAsset": "assets/wave2/s5-storybook/step_01_knead_clay.png",
+          "sfx": "clay_squish"
+        },
+        {
+          "step": 2,
+          "id": "craft_02_pipecleaner",
+          "label": "扭出毛根天线和 π 尾",
+          "illustrationAsset": "assets/wave2/s5-storybook/step_02_twist_pipecleaner.png",
+          "sfx": "wire_boing"
+        },
+        {
+          "step": 3,
+          "id": "craft_03_eyes",
+          "label": "贴上圆滚滚活动大眼",
+          "illustrationAsset": "assets/wave2/s5-storybook/step_03_stick_eyes.png",
+          "sfx": "pop_cute"
+        },
+        {
+          "step": 4,
+          "id": "craft_04_pi_and_parts",
+          "label": "印上 π 记号并戴好配件",
+          "illustrationAsset": "assets/wave2/s5-storybook/step_04_stamp_pi_parts.png",
+          "sfx": "sparkle_chime"
+        }
+      ],
+      "audioKeys": [
+        "w2_s5_pulu_spill",
+        "w2_s5_pulu_cheers"
+      ],
+      "interactionSteps": [
+        {
+          "step": 1,
+          "id": "craft_four_steps",
+          "label": "按 1 → 2 → 3 → 4 完成四步粘土手作",
+          "trigger": "tapCraftStep",
+          "audioKey": null,
+          "expectedFeedback": "每步展开暖阳绘本特写并播手感音效；若孩子误点后续步只温和亮圈提示当前步，绝不弹错误提示。"
+        },
+        {
+          "step": 2,
+          "id": "pulu_spill_and_tidy_3taps",
+          "label": "噗噜溜达进凉亭碰歪毛根筒，轻点 3 道具十秒收齐桌面",
+          "trigger": "tapThreeTidyProps",
+          "audioKey": "w2_s5_pulu_spill",
+          "expectedFeedback": "噗噜小跑至 (9.55, 0, -0.55) 碰歪毛根筒并播语音；孩子连点 3 件桌上道具归位，每点一次响渐高和弦并冒亮晶晶星光。"
+        },
+        {
+          "step": 3,
+          "id": "xiaopi_hops_into_village",
+          "label": "收桌完成，定制小派从木桌抛物线跳落阳光广场并跟随主角",
+          "trigger": "tidyComplete",
+          "audioKey": "w2_s5_pulu_cheers",
+          "expectedFeedback": "噗噜点赞欢呼，定制小派从 (8.3, 0.92, -1.2) 划出 0.95 s 开心弧线稳稳落在广场 (8.3, 0, 1.85) 且零穿柱穿桌，随后摇天线跟随主角。"
+        }
+      ],
+      "ninetyPointChecklist": [
+        "木凉亭严格锚定 GAZEBO_B00 (8.3, 0, -1.2)，3 件桌面收桌道具稳放 y=0.74 m 桌面，无浮空或埋入木板。",
+        "4 步粘土手作配暖阳绘本特写与软弹手感反馈，收桌由噗噜善意小乌龙触发、零说教、约 10 秒轻松完成。",
+        "小派跳落广场坐标 (8.3, 0, 1.85) 完全位于 4 根木柱与桌子碰撞体外，落地后使用真定制贴图且 allowMirror=false。",
+        "两段噗噜离线语音（w2_s5_pulu_spill / w2_s5_pulu_cheers）清晰自然，无卡顿与穿模。"
+      ]
+    },
+    {
+      "unitId": "U3",
+      "sandboxKey": "s6",
+      "title": "U3 · PARK-01 音乐喷泉三砖齐亮 + 4.8m 彩虹水泡柱自动戴冠（S6）",
+      "pblStage": "劳动成果反哺世界",
+      "sceneFocus": "东南口袋公园音乐喷泉（PARK-01）",
+      "fountainAnchor": {
+        "zoneId": "PARK-01",
+        "center": {
+          "x": 9.0,
+          "y": 0.0,
+          "z": 7.0
+        },
+        "basinRadiusM": 1.6,
+        "rainbowColumn": {
+          "entryHaloRadiusM": 2.4,
+          "waterHeightM": 4.8,
+          "crownPos": {
+            "x": 9.0,
+            "y": 4.85,
+            "z": 7.0
+          },
+          "autoLiftPeakY": 4.2,
+          "liftDurationSec": 1.6,
+          "floatDownDurationSec": 1.5,
+          "softLandingPos": {
+            "x": 9.0,
+            "y": 0.0,
+            "z": 11.4
+          }
+        }
+      },
+      "camera": {
+        "stageA_tiles": {
+          "pos": {
+            "x": 14.2,
+            "y": 5.2,
+            "z": 13.8
+          },
+          "lookAt": {
+            "x": 9.0,
+            "y": 1.1,
+            "z": 7.0
+          },
+          "fovDeg": 44
+        },
+        "stageB_rainbowReveal": {
+          "pos": {
+            "x": 15.2,
+            "y": 4.8,
+            "z": 15.6
+          },
+          "lookAt": {
+            "x": 9.0,
+            "y": 2.9,
+            "z": 7.0
+          },
+          "fovDeg": 46
+        }
+      },
+      "tiles": [
+        {
+          "id": "tile_do",
+          "note": "Do",
+          "assignedActor": "player",
+          "glowColorHex": "#FF9E57",
+          "pos": {
+            "x": 6.2,
+            "y": 0.0,
+            "z": 5.8
+          },
+          "radiusM": 1.15
+        },
+        {
+          "id": "tile_re",
+          "note": "Re",
+          "assignedActor": "starbao",
+          "glowColorHex": "#56C2F0",
+          "pos": {
+            "x": 9.0,
+            "y": 0.0,
+            "z": 10.2
+          },
+          "radiusM": 1.15
+        },
+        {
+          "id": "tile_mi",
+          "note": "Mi",
+          "assignedActor": "xiaopi",
+          "glowColorHex": "#8AD66A",
+          "pos": {
+            "x": 11.8,
+            "y": 0.0,
+            "z": 5.8
+          },
+          "radiusM": 1.15
+        }
+      ],
+      "actors": [
+        {
+          "id": "player",
+          "assetId": "CHAR-01A",
+          "name": "主角",
+          "spriteDir": "assets/sprites/char-01a-hero-girl",
+          "pos": {
+            "x": 5.4,
+            "y": 0.0,
+            "z": 4.9
+          },
+          "heightM": 1.18,
+          "allowMirror": true
+        },
+        {
+          "id": "starbao",
+          "assetId": "CHAR-STARBAO",
+          "name": "星宝",
+          "spriteDir": "assets/sprites/char-starbao",
+          "pos": {
+            "x": 7.8,
+            "y": 0.75,
+            "z": 8.8
+          },
+          "targetTilePos": {
+            "x": 9.0,
+            "y": 0.12,
+            "z": 10.2
+          },
+          "heightM": 0.52,
+          "allowMirror": true
+        },
+        {
+          "id": "xiaopi",
+          "assetId": "CHAR-XIAOPI",
+          "name": "定制小派",
+          "spriteDir": "assets/sprites/char-xiaopi",
+          "pressPoseSprite": "assets/sprites/char-xiaopi/press.png",
+          "pos": {
+            "x": 6.8,
+            "y": 0.0,
+            "z": 4.4
+          },
+          "trotPathToMiTile": [
+            {
+              "x": 6.8,
+              "y": 0.0,
+              "z": 4.4
+            },
+            {
+              "x": 9.0,
+              "y": 0.0,
+              "z": 4.55
+            },
+            {
+              "x": 11.2,
+              "y": 0.0,
+              "z": 5.2
+            },
+            {
+              "x": 11.8,
+              "y": 0.0,
+              "z": 5.8
+            }
+          ],
+          "trotDurationSec": 1.1,
+          "heightM": 0.52,
+          "allowMirror": false
+        }
+      ],
+      "props": [
+        {
+          "id": "prop_note_crown_floating",
+          "label": "悬浮音符小王冠",
+          "partId": "acc_chest_02_note_crown",
+          "pos": {
+            "x": 9.0,
+            "y": 4.85,
+            "z": 7.0
+          }
+        }
+      ],
+      "audioKeys": [
+        "fountainCallPi",
+        "w2_s6_starbao_rainbow"
+      ],
+      "interactionSteps": [
+        {
+          "step": 1,
+          "id": "step_do_and_re",
+          "label": "主角踩亮 Do 砖，星宝自动飞落按亮 Re 砖",
+          "trigger": "playerEntersTileDo",
+          "audioKey": "fountainCallPi",
+          "expectedFeedback": "Do 砖亮暖橙奏 Do 音，星宝落 Re 砖亮晴蓝奏 Re 音，屏幕亮出唯一主按钮「小派帮踩！」。"
+        },
+        {
+          "step": 2,
+          "id": "xiaopi_trots_to_mi",
+          "label": "按「小派帮踩！」（或空格），小派沿北弧绕池小跑跃上 Mi 砖",
+          "trigger": "tapCallXiaoPi",
+          "audioKey": "w2_s6_starbao_rainbow",
+          "expectedFeedback": "小派沿 4 点曲线 1.1 s 绕过石喷泉外缘（最小池心距 2.45 m > 1.6 m 零穿模）切 press.png 踩亮 Mi 砖，爆发大三和弦并升起 4.8 m 彩虹水泡柱，镜头温柔切至 stageB 仰拍。"
+        },
+        {
+          "step": 3,
+          "id": "bubble_auto_lift_crown",
+          "label": "走进 2.4 m 宽光环彩虹水泡柱，自动托举登顶戴上音符小王冠",
+          "trigger": "playerEntersRainbowHalo",
+          "audioKey": null,
+          "expectedFeedback": "水泡温柔托举 1.6 s 至 4.2 m 顶自动收集音符小王冠，小派头顶与头像立刻刷新戴冠造型，再 1.5 s 轻飘稳落 (9.0, 0, 11.4)，零踩空挫败。"
+        }
+      ],
+      "ninetyPointChecklist": [
+        "Do / Re / Mi 三砖坐标与 village-wave1-layout.json 100% 一致，小派小跑路径清晰绕池不穿喷泉石盆。",
+        "4.8 m 彩虹水泡柱带柔光与飘散水雾，仰拍镜头（stageB）完整框住喷泉全高与顶部音符王冠。",
+        "2.4 m 宽光环自动托举 + 慢飘落地实现一年级孩子 0 踩空挫败，戴冠后小派 3D 贴图实时刷新音符王冠。",
+        "Do/Re/Mi 和弦 SFX 与离线语音 w2_s6_starbao_rainbow 同步清脆触发。"
+      ]
+    },
+    {
+      "unitId": "U4",
+      "sandboxKey": "s7",
+      "title": "U4 · B-04 海南骑楼外探 0.9 m 露天木台 30 秒温暖小卖部（S7）",
+      "pblStage": "商业模拟 · 价值交换启蒙",
+      "sceneFocus": "B-04 海南骑楼一楼橙白遮阳棚外探露天木台",
+      "buildingAnchor": {
+        "buildingId": "B-04",
+        "buildingCenter": {
+          "x": 19.6,
+          "y": 0.0,
+          "z": 7.8
+        },
+        "buildingRotYRad": -1.15,
+        "extensionOutwardM": 0.9,
+        "stallCounterCenter": {
+          "x": 14.55,
+          "y": 0.0,
+          "z": 10.05
+        }
+      },
+      "camera": {
+        "pos": {
+          "x": 9.4,
+          "y": 4.4,
+          "z": 15.2
+        },
+        "lookAt": {
+          "x": 14.7,
+          "y": 1.35,
+          "z": 9.9
+        },
+        "fovDeg": 42
+      },
+      "actors": [
+        {
+          "id": "player",
+          "assetId": "CHAR-01A",
+          "name": "小掌柜主角",
+          "spriteDir": "assets/sprites/char-01a-hero-girl",
+          "pos": {
+            "x": 15.15,
+            "y": 0.0,
+            "z": 9.8
+          },
+          "heightM": 1.18,
+          "allowMirror": true
+        },
+        {
+          "id": "xiaopi_on_counter",
+          "assetId": "CHAR-XIAOPI",
+          "name": "戴音符王冠的定制小派",
+          "spriteDir": "assets/sprites/char-xiaopi",
+          "pos": {
+            "x": 14.55,
+            "y": 0.88,
+            "z": 10.05
+          },
+          "heightM": 0.52,
+          "allowMirror": false
+        },
+        {
+          "id": "npc_02_xiaochuan",
+          "assetId": "NPC-02",
+          "name": "中学生小川",
+          "spriteDir": "assets/sprites/npc-02-xiaochuan",
+          "pos": {
+            "x": 11.8,
+            "y": 0.0,
+            "z": 13.4
+          },
+          "walkInPath": [
+            {
+              "x": 11.8,
+              "y": 0.0,
+              "z": 13.4
+            },
+            {
+              "x": 12.6,
+              "y": 0.0,
+              "z": 11.8
+            },
+            {
+              "x": 13.35,
+              "y": 0.0,
+              "z": 10.75
+            }
+          ],
+          "walkDurationSec": 1.6,
+          "stickerReward": {
+            "id": "sticker_qilou_sunshine",
+            "name": "骑楼暖阳贴纸"
+          },
+          "audioKey": "w2_s7_xiaochuan_buy",
+          "heightM": 1.52,
+          "allowMirror": true
+        },
+        {
+          "id": "npc_01_lin_mama",
+          "assetId": "NPC-01",
+          "name": "林妈妈（推现代婴儿车）",
+          "spriteDir": "assets/sprites/npc-01-lin-mama",
+          "pos": {
+            "x": 10.6,
+            "y": 0.0,
+            "z": 12.2
+          },
+          "walkInPath": [
+            {
+              "x": 10.6,
+              "y": 0.0,
+              "z": 12.2
+            },
+            {
+              "x": 11.9,
+              "y": 0.0,
+              "z": 11.2
+            },
+            {
+              "x": 13.05,
+              "y": 0.0,
+              "z": 9.85
+            }
+          ],
+          "walkDurationSec": 1.9,
+          "stickerReward": {
+            "id": "sticker_coconut_xiaopi",
+            "name": "椰风小派贴纸"
+          },
+          "audioKey": "w2_s7_linmama_buy",
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "id": "char_03_pulu",
+          "assetId": "CHAR-03",
+          "name": "在旁边比赞欢呼的噗噜",
+          "spriteDir": "assets/sprites/char-03-pulu",
+          "pos": {
+            "x": 13.8,
+            "y": 0.0,
+            "z": 13.1
+          },
+          "heightM": 1.18,
+          "allowMirror": true
+        }
+      ],
+      "props": [
+        {
+          "id": "stall_wooden_counter",
+          "label": "骑楼外探 0.9 m 露天阳光木台",
+          "pos": {
+            "x": 14.55,
+            "y": 0.0,
+            "z": 10.05
+          },
+          "rotYRad": -1.15,
+          "sizeM": {
+            "w": 1.8,
+            "h": 0.85,
+            "d": 0.75
+          }
+        },
+        {
+          "id": "price_tag_board",
+          "label": "木纹练习币价签板",
+          "pos": {
+            "x": 14.25,
+            "y": 0.72,
+            "z": 10.18
+          },
+          "priceOptionsCoins": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "id": "shop_bell",
+          "label": "开张小铜铃",
+          "pos": {
+            "x": 14.88,
+            "y": 0.88,
+            "z": 9.9
+          }
+        }
+      ],
+      "audioKeys": [
+        "w2_s7_xiaochuan_buy",
+        "w2_s7_linmama_buy"
+      ],
+      "interactionSteps": [
+        {
+          "step": 1,
+          "id": "pick_price_tag",
+          "label": "把戴王冠的小派摆上木台，任选 2 / 3 / 5 枚练习币木纹价签",
+          "trigger": "tapPriceTag",
+          "audioKey": null,
+          "expectedFeedback": "木纹价签轻弹挂在台前，无论选 2、3、5 都给暖心正面反馈，绝不苛责定价高低。"
+        },
+        {
+          "step": 2,
+          "id": "ring_bell_xiaochuan_visits",
+          "label": "点「摇铃开张！」，小川沿石板路走近夸赞并换走第 1 张创意贴纸",
+          "trigger": "tapRingBell",
+          "audioKey": "w2_s7_xiaochuan_buy",
+          "expectedFeedback": "响起清脆小摇铃声，小川步行 1.6 s 至 (13.35, 0, 10.75)，头顶冒暖粉爱心，播离线语音并交付「骑楼暖阳贴纸」。"
+        },
+        {
+          "step": 3,
+          "id": "linmama_visits_and_finish",
+          "label": "林妈妈推婴儿车走近点赞，换走第 2 张贴纸，噗噜欢呼收摊",
+          "trigger": "afterXiaochuanDone",
+          "audioKey": "w2_s7_linmama_buy",
+          "expectedFeedback": "林妈妈平稳推车 1.9 s 至 (13.05, 0, 9.85)（allowMirror=false），播离线语音并交付「椰风小派贴纸」，噗噜挥手欢呼，整场约 30 秒温暖收尾。"
+        }
+      ],
+      "ninetyPointChecklist": [
+        "露天木台 (14.55, 0, 10.05) 稳稳外探骑楼橙白遮阳棚 0.9 m，斜俯视角 100% 清晰无屋檐遮挡且不碰楼上屋顶。",
+        "小川与林妈妈沿石板路真实步行走近，绝不生硬瞬移；林妈妈保持 allowMirror=false 保护推车朝向。",
+        "选 2 / 3 / 5 枚练习币均为轻松温暖体验，零破产、零挫败，2 张创意贴纸清晰入袋。",
+        "小川与林妈妈离线语音（w2_s7_xiaochuan_buy / w2_s7_linmama_buy）声线延续 Wave 1.5 一致性。"
+      ]
+    },
+    {
+      "unitId": "U5",
+      "sandboxKey": "s8s9",
+      "title": "U5 · B-06 党群前院金色暖阳 12 人双排合影 + 成就墙署名卡（S8–S9）",
+      "pblStage": "展示交流 × 衔接现实教室真粘土课",
+      "sceneFocus": "B-06 党群前院草坪 × 16-bit 成就墙署名纪念卡",
+      "courtyardAnchor": {
+        "buildingId": "B-06",
+        "buildingCenter": {
+          "x": -20.0,
+          "y": 0.0,
+          "z": -0.5
+        },
+        "focalAnchor": {
+          "x": -14.5,
+          "y": 0.0,
+          "z": 3.0
+        },
+        "goldenHourLighting": {
+          "sunColorHex": "#FFD494",
+          "sunIntensity": 2.4,
+          "hemiSkyHex": "#7EB4EB",
+          "hemiGroundHex": "#D9A977",
+          "fogColorHex": "#F9E2BC"
+        }
+      },
+      "camera": {
+        "pos": {
+          "x": -6.6,
+          "y": 3.3,
+          "z": 5.6
+        },
+        "lookAt": {
+          "x": -14.5,
+          "y": 1.45,
+          "z": 2.2
+        },
+        "fovDeg": 44
+      },
+      "groupPhotoCast12": [
+        {
+          "slotIndex": 1,
+          "row": "back",
+          "id": "char_pilot",
+          "assetId": "CHAR-PILOT",
+          "name": "驾驶员叔叔",
+          "spriteDir": "assets/sprites/char-pilot",
+          "pos": {
+            "x": -13.0,
+            "y": 0.0,
+            "z": -1.5
+          },
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 2,
+          "row": "back",
+          "id": "npc_04_anar",
+          "assetId": "NPC-04",
+          "name": "阿娜尔姐姐",
+          "spriteDir": "assets/sprites/npc-04-anar-xinjiang",
+          "pos": {
+            "x": -12.8,
+            "y": 0.0,
+            "z": -0.4
+          },
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 3,
+          "row": "back",
+          "id": "char_05_yunxian",
+          "assetId": "CHAR-05",
+          "name": "云弦姐姐",
+          "spriteDir": "assets/sprites/char-05-yunxian-chibi",
+          "pos": {
+            "x": -12.6,
+            "y": 0.0,
+            "z": 0.7
+          },
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 4,
+          "row": "back",
+          "id": "dr_hao",
+          "assetId": "CHAR-02",
+          "name": "郝博士（严格无眼镜 C-02）",
+          "spriteDir": "assets/sprites/char-02-dr-hao",
+          "appearanceLock": "NO_GLASSES_C02",
+          "pos": {
+            "x": -12.5,
+            "y": 0.0,
+            "z": 1.85
+          },
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 5,
+          "row": "back",
+          "id": "npc_03_granny",
+          "assetId": "NPC-03",
+          "name": "竹匾阿婆",
+          "spriteDir": "assets/sprites/npc-03-bamboo-granny",
+          "pos": {
+            "x": -12.4,
+            "y": 0.0,
+            "z": 2.95
+          },
+          "heightM": 1.72,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 6,
+          "row": "back",
+          "id": "char_04_qingman",
+          "assetId": "CHAR-04",
+          "name": "青蔓哥哥（严格男装汉服 C-04）",
+          "spriteDir": "assets/sprites/char-04-hanfu-chibi",
+          "appearanceLock": "MALE_HANFU_C04_RIGHT_LAPEL",
+          "pos": {
+            "x": -12.1,
+            "y": 0.0,
+            "z": 4.0
+          },
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 7,
+          "row": "back",
+          "id": "npc_02_xiaochuan",
+          "assetId": "NPC-02",
+          "name": "中学生小川",
+          "spriteDir": "assets/sprites/npc-02-xiaochuan",
+          "pos": {
+            "x": -11.7,
+            "y": 0.0,
+            "z": 4.95
+          },
+          "heightM": 1.52,
+          "allowMirror": true
+        },
+        {
+          "slotIndex": 8,
+          "row": "back",
+          "id": "npc_01_lin_mama",
+          "assetId": "NPC-01",
+          "name": "林妈妈（推车在外侧零挡脸）",
+          "spriteDir": "assets/sprites/npc-01-lin-mama",
+          "pos": {
+            "x": -11.1,
+            "y": 0.0,
+            "z": 5.85
+          },
+          "heightM": 1.82,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 9,
+          "row": "front",
+          "id": "char_03_pulu",
+          "assetId": "CHAR-03",
+          "name": "噗噜",
+          "spriteDir": "assets/sprites/char-03-pulu",
+          "pos": {
+            "x": -10.8,
+            "y": 0.0,
+            "z": 0.35
+          },
+          "heightM": 1.18,
+          "allowMirror": true
+        },
+        {
+          "slotIndex": 10,
+          "row": "front",
+          "id": "player",
+          "assetId": "CHAR-01A",
+          "name": "主角（支持男女切换）",
+          "spriteDir": "assets/sprites/char-01a-hero-girl",
+          "pos": {
+            "x": -10.65,
+            "y": 0.0,
+            "z": 1.45
+          },
+          "heightM": 1.18,
+          "allowMirror": true
+        },
+        {
+          "slotIndex": 11,
+          "row": "front",
+          "id": "xiaopi",
+          "assetId": "CHAR-XIAOPI",
+          "name": "戴音符王冠的定制小派",
+          "spriteDir": "assets/sprites/char-xiaopi",
+          "pos": {
+            "x": -10.45,
+            "y": 0.0,
+            "z": 2.45
+          },
+          "heightM": 0.52,
+          "allowMirror": false
+        },
+        {
+          "slotIndex": 12,
+          "row": "front",
+          "id": "starbao",
+          "assetId": "CHAR-STARBAO",
+          "name": "星宝",
+          "spriteDir": "assets/sprites/char-starbao",
+          "pos": {
+            "x": -10.55,
+            "y": 0.35,
+            "z": 3.45
+          },
+          "heightM": 0.52,
+          "allowMirror": true
+        }
+      ],
+      "achievements16Bit": [
+        {
+          "id": "ach_01_village_explorer",
+          "order": 1,
+          "title": "萌村小探险家",
+          "subtitle": "逛遍七栋建筑与木桥",
+          "iconAsset": "assets/wave2/achievements/ach_01_explorer.png",
+          "revealDelayMs": 0
+        },
+        {
+          "id": "ach_02_wish_listener",
+          "order": 2,
+          "title": "暖心倾听官",
+          "subtitle": "集齐六张邻居心愿卡",
+          "iconAsset": "assets/wave2/achievements/ach_02_wish_cards.png",
+          "revealDelayMs": 160
+        },
+        {
+          "id": "ach_03_clay_maker",
+          "order": 3,
+          "title": "巧手粘土匠",
+          "subtitle": "亲手捏出专属小派",
+          "iconAsset": "assets/wave2/achievements/ach_03_clay_maker.png",
+          "revealDelayMs": 320
+        },
+        {
+          "id": "ach_04_tidy_helper",
+          "order": 4,
+          "title": "桌面整洁星",
+          "subtitle": "十秒把桌面收亮堂",
+          "iconAsset": "assets/wave2/achievements/ach_04_tidy_desk.png",
+          "revealDelayMs": 480
+        },
+        {
+          "id": "ach_05_rainbow_team",
+          "order": 5,
+          "title": "喷泉合奏家",
+          "subtitle": "齐心点亮彩虹喷泉",
+          "iconAsset": "assets/wave2/achievements/ach_05_rainbow_fountain.png",
+          "revealDelayMs": 640
+        },
+        {
+          "id": "ach_06_stall_host",
+          "order": 6,
+          "title": "骑楼小掌柜",
+          "subtitle": "收获邻居点赞贴纸",
+          "iconAsset": "assets/wave2/achievements/ach_06_qilou_stall.png",
+          "revealDelayMs": 800
+        }
+      ],
+      "keepsakeCardTemplate": {
+        "style": "16bit_warm_paper_double_brown_frame",
+        "paperBgHex": "#FFF7E8",
+        "borderHex": "#6B4A35",
+        "titleTemplate": "《{ownerName}的小派》",
+        "defaultOwnerName": "小萌友",
+        "defaultXiaoPiName": "小派",
+        "frames": [
+          {
+            "id": "keepsake_frame_01",
+            "name": "骑楼暖金相框",
+            "assetPath": "assets/wave2/frames/frame_01_qilou_gold.png"
+          },
+          {
+            "id": "keepsake_frame_02",
+            "name": "冰雪星尘相框",
+            "assetPath": "assets/wave2/frames/frame_02_snow_star.png"
+          }
+        ],
+        "playedBadgeOnly": true,
+        "zeroGradingOrRanking": true,
+        "zeroPiiUpload": true,
+        "offlineExportPngFilename": "mengmeng-xiaopi-keepsake.png",
+        "closingButtons": [
+          {
+            "id": "btn_save_png",
+            "label": "保存纪念图去上粘土课",
+            "isPrimary": true
+          },
+          {
+            "id": "btn_free_roam",
+            "label": "留在村里继续逛",
+            "isPrimary": false
+          }
+        ]
+      },
+      "audioKeys": [
+        "w2_s8_drhao_photo",
+        "w2_s9_drhao_closing",
+        "classBridge"
+      ],
+      "interactionSteps": [
+        {
+          "step": 1,
+          "id": "golden_hour_group_photo",
+          "label": "进入党群前院金色暖阳全景，12 位全村伙伴双排齐聚欢呼",
+          "trigger": "unitLoad",
+          "audioKey": "w2_s8_drhao_photo",
+          "expectedFeedback": "光照平滑切换金色暖阳，漫天飘起暖金音符与桃花瓣，12 位角色错位站齐谁都不挡脸，郝博士播合影语音。"
+        },
+        {
+          "step": 2,
+          "id": "shutter_and_achievement_wall",
+          "label": "按「咔嚓拍合影！」（或空格）弹出 16-bit 成就墙署名纪念卡",
+          "trigger": "tapShutter",
+          "audioKey": "w2_s9_drhao_closing",
+          "expectedFeedback": "相机柔光快门一闪，弹出暖米纸双线像素成就墙，6 枚成就隔 160 ms 递增清脆音阶依次点亮，播郝博士温暖结语。"
+        },
+        {
+          "step": 3,
+          "id": "export_local_png_or_roam",
+          "label": "一键离线保存本地 PNG 纪念图或返回村子继续逛",
+          "trigger": "tapSaveOrRoam",
+          "audioKey": "classBridge",
+          "expectedFeedback": "本地 Canvas 生成高清署名纪念 PNG 零上传隐私，随后播教室真粘土课衔接语音 classBridge，零分数与零排名。"
+        }
+      ],
+      "ninetyPointChecklist": [
+        "12 位全村角色双排错位站位全部位于 B-06 台基外侧（x >= -13.0）且避开南侧木坡道（z <= 5.85），任意两人间距 >= 1.0 m 无穿模挡脸。",
+        "严格锁定无眼镜 C-02 郝博士（居中后排 C 位）与男装汉服 C-04 青蔓哥哥（allowMirror=false），林妈妈推车在外侧。",
+        "金色暖阳光照平滑自然且 0 额外渲染通道开销；6 枚 16-bit 像素成就依次 160 ms 点亮，零分数、零红绿灯评级、零 PII 上传。",
+        "离线纪念卡 PNG 导出可用，w2_s8_drhao_photo / w2_s9_drhao_closing / classBridge 三条离线语音衔接顺畅。"
+      ]
+    }
+  ]
+}

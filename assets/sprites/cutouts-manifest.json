@@ -65,6 +65,120 @@
           "bytes": 153917,
           "sha256": "d1388060bba26d9c4b967dd298d193439bac2146cf20af61c7b842ddff4fba3c"
         }
+      },
+      "animations": {
+        "walk_front": {
+          "file": "anim_hero_girl_front_walk.png",
+          "url": "/assets/sprites/anim_hero_girl_front_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_girl_front_walk.png",
+          "frames": 6,
+          "frameW": 354,
+          "frameH": 617,
+          "width": 2124,
+          "height": 617,
+          "aspectRatio": 0.5737,
+          "bytes": 524838,
+          "sha256": "372a1c0122c7b94df832c059c1c696f72cee2e799b695d19b08041dd5a59a6de",
+          "fps": 10,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "walk_side": {
+          "file": "anim_hero_girl_side_walk.png",
+          "url": "/assets/sprites/anim_hero_girl_side_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_girl_side_walk.png",
+          "frames": 6,
+          "frameW": 410,
+          "frameH": 617,
+          "width": 2460,
+          "height": 617,
+          "aspectRatio": 0.6645,
+          "bytes": 373758,
+          "sha256": "854c6e348af1eebc59e42f50b0397ed51e37b3a19400f4cdb144b17c011ceef9",
+          "fps": 10,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "walk_back": {
+          "file": "anim_hero_girl_back_walk.png",
+          "url": "/assets/sprites/anim_hero_girl_back_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_girl_back_walk.png",
+          "frames": 6,
+          "frameW": 353,
+          "frameH": 617,
+          "width": 2118,
+          "height": 617,
+          "aspectRatio": 0.5721,
+          "bytes": 439787,
+          "sha256": "727d6ede7f2aade2e729c7aae0ef4d6a3c3c6e265c6fad2393d8621bc4f848ea",
+          "fps": 10,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "jump_front": {
+          "file": "anim_hero_girl_jump_front.png",
+          "url": "/assets/sprites/anim_hero_girl_jump_front.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_girl_jump_front.png",
+          "frames": 4,
+          "frameW": 386,
+          "frameH": 617,
+          "width": 1544,
+          "height": 617,
+          "aspectRatio": 0.6256,
+          "bytes": 349469,
+          "sha256": "80908fc3ad2c691184189c07f1a067886e35edbeccf04b1e782bf93d53067d24",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
+        },
+        "jump_land": {
+          "file": "anim_hero_girl_jump_land.png",
+          "url": "/assets/sprites/anim_hero_girl_jump_land.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_girl_jump_land.png",
+          "frames": 4,
+          "frameW": 386,
+          "frameH": 617,
+          "width": 1544,
+          "height": 617,
+          "aspectRatio": 0.6256,
+          "bytes": 349469,
+          "sha256": "80908fc3ad2c691184189c07f1a067886e35edbeccf04b1e782bf93d53067d24",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
+        },
+        "jump_back": {
+          "file": "anim_hero_girl_jump_back.png",
+          "url": "/assets/sprites/anim_hero_girl_jump_back.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_girl_jump_back.png",
+          "frames": 4,
+          "frameW": 385,
+          "frameH": 617,
+          "width": 1540,
+          "height": 617,
+          "aspectRatio": 0.624,
+          "bytes": 358248,
+          "sha256": "cb73f64ce0d230fcd4ad8c941956708709bda73c6be01d11182c982d408e691e",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
+        },
+        "jump_side": {
+          "file": "anim_hero_girl_jump_side.png",
+          "url": "/assets/sprites/anim_hero_girl_jump_side.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_girl_jump_side.png",
+          "frames": 4,
+          "frameW": 410,
+          "frameH": 617,
+          "width": 1640,
+          "height": 617,
+          "aspectRatio": 0.6645,
+          "bytes": 368399,
+          "sha256": "8e9d4d05f2bd63605187e4b41cf68e17aa03b90927fd0f9452ba9ce2d8d17dff",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
+        }
       }
     },
     "char-01b-hero-boy": {
@@ -99,6 +213,120 @@
           "aspectRatio": 0.4485,
           "bytes": 161747,
           "sha256": "d3547fd89798303e5ad64104444221fe32459e2417b0e7fc8b4f0e0ed6c238aa"
+        }
+      },
+      "animations": {
+        "walk_front": {
+          "file": "anim_hero_boy_front_walk.png",
+          "url": "/assets/sprites/anim_hero_boy_front_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_boy_front_walk.png",
+          "frames": 6,
+          "frameW": 355,
+          "frameH": 631,
+          "width": 2130,
+          "height": 631,
+          "aspectRatio": 0.5626,
+          "bytes": 522768,
+          "sha256": "1206caba0936b8c902c02a9386f37c2b06c2c0ca84131cead6e7dd9c128b75d2",
+          "fps": 10,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "walk_side": {
+          "file": "anim_hero_boy_side_walk.png",
+          "url": "/assets/sprites/anim_hero_boy_side_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_boy_side_walk.png",
+          "frames": 6,
+          "frameW": 410,
+          "frameH": 631,
+          "width": 2460,
+          "height": 631,
+          "aspectRatio": 0.6498,
+          "bytes": 415501,
+          "sha256": "2f5d04d0a9192f5baf5f5dc929db1f59bcf4844bbc0967826589df7335759bc1",
+          "fps": 10,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "walk_back": {
+          "file": "anim_hero_boy_back_walk.png",
+          "url": "/assets/sprites/anim_hero_boy_back_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_boy_back_walk.png",
+          "frames": 6,
+          "frameW": 355,
+          "frameH": 631,
+          "width": 2130,
+          "height": 631,
+          "aspectRatio": 0.5626,
+          "bytes": 463242,
+          "sha256": "c9f4ceb78995978801836e432642eaf7eb5f9e24af04b107af1122e2df07d6ef",
+          "fps": 10,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "jump_front": {
+          "file": "anim_hero_boy_jump_front.png",
+          "url": "/assets/sprites/anim_hero_boy_jump_front.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_boy_jump_front.png",
+          "frames": 4,
+          "frameW": 387,
+          "frameH": 631,
+          "width": 1548,
+          "height": 631,
+          "aspectRatio": 0.6133,
+          "bytes": 469013,
+          "sha256": "14d7eb6909b05ec4c9a4e198d2a0dd76d79488867c6d282e9dcde7ad64c26b94",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
+        },
+        "jump_land": {
+          "file": "anim_hero_boy_jump_land.png",
+          "url": "/assets/sprites/anim_hero_boy_jump_land.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_boy_jump_land.png",
+          "frames": 4,
+          "frameW": 387,
+          "frameH": 631,
+          "width": 1548,
+          "height": 631,
+          "aspectRatio": 0.6133,
+          "bytes": 469013,
+          "sha256": "14d7eb6909b05ec4c9a4e198d2a0dd76d79488867c6d282e9dcde7ad64c26b94",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
+        },
+        "jump_back": {
+          "file": "anim_hero_boy_jump_back.png",
+          "url": "/assets/sprites/anim_hero_boy_jump_back.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_boy_jump_back.png",
+          "frames": 4,
+          "frameW": 387,
+          "frameH": 631,
+          "width": 1548,
+          "height": 631,
+          "aspectRatio": 0.6133,
+          "bytes": 445339,
+          "sha256": "2d32bf51721ca0f1184e46fe6613254ae1e6c4e6993e8e6cf68ac6aa99c1354d",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
+        },
+        "jump_side": {
+          "file": "anim_hero_boy_jump_side.png",
+          "url": "/assets/sprites/anim_hero_boy_jump_side.png",
+          "path": "apps/web/public/assets/sprites/anim_hero_boy_jump_side.png",
+          "frames": 4,
+          "frameW": 410,
+          "frameH": 631,
+          "width": 1640,
+          "height": 631,
+          "aspectRatio": 0.6498,
+          "bytes": 408569,
+          "sha256": "9be3d05f5fc8d5fcaa2879df18c3afcb24256347f9bf09b4a1221cf692e1fd0e",
+          "fps": 9,
+          "loop": false,
+          "decisionRef": "D-46"
         }
       }
     },
@@ -135,6 +363,40 @@
           "bytes": 128545,
           "sha256": "bce08a468d1b8a339cda1d19b2a843199f3c9cfe920d1689de3e7c0b87c2a3c4"
         }
+      },
+      "animations": {
+        "idle_wave": {
+          "file": "anim_dr_hao_idle.png",
+          "url": "/assets/sprites/anim_dr_hao_idle.png",
+          "path": "apps/web/public/assets/sprites/anim_dr_hao_idle.png",
+          "frames": 4,
+          "frameW": 437,
+          "frameH": 605,
+          "width": 1748,
+          "height": 605,
+          "aspectRatio": 0.7223,
+          "bytes": 231654,
+          "sha256": "bb7016c8cae313138b64c74856b430ab3d4289def7605daab53c55e2301add0d",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "talk": {
+          "file": "anim_dr_hao_talk.png",
+          "url": "/assets/sprites/anim_dr_hao_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_dr_hao_talk.png",
+          "frames": 4,
+          "frameW": 437,
+          "frameH": 605,
+          "width": 1748,
+          "height": 605,
+          "aspectRatio": 0.7223,
+          "bytes": 233158,
+          "sha256": "1c45639232ca0075801f5dc60dc31a3701d172af2bf298ed832bef69434a21e5",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        }
       }
     },
     "char-03-pulu": {
@@ -169,6 +431,40 @@
           "aspectRatio": 0.4681,
           "bytes": 158956,
           "sha256": "a5034b1710bc1fafe24e8e137733141c767633dec74e37ce2b6ec29ad9d30d3a"
+        }
+      },
+      "animations": {
+        "idle_wave": {
+          "file": "anim_pulu_idle.png",
+          "url": "/assets/sprites/anim_pulu_idle.png",
+          "path": "apps/web/public/assets/sprites/anim_pulu_idle.png",
+          "frames": 4,
+          "frameW": 465,
+          "frameH": 643,
+          "width": 1860,
+          "height": 643,
+          "aspectRatio": 0.7232,
+          "bytes": 273053,
+          "sha256": "2931286ee8a73d664656055abb2d37ffbf3e30d81db6bc34bde08037795fe5d1",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "talk": {
+          "file": "anim_pulu_talk.png",
+          "url": "/assets/sprites/anim_pulu_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_pulu_talk.png",
+          "frames": 4,
+          "frameW": 465,
+          "frameH": 643,
+          "width": 1860,
+          "height": 643,
+          "aspectRatio": 0.7232,
+          "bytes": 272668,
+          "sha256": "621bf302d16fdd5e4bb14ec17b18fb8d3f17d5ef1c8e8f90979c30bc4ab37a47",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
         }
       }
     },
@@ -213,6 +509,40 @@
           "aspectRatio": 0.9324,
           "bytes": 71060,
           "sha256": "c31b64e6cb01c25d059df92034ccc5f2a929e2f6aa919c79415c109bf9c9b888"
+        }
+      },
+      "animations": {
+        "fly": {
+          "file": "anim_starbao_hover.png",
+          "url": "/assets/sprites/anim_starbao_hover.png",
+          "path": "apps/web/public/assets/sprites/anim_starbao_hover.png",
+          "frames": 4,
+          "frameW": 251,
+          "frameH": 270,
+          "width": 1004,
+          "height": 270,
+          "aspectRatio": 0.9296,
+          "bytes": 78155,
+          "sha256": "810184e219ea2f4dc9cfd0a8c2b2de97a2041db74161940dc81d701cf779c7c5",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-44"
+        },
+        "happy_anim": {
+          "file": "anim_starbao_happy.png",
+          "url": "/assets/sprites/anim_starbao_happy.png",
+          "path": "apps/web/public/assets/sprites/anim_starbao_happy.png",
+          "frames": 4,
+          "frameW": 262,
+          "frameH": 281,
+          "width": 1048,
+          "height": 281,
+          "aspectRatio": 0.9324,
+          "bytes": 81870,
+          "sha256": "07df90f925798d5ffd9ef068434ef108da560a37bc4ea259760a667c2351ea50",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-44"
         }
       }
     },
@@ -302,6 +632,40 @@
           "bytes": 130047,
           "sha256": "6faf695ac3296895e3a8395a14a2f034a4a9b328d9f30aa44e287cb7bb625f00"
         }
+      },
+      "animations": {
+        "walk": {
+          "file": "anim_lin_mama_stroll.png",
+          "url": "/assets/sprites/anim_lin_mama_stroll.png",
+          "path": "apps/web/public/assets/sprites/anim_lin_mama_stroll.png",
+          "frames": 4,
+          "frameW": 392,
+          "frameH": 563,
+          "width": 1568,
+          "height": 563,
+          "aspectRatio": 0.6963,
+          "bytes": 227258,
+          "sha256": "027178b7d00174bf0e568adf0a764246920d422fd1f66782c5b0d5b6f063f1b8",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-43"
+        },
+        "talk": {
+          "file": "anim_lin_mama_talk.png",
+          "url": "/assets/sprites/anim_lin_mama_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_lin_mama_talk.png",
+          "frames": 4,
+          "frameW": 240,
+          "frameH": 563,
+          "width": 960,
+          "height": 563,
+          "aspectRatio": 0.4263,
+          "bytes": 185498,
+          "sha256": "8843eab7c0fa83c73652dac65295286ae54cdfc1ff6196e9be58263b80ac0edd",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        }
       }
     },
     "npc-02-xiaochuan": {
@@ -336,6 +700,40 @@
           "aspectRatio": 0.4017,
           "bytes": 142786,
           "sha256": "283fcf0ffe6ff8219909498d6ffa1cdec855bec99a1138bea92183d427f6070a"
+        }
+      },
+      "animations": {
+        "walk": {
+          "file": "anim_xiaochuan_walk.png",
+          "url": "/assets/sprites/anim_xiaochuan_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_xiaochuan_walk.png",
+          "frames": 4,
+          "frameW": 326,
+          "frameH": 611,
+          "width": 1304,
+          "height": 611,
+          "aspectRatio": 0.5336,
+          "bytes": 153288,
+          "sha256": "71d97767b86330de793e946a9f91fce59db3c8d385111826615d6ffaa54516f6",
+          "fps": 8,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "talk": {
+          "file": "anim_xiaochuan_talk.png",
+          "url": "/assets/sprites/anim_xiaochuan_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_xiaochuan_talk.png",
+          "frames": 4,
+          "frameW": 410,
+          "frameH": 605,
+          "width": 1640,
+          "height": 605,
+          "aspectRatio": 0.6777,
+          "bytes": 230736,
+          "sha256": "2a3b022c633be5796a409f070b9c7e699e8f6df02f7b1b15d43e4bf9f9ab0cc1",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
         }
       }
     },
@@ -372,6 +770,40 @@
           "bytes": 136895,
           "sha256": "30d30e2a06e8fc087d649afdb0ad756c7ea9daf5480a28afd4b7ad75431e86b7"
         }
+      },
+      "animations": {
+        "walk": {
+          "file": "anim_granny_walk.png",
+          "url": "/assets/sprites/anim_granny_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_granny_walk.png",
+          "frames": 4,
+          "frameW": 256,
+          "frameH": 634,
+          "width": 1024,
+          "height": 634,
+          "aspectRatio": 0.4038,
+          "bytes": 239270,
+          "sha256": "a9948489a672e35d12b34770068240d9b9295d1f4cece3a67e7182dd77d6e430",
+          "fps": 5,
+          "loop": true,
+          "decisionRef": "D-44"
+        },
+        "talk": {
+          "file": "anim_granny_talk.png",
+          "url": "/assets/sprites/anim_granny_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_granny_talk.png",
+          "frames": 4,
+          "frameW": 304,
+          "frameH": 634,
+          "width": 1216,
+          "height": 634,
+          "aspectRatio": 0.4795,
+          "bytes": 222086,
+          "sha256": "b6e5811c8313d320a4bd1f43ecaa36d9d511dd3cbd3ca98140f9c29dbf9d11c0",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        }
       }
     },
     "npc-04-anar-xinjiang": {
@@ -406,6 +838,40 @@
           "aspectRatio": 0.4992,
           "bytes": 193680,
           "sha256": "37ab6e4f3b6ce085c30486f528697c948cafd26fb1f6a0cf01a37275a473bdc7"
+        }
+      },
+      "animations": {
+        "walk": {
+          "file": "anim_anar_walk.png",
+          "url": "/assets/sprites/anim_anar_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_anar_walk.png",
+          "frames": 4,
+          "frameW": 303,
+          "frameH": 610,
+          "width": 1212,
+          "height": 610,
+          "aspectRatio": 0.4967,
+          "bytes": 248277,
+          "sha256": "7dbe6a77670ecb515806490b00c7c65517752b6c416c6f4d3777ca88dc530e56",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-44"
+        },
+        "talk": {
+          "file": "anim_anar_talk.png",
+          "url": "/assets/sprites/anim_anar_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_anar_talk.png",
+          "frames": 4,
+          "frameW": 459,
+          "frameH": 610,
+          "width": 1836,
+          "height": 610,
+          "aspectRatio": 0.7525,
+          "bytes": 329654,
+          "sha256": "e572024580a6b82b2c43a973d7f2d2e0167a02d38948f2f7c153118d2a4ac3ea",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
         }
       }
     },
@@ -442,6 +908,40 @@
           "bytes": 213033,
           "sha256": "f718dff042032ab33fecc19d5a7b785a4f1968b828414ac42c45947b6c0a1039"
         }
+      },
+      "animations": {
+        "walk": {
+          "file": "anim_qingman_walk.png",
+          "url": "/assets/sprites/anim_qingman_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_qingman_walk.png",
+          "frames": 4,
+          "frameW": 314,
+          "frameH": 668,
+          "width": 1256,
+          "height": 668,
+          "aspectRatio": 0.4701,
+          "bytes": 285578,
+          "sha256": "27a6c2d896f851522b955c5387d1eb3b4cc810ba660c986de3105cf5a881c9cf",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-44"
+        },
+        "talk": {
+          "file": "anim_qingman_talk.png",
+          "url": "/assets/sprites/anim_qingman_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_qingman_talk.png",
+          "frames": 4,
+          "frameW": 470,
+          "frameH": 668,
+          "width": 1880,
+          "height": 668,
+          "aspectRatio": 0.7036,
+          "bytes": 315638,
+          "sha256": "04613cf8c11fc4119d3d58785cd70176730f033e51091701423c23caed2063d0",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        }
       }
     },
     "char-05-yunxian-chibi": {
@@ -476,6 +976,40 @@
           "aspectRatio": 0.4286,
           "bytes": 255469,
           "sha256": "cdea93a31d807a83ed81235722f1dde2f5b05ba3e46d911e6761b260e8b4e3e5"
+        }
+      },
+      "animations": {
+        "walk": {
+          "file": "anim_yunxian_walk.png",
+          "url": "/assets/sprites/anim_yunxian_walk.png",
+          "path": "apps/web/public/assets/sprites/anim_yunxian_walk.png",
+          "frames": 4,
+          "frameW": 282,
+          "frameH": 663,
+          "width": 1128,
+          "height": 663,
+          "aspectRatio": 0.4253,
+          "bytes": 322461,
+          "sha256": "2c64a8d4b16f8eec64539fc5f371dfd873cc615d655e987f503db6ac816ac434",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-44"
+        },
+        "talk": {
+          "file": "anim_yunxian_talk.png",
+          "url": "/assets/sprites/anim_yunxian_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_yunxian_talk.png",
+          "frames": 4,
+          "frameW": 438,
+          "frameH": 663,
+          "width": 1752,
+          "height": 663,
+          "aspectRatio": 0.6606,
+          "bytes": 388893,
+          "sha256": "743e8539f6ce946e0b96aad2298321b57489991bef1c39a6e644f631888ee4c9",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
         }
       }
     },
@@ -512,7 +1046,43 @@
           "bytes": 144941,
           "sha256": "d463143f4ed694ad247ea5ce658f420ea22d2c63cd716567ae53c052c9e3505d"
         }
+      },
+      "animations": {
+        "idle_wave": {
+          "file": "anim_pilot_idle.png",
+          "url": "/assets/sprites/anim_pilot_idle.png",
+          "path": "apps/web/public/assets/sprites/anim_pilot_idle.png",
+          "frames": 4,
+          "frameW": 437,
+          "frameH": 573,
+          "width": 1748,
+          "height": 573,
+          "aspectRatio": 0.7627,
+          "bytes": 241612,
+          "sha256": "715c85b69869defaf11fcda8a976b244b218ccc54417cc5466c84ad3df6a56c1",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        },
+        "talk": {
+          "file": "anim_pilot_talk.png",
+          "url": "/assets/sprites/anim_pilot_talk.png",
+          "path": "apps/web/public/assets/sprites/anim_pilot_talk.png",
+          "frames": 4,
+          "frameW": 437,
+          "frameH": 573,
+          "width": 1748,
+          "height": 573,
+          "aspectRatio": 0.7627,
+          "bytes": 241202,
+          "sha256": "49aa87d07b39d6b41779e1788eb79d6da64f79b89eaf6853142556ce6a0a4a02",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-46"
+        }
       }
     }
-  }
+  },
+  "totalAnimationStrips": 34,
+  "animationGenerator": "scripts/build-benchmark-sprite-animations.py"
 }
