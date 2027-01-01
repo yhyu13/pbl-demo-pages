@@ -39,8 +39,8 @@
         "heightPx": 324,
         "hasCoiledTail": true
       },
-      "bytes": 97746,
-      "sha256": "bd2c675a2f1e8911da6faa6640db76d2d692760cbdbd1d87c0f81b08b6f70625"
+      "bytes": 21594,
+      "sha256": "a978b7e8653d51820c52b980b1e6df9cf17f91be1bc3a5b084a8592a05cadc4f"
     },
     {
       "id": "base_02_sunny_peach",
@@ -61,8 +61,8 @@
         "heightPx": 324,
         "hasCoiledTail": true
       },
-      "bytes": 96131,
-      "sha256": "177fbd7051d49a298f2685ef4d23aee04d0093ee68de9b7c8e2c2cb804f2ee9b"
+      "bytes": 20415,
+      "sha256": "2feb67b0ec2bd06b52cae267eafa1705d74c443632392855c1781a958f185a6f"
     },
     {
       "id": "base_03_mint_lavender",
@@ -83,8 +83,8 @@
         "heightPx": 324,
         "hasCoiledTail": true
       },
-      "bytes": 95380,
-      "sha256": "24092320432136edd43693b65f99c172aaa991c418880be4c374d88a4fee37c8"
+      "bytes": 21431,
+      "sha256": "db388e1ac1cc0d77bb590fcea89e0a040e701dcf80fe745f9fbb95f4492e0e0b"
     }
   ],
   "accessories": [
@@ -108,8 +108,8 @@
         "anchor_cy": 340,
         "rotate_deg": 0.0
       },
-      "bytes": 24403,
-      "sha256": "8189d2955e9e7083d9e4ff323977ed41202a82e8c87aed1ecd26856af021e29d"
+      "bytes": 6298,
+      "sha256": "e7fbda318fe465d8f18c69b626856c6265cbab1b4e0ddb0737c83f3663c189e5"
     },
     {
       "id": "acc_wish_02_grape_wreath",
@@ -131,8 +131,8 @@
         "anchor_cy": 162,
         "rotate_deg": 0.0
       },
-      "bytes": 37686,
-      "sha256": "18237c235ca64406557c8aa119fd1069bf9f267f51d3c2ae5986581d3be88fad"
+      "bytes": 8969,
+      "sha256": "b69b3fb9aa2ba44de247905414b23d0e10b2d45498a2f5efe9aa0a4eae9b9daf"
     },
     {
       "id": "acc_wish_03_cloud_cape",
@@ -154,8 +154,8 @@
         "anchor_cy": 352,
         "rotate_deg": 0.0
       },
-      "bytes": 85349,
-      "sha256": "5debbdc53460a4098af115f58e716f42777bca57161c9adb6d394329e3f03a1e"
+      "bytes": 23344,
+      "sha256": "16088597a33fdeac7531922908f3f4d7b71b8eec098340caff6e8e1b05510093"
     },
     {
       "id": "acc_wish_04_persimmon_charm",
@@ -177,8 +177,8 @@
         "anchor_cy": 288,
         "rotate_deg": -8.0
       },
-      "bytes": 12983,
-      "sha256": "ce73e94d6289d13993f9f84ba2c54c8add8f79a9839cafa98031a9fe57b6d9fb"
+      "bytes": 3396,
+      "sha256": "544adef0a91691f6e38c786e1c8285e098720ed4ca8de193848f5b08d371066e"
     },
     {
       "id": "acc_wish_05_jade_knot",
@@ -200,8 +200,8 @@
         "anchor_cy": 334,
         "rotate_deg": 5.0
       },
-      "bytes": 15816,
-      "sha256": "d4a5a0c4d173d54d2b583c0daffa52b73654e5b57d6b0c6c47f3d811b48679bb"
+      "bytes": 3325,
+      "sha256": "7d4cb47be4c04b1d19ecbae838baad6a65e93f66dc052df95e99c61ff9eaef30"
     },
     {
       "id": "acc_wish_06_explorer_pack",
@@ -223,8 +223,8 @@
         "anchor_cy": 334,
         "rotate_deg": 0.0
       },
-      "bytes": 79248,
-      "sha256": "d03bc7528b61e7d2778f2ab699ec441490f4aebad82c9546fd9c0205d3d9f8b9"
+      "bytes": 19279,
+      "sha256": "69efea96cfcfd7c121154a5d15c123068c89afb8298a9c1337de6c1e8db2c284"
     },
     {
       "id": "acc_chest_01_sunflower_clip",
@@ -246,8 +246,8 @@
         "anchor_cy": 186,
         "rotate_deg": 10.0
       },
-      "bytes": 16638,
-      "sha256": "f3116b2d2db6f925c7c2dac51b834871786f13b65d1f73d1f61d869a59a16f30"
+      "bytes": 4238,
+      "sha256": "dda5e601e79654238b67144844516457ab91bbc37a79bf79f93cf9b61f390cc5"
     },
     {
       "id": "acc_chest_02_note_crown",
@@ -269,8 +269,8 @@
         "anchor_cy": 156,
         "rotate_deg": 0.0
       },
-      "bytes": 17333,
-      "sha256": "2bc4bb2c7011a3d0e2a7936ece82ff6918aaa0643ddadca7137344551b67ea3d"
+      "bytes": 4032,
+      "sha256": "89f0c4460a5de8aabfa7de62442c456ff006b5cdd0129d15a85fd48bfd75b301"
     },
     {
       "id": "acc_chest_03_swallow_kite",
@@ -292,8 +292,8 @@
         "anchor_cy": 292,
         "rotate_deg": -10.0
       },
-      "bytes": 100892,
-      "sha256": "8adbda1ca98ab9c6cd90e8828224550ea99f3141f45b9bb3ca03028e00d22e4d"
+      "bytes": 24695,
+      "sha256": "b9ac9c993bbcf460646a0eb5d819367322ddbda853b491833617a47084902ef3"
     },
     {
       "id": "acc_chest_04_gold_star_badge",
@@ -315,8 +315,8 @@
         "anchor_cy": 324,
         "rotate_deg": 10.0
       },
-      "bytes": 7136,
-      "sha256": "e5e7e80ed0719e3a10bc01ff20993c13806436ddcdf0389575ca43bee8bd5500"
+      "bytes": 1774,
+      "sha256": "6cc73faddb6bda984860866478a5ed90bbceddedb1a5c82f729e9a06f18cafdd"
     }
   ],
   "partsById": {
@@ -339,8 +339,8 @@
         "heightPx": 324,
         "hasCoiledTail": true
       },
-      "bytes": 97746,
-      "sha256": "bd2c675a2f1e8911da6faa6640db76d2d692760cbdbd1d87c0f81b08b6f70625"
+      "bytes": 21594,
+      "sha256": "a978b7e8653d51820c52b980b1e6df9cf17f91be1bc3a5b084a8592a05cadc4f"
     },
     "base_02_sunny_peach": {
       "id": "base_02_sunny_peach",
@@ -361,8 +361,8 @@
         "heightPx": 324,
         "hasCoiledTail": true
       },
-      "bytes": 96131,
-      "sha256": "177fbd7051d49a298f2685ef4d23aee04d0093ee68de9b7c8e2c2cb804f2ee9b"
+      "bytes": 20415,
+      "sha256": "2feb67b0ec2bd06b52cae267eafa1705d74c443632392855c1781a958f185a6f"
     },
     "base_03_mint_lavender": {
       "id": "base_03_mint_lavender",
@@ -383,8 +383,8 @@
         "heightPx": 324,
         "hasCoiledTail": true
       },
-      "bytes": 95380,
-      "sha256": "24092320432136edd43693b65f99c172aaa991c418880be4c374d88a4fee37c8"
+      "bytes": 21431,
+      "sha256": "db388e1ac1cc0d77bb590fcea89e0a040e701dcf80fe745f9fbb95f4492e0e0b"
     },
     "acc_wish_01_knit_scarf": {
       "id": "acc_wish_01_knit_scarf",
@@ -406,8 +406,8 @@
         "anchor_cy": 340,
         "rotate_deg": 0.0
       },
-      "bytes": 24403,
-      "sha256": "8189d2955e9e7083d9e4ff323977ed41202a82e8c87aed1ecd26856af021e29d"
+      "bytes": 6298,
+      "sha256": "e7fbda318fe465d8f18c69b626856c6265cbab1b4e0ddb0737c83f3663c189e5"
     },
     "acc_wish_02_grape_wreath": {
       "id": "acc_wish_02_grape_wreath",
@@ -429,8 +429,8 @@
         "anchor_cy": 162,
         "rotate_deg": 0.0
       },
-      "bytes": 37686,
-      "sha256": "18237c235ca64406557c8aa119fd1069bf9f267f51d3c2ae5986581d3be88fad"
+      "bytes": 8969,
+      "sha256": "b69b3fb9aa2ba44de247905414b23d0e10b2d45498a2f5efe9aa0a4eae9b9daf"
     },
     "acc_wish_03_cloud_cape": {
       "id": "acc_wish_03_cloud_cape",
@@ -452,8 +452,8 @@
         "anchor_cy": 352,
         "rotate_deg": 0.0
       },
-      "bytes": 85349,
-      "sha256": "5debbdc53460a4098af115f58e716f42777bca57161c9adb6d394329e3f03a1e"
+      "bytes": 23344,
+      "sha256": "16088597a33fdeac7531922908f3f4d7b71b8eec098340caff6e8e1b05510093"
     },
     "acc_wish_04_persimmon_charm": {
       "id": "acc_wish_04_persimmon_charm",
@@ -475,8 +475,8 @@
         "anchor_cy": 288,
         "rotate_deg": -8.0
       },
-      "bytes": 12983,
-      "sha256": "ce73e94d6289d13993f9f84ba2c54c8add8f79a9839cafa98031a9fe57b6d9fb"
+      "bytes": 3396,
+      "sha256": "544adef0a91691f6e38c786e1c8285e098720ed4ca8de193848f5b08d371066e"
     },
     "acc_wish_05_jade_knot": {
       "id": "acc_wish_05_jade_knot",
@@ -498,8 +498,8 @@
         "anchor_cy": 334,
         "rotate_deg": 5.0
       },
-      "bytes": 15816,
-      "sha256": "d4a5a0c4d173d54d2b583c0daffa52b73654e5b57d6b0c6c47f3d811b48679bb"
+      "bytes": 3325,
+      "sha256": "7d4cb47be4c04b1d19ecbae838baad6a65e93f66dc052df95e99c61ff9eaef30"
     },
     "acc_wish_06_explorer_pack": {
       "id": "acc_wish_06_explorer_pack",
@@ -521,8 +521,8 @@
         "anchor_cy": 334,
         "rotate_deg": 0.0
       },
-      "bytes": 79248,
-      "sha256": "d03bc7528b61e7d2778f2ab699ec441490f4aebad82c9546fd9c0205d3d9f8b9"
+      "bytes": 19279,
+      "sha256": "69efea96cfcfd7c121154a5d15c123068c89afb8298a9c1337de6c1e8db2c284"
     },
     "acc_chest_01_sunflower_clip": {
       "id": "acc_chest_01_sunflower_clip",
@@ -544,8 +544,8 @@
         "anchor_cy": 186,
         "rotate_deg": 10.0
       },
-      "bytes": 16638,
-      "sha256": "f3116b2d2db6f925c7c2dac51b834871786f13b65d1f73d1f61d869a59a16f30"
+      "bytes": 4238,
+      "sha256": "dda5e601e79654238b67144844516457ab91bbc37a79bf79f93cf9b61f390cc5"
     },
     "acc_chest_02_note_crown": {
       "id": "acc_chest_02_note_crown",
@@ -567,8 +567,8 @@
         "anchor_cy": 156,
         "rotate_deg": 0.0
       },
-      "bytes": 17333,
-      "sha256": "2bc4bb2c7011a3d0e2a7936ece82ff6918aaa0643ddadca7137344551b67ea3d"
+      "bytes": 4032,
+      "sha256": "89f0c4460a5de8aabfa7de62442c456ff006b5cdd0129d15a85fd48bfd75b301"
     },
     "acc_chest_03_swallow_kite": {
       "id": "acc_chest_03_swallow_kite",
@@ -590,8 +590,8 @@
         "anchor_cy": 292,
         "rotate_deg": -10.0
       },
-      "bytes": 100892,
-      "sha256": "8adbda1ca98ab9c6cd90e8828224550ea99f3141f45b9bb3ca03028e00d22e4d"
+      "bytes": 24695,
+      "sha256": "b9ac9c993bbcf460646a0eb5d819367322ddbda853b491833617a47084902ef3"
     },
     "acc_chest_04_gold_star_badge": {
       "id": "acc_chest_04_gold_star_badge",
@@ -613,8 +613,8 @@
         "anchor_cy": 324,
         "rotate_deg": 10.0
       },
-      "bytes": 7136,
-      "sha256": "e5e7e80ed0719e3a10bc01ff20993c13806436ddcdf0389575ca43bee8bd5500"
+      "bytes": 1774,
+      "sha256": "6cc73faddb6bda984860866478a5ed90bbceddedb1a5c82f729e9a06f18cafdd"
     }
   }
 }
