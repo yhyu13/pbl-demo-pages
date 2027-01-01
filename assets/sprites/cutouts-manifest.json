@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "generatedBy": "scripts/extract-approved-sprite-cutouts.py",
   "filtering": "THREE.NearestFilter (generateMipmaps=false, alphaTest=0.45)",
-  "totalCharacters": 13,
+  "totalCharacters": 15,
   "totalCutouts": 45,
   "characters": {
     "char-01a-hero-girl": {
@@ -1079,6 +1079,162 @@
           "fps": 6,
           "loop": true,
           "decisionRef": "D-46"
+        }
+      }
+    },
+    "char-starbao-girl": {
+      "name": "星宝（女孩伴侣款）",
+      "heightM": 0.52,
+      "allowMirror": true,
+      "sourceApprovedFile": "assets/approved/sprites/char-starbao-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-starbao-girl/front.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-girl/front.png",
+          "width": 251,
+          "height": 270,
+          "aspectRatio": 0.9296,
+          "bytes": 12108,
+          "sha256": "3f757c937a2ab38565ea13d136f321c904ccdd30e77964a9ec0223cedb2999ef"
+        },
+        "side": {
+          "url": "/assets/sprites/char-starbao-girl/side.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-girl/side.png",
+          "width": 226,
+          "height": 270,
+          "aspectRatio": 0.837,
+          "bytes": 9927,
+          "sha256": "346e05a1130a675ce09d5d4f52dbf7a817a5e3f35eff03ebb77af9444c622473"
+        },
+        "back": {
+          "url": "/assets/sprites/char-starbao-girl/back.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-girl/back.png",
+          "width": 252,
+          "height": 270,
+          "aspectRatio": 0.9333,
+          "bytes": 11072,
+          "sha256": "bd9362e9b63e8cecefb54e19eb0b42dfcaa765435e2b8b754dfdf1cdd1c96b34"
+        },
+        "happy": {
+          "url": "/assets/sprites/char-starbao-girl/happy.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-girl/happy.png",
+          "width": 262,
+          "height": 281,
+          "aspectRatio": 0.9324,
+          "bytes": 12370,
+          "sha256": "676cf39b41e00515cf323252794248560dba6510d5af7f4bef7f1e8ff15ef499"
+        }
+      },
+      "animations": {
+        "fly": {
+          "file": "anim_starbao_girl_hover.png",
+          "url": "/assets/sprites/anim_starbao_girl_hover.png",
+          "path": "apps/web/public/assets/sprites/anim_starbao_girl_hover.png",
+          "frames": 4,
+          "frameW": 251,
+          "frameH": 270,
+          "width": 1004,
+          "height": 270,
+          "aspectRatio": 0.9296,
+          "bytes": 15261,
+          "sha256": "1bec898e33e60e1f578299cae8248c73ca48836a69b59b9c15c3984dba30abf0",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-48"
+        },
+        "happy_anim": {
+          "file": "anim_starbao_girl_happy.png",
+          "url": "/assets/sprites/anim_starbao_girl_happy.png",
+          "path": "apps/web/public/assets/sprites/anim_starbao_girl_happy.png",
+          "frames": 4,
+          "frameW": 262,
+          "frameH": 281,
+          "width": 1048,
+          "height": 281,
+          "aspectRatio": 0.9324,
+          "bytes": 14936,
+          "sha256": "509d9cf54938f445b20cbd2629601fe6fce3354931f9184a8f06144994d0eb16",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-48"
+        }
+      }
+    },
+    "char-starbao-boy": {
+      "name": "星宝（男孩伴侣款）",
+      "heightM": 0.52,
+      "allowMirror": true,
+      "sourceApprovedFile": "assets/approved/sprites/char-starbao-px.jpg",
+      "poses": {
+        "front": {
+          "url": "/assets/sprites/char-starbao-boy/front.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-boy/front.png",
+          "width": 251,
+          "height": 270,
+          "aspectRatio": 0.9296,
+          "bytes": 11431,
+          "sha256": "0d99a391c2f80ad91a747c125f6015d472186fffd855f7fa9ed6696d2861423c"
+        },
+        "side": {
+          "url": "/assets/sprites/char-starbao-boy/side.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-boy/side.png",
+          "width": 226,
+          "height": 270,
+          "aspectRatio": 0.837,
+          "bytes": 9850,
+          "sha256": "b71e3737bdee4ab304475ae5ae0c6d8883251de338dc1ea85d425e0995a62162"
+        },
+        "back": {
+          "url": "/assets/sprites/char-starbao-boy/back.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-boy/back.png",
+          "width": 252,
+          "height": 270,
+          "aspectRatio": 0.9333,
+          "bytes": 10661,
+          "sha256": "3d417e673a58ec02621a6d3a95654b12eeebbb5ddf9da1717f7d4eccc95c4d16"
+        },
+        "happy": {
+          "url": "/assets/sprites/char-starbao-boy/happy.png",
+          "path": "apps/web/public/assets/sprites/char-starbao-boy/happy.png",
+          "width": 262,
+          "height": 281,
+          "aspectRatio": 0.9324,
+          "bytes": 11936,
+          "sha256": "55cc0db17e019c0a6468d2c8e860f1f0f10635aa91371f932e96bf4fc7b4d7ac"
+        }
+      },
+      "animations": {
+        "fly": {
+          "file": "anim_starbao_boy_hover.png",
+          "url": "/assets/sprites/anim_starbao_boy_hover.png",
+          "path": "apps/web/public/assets/sprites/anim_starbao_boy_hover.png",
+          "frames": 4,
+          "frameW": 251,
+          "frameH": 270,
+          "width": 1004,
+          "height": 270,
+          "aspectRatio": 0.9296,
+          "bytes": 14589,
+          "sha256": "6b0ad45efb5494bbd990d28daed7a1e3f58b97326e2286a0749cdf4f403800b8",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-48"
+        },
+        "happy_anim": {
+          "file": "anim_starbao_boy_happy.png",
+          "url": "/assets/sprites/anim_starbao_boy_happy.png",
+          "path": "apps/web/public/assets/sprites/anim_starbao_boy_happy.png",
+          "frames": 4,
+          "frameW": 262,
+          "frameH": 281,
+          "width": 1048,
+          "height": 281,
+          "aspectRatio": 0.9324,
+          "bytes": 14497,
+          "sha256": "eb936de5e008c708fffed9e0b684600c39babb0b8fa3542c018d5afa5f373b30",
+          "fps": 6,
+          "loop": true,
+          "decisionRef": "D-48"
         }
       }
     }
