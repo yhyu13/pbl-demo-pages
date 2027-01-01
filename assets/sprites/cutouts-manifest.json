@@ -877,7 +877,7 @@
     },
     "char-04-hanfu-chibi": {
       "name": "青蔓哥哥",
-      "heightM": 1.82,
+      "heightM": 2.0,
       "allowMirror": false,
       "sourceApprovedFile": "assets/approved/sprites/char-04-hanfu-chibi-px.jpg",
       "poses": {
@@ -1015,7 +1015,7 @@
     },
     "char-pilot": {
       "name": "休闲驾驶员",
-      "heightM": 1.82,
+      "heightM": 1.78,
       "allowMirror": false,
       "sourceApprovedFile": "assets/approved/sprites/char-pilot-px.jpg",
       "poses": {
